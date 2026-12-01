@@ -1,0 +1,1873 @@
+{
+  "meta": {
+    "title": "Savikontrolės testas",
+    "course": "Lietuvių kalba ukrainiečiams (A1–A2)",
+    "source": "https://openstudies.vdu.lt/mod/quiz/view.php?id=17821",
+    "capturedAt": "2026-12-01T09:44:14.220Z",
+    "questionCount": 60,
+    "sumgrades": 60,
+    "note": "Личная офлайн-копия для повторения. Материалы принадлежат VDU и авторам курса."
+  },
+  "questions": [
+    {
+      "qid": 22763,
+      "slot": 40,
+      "number": 1,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Čia mano šuniukas. ……….. jau dveji metai.",
+      "options": [
+        {
+          "value": "0",
+          "label": "Jo",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "Jis",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "Jam",
+          "correct": true
+        }
+      ],
+      "correctIndex": 2,
+      "answer": "Jam",
+      "rightAnswer": "Jam",
+      "feedback": "Teisingas atsakymas: Jam"
+    },
+    {
+      "qid": 22804,
+      "slot": 16,
+      "number": 2,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Lėktuvas .................... į Varšuvos oro uostą.",
+      "options": [
+        {
+          "value": "0",
+          "label": "užskrido",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "perskrido",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "atskrido",
+          "correct": true
+        }
+      ],
+      "correctIndex": 2,
+      "answer": "atskrido",
+      "rightAnswer": "atskrido",
+      "feedback": "Teisingas atsakymas: atskrido"
+    },
+    {
+      "qid": 22754,
+      "slot": 4,
+      "number": 3,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Vasarą aš kartais ....................... Palangoje.",
+      "options": [
+        {
+          "value": "0",
+          "label": "atostogauja",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "atostogauti",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "atostogauju",
+          "correct": true
+        }
+      ],
+      "correctIndex": 2,
+      "answer": "atostogauju",
+      "rightAnswer": "atostogauju",
+      "feedback": "Teisingas atsakymas: atostogauju"
+    },
+    {
+      "qid": 22787,
+      "slot": 53,
+      "number": 4,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Aš atvažiuosiu …………. .",
+      "options": [
+        {
+          "value": "0",
+          "label": "užvakar",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "vakar",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "rytoj",
+          "correct": true
+        }
+      ],
+      "correctIndex": 2,
+      "answer": "rytoj",
+      "rightAnswer": "rytoj",
+      "feedback": "Teisingas atsakymas: rytoj"
+    },
+    {
+      "qid": 22794,
+      "slot": 25,
+      "number": 5,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Teisingai",
+      "mark": "1.00",
+      "text": "..............buvau maža, labai dažnai piešdavau.",
+      "options": [
+        {
+          "value": "0",
+          "label": "Kai",
+          "correct": true
+        },
+        {
+          "value": "1",
+          "label": "Ar",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "Jei",
+          "correct": false
+        }
+      ],
+      "correctIndex": 0,
+      "answer": "Kai",
+      "rightAnswer": "Kai",
+      "feedback": "Teisingas atsakymas: Kai"
+    },
+    {
+      "qid": 22812,
+      "slot": 39,
+      "number": 6,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Fantastiška vieta! Labai …………. .",
+      "options": [
+        {
+          "value": "0",
+          "label": "gražiai",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "gražus",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "gražu",
+          "correct": true
+        }
+      ],
+      "correctIndex": 2,
+      "answer": "gražu",
+      "rightAnswer": "gražu",
+      "feedback": "Teisingas atsakymas: gražu"
+    },
+    {
+      "qid": 22793,
+      "slot": 55,
+      "number": 7,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Šventė, kai puošiame eglę.",
+      "options": [
+        {
+          "value": "0",
+          "label": "Užgavėnės",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "Velykos",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "Kalėdos",
+          "correct": true
+        }
+      ],
+      "correctIndex": 2,
+      "answer": "Kalėdos",
+      "rightAnswer": "Kalėdos",
+      "feedback": "Teisingas atsakymas: Kalėdos"
+    },
+    {
+      "qid": 22797,
+      "slot": 10,
+      "number": 8,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Į Šilainius važiuoja .......................... autobusas.",
+      "options": [
+        {
+          "value": "0",
+          "label": "penktu",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "penktas",
+          "correct": true
+        },
+        {
+          "value": "2",
+          "label": "penki",
+          "correct": false
+        }
+      ],
+      "correctIndex": 1,
+      "answer": "penktas",
+      "rightAnswer": "penktas",
+      "feedback": "Teisingas atsakymas: penktas"
+    },
+    {
+      "qid": 22795,
+      "slot": 29,
+      "number": 9,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Teisingai",
+      "mark": "1.00",
+      "text": "Man patiko kavinė, ................... buvome vakar.",
+      "options": [
+        {
+          "value": "0",
+          "label": "kurioje",
+          "correct": true
+        },
+        {
+          "value": "1",
+          "label": "kuri",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "kurią",
+          "correct": false
+        }
+      ],
+      "correctIndex": 0,
+      "answer": "kurioje",
+      "rightAnswer": "kurioje",
+      "feedback": "Teisingas atsakymas: kurioje"
+    },
+    {
+      "qid": 22773,
+      "slot": 31,
+      "number": 10,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Užduotį reikia atlikti …………. pirmadienio.",
+      "options": [
+        {
+          "value": "0",
+          "label": "be",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "ant",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "iki",
+          "correct": true
+        }
+      ],
+      "correctIndex": 2,
+      "answer": "iki",
+      "rightAnswer": "iki",
+      "feedback": "Teisingas atsakymas: iki"
+    },
+    {
+      "qid": 22790,
+      "slot": 46,
+      "number": 11,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Man patinka ...................... parke.",
+      "options": [
+        {
+          "value": "0",
+          "label": "virti",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "pasivaikščioti",
+          "correct": true
+        },
+        {
+          "value": "2",
+          "label": "atvažiuoti",
+          "correct": false
+        }
+      ],
+      "correctIndex": 1,
+      "answer": "pasivaikščioti",
+      "rightAnswer": "pasivaikščioti",
+      "feedback": "Teisingas atsakymas: pasivaikščioti"
+    },
+    {
+      "qid": 22756,
+      "slot": 23,
+      "number": 12,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Kai buvau mažas, dažnai ……………………. krepšinį.",
+      "options": [
+        {
+          "value": "0",
+          "label": "žaidė",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "žaisiu",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "žaisdavau",
+          "correct": true
+        }
+      ],
+      "correctIndex": 2,
+      "answer": "žaisdavau",
+      "rightAnswer": "žaisdavau",
+      "feedback": "Teisingas atsakymas: žaisdavau"
+    },
+    {
+      "qid": 22792,
+      "slot": 43,
+      "number": 13,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Gatvės čia labai .......................",
+      "options": [
+        {
+          "value": "0",
+          "label": "baltos",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "triukšmingos",
+          "correct": true
+        },
+        {
+          "value": "2",
+          "label": "lėtos",
+          "correct": false
+        }
+      ],
+      "correctIndex": 1,
+      "answer": "triukšmingos",
+      "rightAnswer": "triukšmingos",
+      "feedback": "Teisingas atsakymas: triukšmingos"
+    },
+    {
+      "qid": 22759,
+      "slot": 19,
+      "number": 14,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "…… patinka šokoladas?",
+      "options": [
+        {
+          "value": "0",
+          "label": "Ką",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "Kam",
+          "correct": true
+        },
+        {
+          "value": "2",
+          "label": "Kas",
+          "correct": false
+        }
+      ],
+      "correctIndex": 1,
+      "answer": "Kam",
+      "rightAnswer": "Kam",
+      "feedback": "Teisingas atsakymas: Kam"
+    },
+    {
+      "qid": 22782,
+      "slot": 42,
+      "number": 15,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Teisingai",
+      "mark": "1.00",
+      "text": "Mano dėdės sūnus.",
+      "options": [
+        {
+          "value": "0",
+          "label": "Pusbrolis",
+          "correct": true
+        },
+        {
+          "value": "1",
+          "label": "Teta",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "Pusseserė",
+          "correct": false
+        }
+      ],
+      "correctIndex": 0,
+      "answer": "Pusbrolis",
+      "rightAnswer": "Pusbrolis",
+      "feedback": "Teisingas atsakymas: Pusbrolis"
+    },
+    {
+      "qid": 22811,
+      "slot": 52,
+      "number": 16,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "…… aikštę daug medžių.",
+      "options": [
+        {
+          "value": "0",
+          "label": "Į",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "Aplink",
+          "correct": true
+        },
+        {
+          "value": "2",
+          "label": "Prie",
+          "correct": false
+        }
+      ],
+      "correctIndex": 1,
+      "answer": "Aplink",
+      "rightAnswer": "Aplink",
+      "feedback": "Teisingas atsakymas: Aplink"
+    },
+    {
+      "qid": 22789,
+      "slot": 11,
+      "number": 17,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Persikėliau į didesnį, dviejų kambarių .................... .",
+      "options": [
+        {
+          "value": "0",
+          "label": "renginį",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "adresą",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "butą",
+          "correct": true
+        }
+      ],
+      "correctIndex": 2,
+      "answer": "butą",
+      "rightAnswer": "butą",
+      "feedback": "Teisingas atsakymas: butą"
+    },
+    {
+      "qid": 22772,
+      "slot": 33,
+      "number": 18,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Dažnai ……………. valgau vaisius.",
+      "options": [
+        {
+          "value": "0",
+          "label": "pusryčiauti",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "pusryčiai",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "pusryčiams",
+          "correct": true
+        }
+      ],
+      "correctIndex": 2,
+      "answer": "pusryčiams",
+      "rightAnswer": "pusryčiams",
+      "feedback": "Teisingas atsakymas: pusryčiams"
+    },
+    {
+      "qid": 22774,
+      "slot": 15,
+      "number": 19,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Vieta, kur perkame maistą.",
+      "options": [
+        {
+          "value": "0",
+          "label": "Parkas",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "Parduotuvė",
+          "correct": true
+        },
+        {
+          "value": "2",
+          "label": "Baseinas",
+          "correct": false
+        }
+      ],
+      "correctIndex": 1,
+      "answer": "Parduotuvė",
+      "rightAnswer": "Parduotuvė",
+      "feedback": "Teisingas atsakymas: Parduotuvė"
+    },
+    {
+      "qid": 22809,
+      "slot": 51,
+      "number": 20,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Man labai patinka ……………………. sriuba.",
+      "options": [
+        {
+          "value": "0",
+          "label": "moliūgai",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "moliūgų",
+          "correct": true
+        },
+        {
+          "value": "2",
+          "label": "moliūgams",
+          "correct": false
+        }
+      ],
+      "correctIndex": 1,
+      "answer": "moliūgų",
+      "rightAnswer": "moliūgų",
+      "feedback": "Teisingas atsakymas: moliūgų"
+    },
+    {
+      "qid": 22761,
+      "slot": 48,
+      "number": 21,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Dabar yra 15 ……………… 35 …………….",
+      "options": [
+        {
+          "value": "0",
+          "label": "valandos, minutės",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "valandų, minutės",
+          "correct": true
+        },
+        {
+          "value": "2",
+          "label": "valandas, minutes",
+          "correct": false
+        }
+      ],
+      "correctIndex": 1,
+      "answer": "valandų, minutės",
+      "rightAnswer": "valandų, minutės",
+      "feedback": "Teisingas atsakymas: valandų, minutės"
+    },
+    {
+      "qid": 22801,
+      "slot": 8,
+      "number": 22,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Teisingai",
+      "mark": "1.00",
+      "text": "Ar gali šią knygą …………… Tomui?",
+      "options": [
+        {
+          "value": "0",
+          "label": "nunešti",
+          "correct": true
+        },
+        {
+          "value": "1",
+          "label": "panešti",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "sunešti",
+          "correct": false
+        }
+      ],
+      "correctIndex": 0,
+      "answer": "nunešti",
+      "rightAnswer": "nunešti",
+      "feedback": "Teisingas atsakymas: nunešti"
+    },
+    {
+      "qid": 22813,
+      "slot": 38,
+      "number": 23,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Teisingai",
+      "mark": "1.00",
+      "text": "Pačios ……………… dienos yra vasarą.",
+      "options": [
+        {
+          "value": "0",
+          "label": "ilgiausios",
+          "correct": true
+        },
+        {
+          "value": "1",
+          "label": "ilgesnės",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "ilgos",
+          "correct": false
+        }
+      ],
+      "correctIndex": 0,
+      "answer": "ilgiausios",
+      "rightAnswer": "ilgiausios",
+      "feedback": "Teisingas atsakymas: ilgiausios"
+    },
+    {
+      "qid": 22765,
+      "slot": 35,
+      "number": 24,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Gera naujiena! Kitą savaitę .................. į darbo pokalbį.",
+      "options": [
+        {
+          "value": "0",
+          "label": "ėjau",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "eisiu",
+          "correct": true
+        },
+        {
+          "value": "2",
+          "label": "eičiau",
+          "correct": false
+        }
+      ],
+      "correctIndex": 1,
+      "answer": "eisiu",
+      "rightAnswer": "eisiu",
+      "feedback": "Teisingas atsakymas: eisiu"
+    },
+    {
+      "qid": 22785,
+      "slot": 24,
+      "number": 25,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Jo reikia, kai keliaujame.",
+      "options": [
+        {
+          "value": "0",
+          "label": "Sutartis",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "Pasas",
+          "correct": true
+        },
+        {
+          "value": "2",
+          "label": "Parašas",
+          "correct": false
+        }
+      ],
+      "correctIndex": 1,
+      "answer": "Pasas",
+      "rightAnswer": "Pasas",
+      "feedback": "Teisingas atsakymas: Pasas"
+    },
+    {
+      "qid": 22788,
+      "slot": 13,
+      "number": 26,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Vieta, kur galima atsiimti siuntinį.",
+      "options": [
+        {
+          "value": "0",
+          "label": "Registratūra",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "Paštomatas",
+          "correct": true
+        },
+        {
+          "value": "2",
+          "label": "Bankas",
+          "correct": false
+        }
+      ],
+      "correctIndex": 1,
+      "answer": "Paštomatas",
+      "rightAnswer": "Paštomatas",
+      "feedback": "Teisingas atsakymas: Paštomatas"
+    },
+    {
+      "qid": 22803,
+      "slot": 2,
+      "number": 27,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Šią žiemą buvo labai dideli ………………………… už šildymą.",
+      "options": [
+        {
+          "value": "0",
+          "label": "paskola",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "pajamos",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "mokesčiai",
+          "correct": true
+        }
+      ],
+      "correctIndex": 2,
+      "answer": "mokesčiai",
+      "rightAnswer": "mokesčiai",
+      "feedback": "Teisingas atsakymas: mokesčiai"
+    },
+    {
+      "qid": 22762,
+      "slot": 45,
+      "number": 28,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Teisingai",
+      "mark": "1.00",
+      "text": "Bilieto kaina yra 8 …………… 10 ……………….",
+      "options": [
+        {
+          "value": "0",
+          "label": "eurai, centų",
+          "correct": true
+        },
+        {
+          "value": "1",
+          "label": "eurų, centų",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "eurų, centai",
+          "correct": false
+        }
+      ],
+      "correctIndex": 0,
+      "answer": "eurai, centų",
+      "rightAnswer": "eurai, centų",
+      "feedback": "Teisingas atsakymas: eurai, centų"
+    },
+    {
+      "qid": 22769,
+      "slot": 60,
+      "number": 29,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Aš labai mėgstu ................ .",
+      "options": [
+        {
+          "value": "0",
+          "label": "ledų",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "ledai",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "ledus",
+          "correct": true
+        }
+      ],
+      "correctIndex": 2,
+      "answer": "ledus",
+      "rightAnswer": "ledus",
+      "feedback": "Teisingas atsakymas: ledus"
+    },
+    {
+      "qid": 22791,
+      "slot": 9,
+      "number": 30,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Teisingai",
+      "mark": "1.00",
+      "text": "Prie mano namų yra didelė parduotuvė ir ............................ Maksimui.",
+      "options": [
+        {
+          "value": "0",
+          "label": "vaikų darželis",
+          "correct": true
+        },
+        {
+          "value": "1",
+          "label": "bankas",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "kioskas",
+          "correct": false
+        }
+      ],
+      "correctIndex": 0,
+      "answer": "vaikų darželis",
+      "rightAnswer": "vaikų darželis",
+      "feedback": "Teisingas atsakymas: vaikų darželis"
+    },
+    {
+      "qid": 22796,
+      "slot": 49,
+      "number": 31,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Ona dirba kabinete prie direktoriaus. Ji yra direktoriaus................. .",
+      "options": [
+        {
+          "value": "0",
+          "label": "bedarbė",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "pavaduotoja",
+          "correct": true
+        },
+        {
+          "value": "2",
+          "label": "administratorė",
+          "correct": false
+        }
+      ],
+      "correctIndex": 1,
+      "answer": "pavaduotoja",
+      "rightAnswer": "pavaduotoja",
+      "feedback": "Teisingas atsakymas: pavaduotoja"
+    },
+    {
+      "qid": 22810,
+      "slot": 50,
+      "number": 32,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Su mokytoja susitinku …………… .",
+      "options": [
+        {
+          "value": "0",
+          "label": "pirmadienio",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "pirmadienis",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "pirmadienį",
+          "correct": true
+        }
+      ],
+      "correctIndex": 2,
+      "answer": "pirmadienį",
+      "rightAnswer": "pirmadienį",
+      "feedback": "Teisingas atsakymas: pirmadienį"
+    },
+    {
+      "qid": 22766,
+      "slot": 34,
+      "number": 33,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Labai atsiprašau, gal ……………. uždaryti langą?",
+      "options": [
+        {
+          "value": "0",
+          "label": "galėk",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "galite",
+          "correct": true
+        },
+        {
+          "value": "2",
+          "label": "galėti",
+          "correct": false
+        }
+      ],
+      "correctIndex": 1,
+      "answer": "galite",
+      "rightAnswer": "galite",
+      "feedback": "Teisingas atsakymas: galite"
+    },
+    {
+      "qid": 22771,
+      "slot": 36,
+      "number": 34,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Ant sienos kaba nuotrauka su Kauno ……………… .",
+      "options": [
+        {
+          "value": "0",
+          "label": "pilis",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "pilimi",
+          "correct": true
+        },
+        {
+          "value": "2",
+          "label": "pilies",
+          "correct": false
+        }
+      ],
+      "correctIndex": 1,
+      "answer": "pilimi",
+      "rightAnswer": "pilimi",
+      "feedback": "Teisingas atsakymas: pilimi"
+    },
+    {
+      "qid": 22755,
+      "slot": 30,
+      "number": 35,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Teisingai",
+      "mark": "1.00",
+      "text": ".................., kur tu eini?",
+      "options": [
+        {
+          "value": "0",
+          "label": "Mindaugai",
+          "correct": true
+        },
+        {
+          "value": "1",
+          "label": "Mindaugas",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "Mindaugui",
+          "correct": false
+        }
+      ],
+      "correctIndex": 0,
+      "answer": "Mindaugai",
+      "rightAnswer": "Mindaugai",
+      "feedback": "Teisingas atsakymas: Mindaugai"
+    },
+    {
+      "qid": 22800,
+      "slot": 41,
+      "number": 36,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Šie džinsai man per dideli, gal galite atnešti …………….. .",
+      "options": [
+        {
+          "value": "0",
+          "label": "labiau mažus",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "mažus",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "mažesnius",
+          "correct": true
+        }
+      ],
+      "correctIndex": 2,
+      "answer": "mažesnius",
+      "rightAnswer": "mažesnius",
+      "feedback": "Teisingas atsakymas: mažesnius"
+    },
+    {
+      "qid": 22780,
+      "slot": 12,
+      "number": 37,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Teisingai",
+      "mark": "1.00",
+      "text": "Šiuo daiktu rašome.",
+      "options": [
+        {
+          "value": "0",
+          "label": "Tušinukas",
+          "correct": true
+        },
+        {
+          "value": "1",
+          "label": "Trintukas",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "Kopijavimo aparatas",
+          "correct": false
+        }
+      ],
+      "correctIndex": 0,
+      "answer": "Tušinukas",
+      "rightAnswer": "Tušinukas",
+      "feedback": "Teisingas atsakymas: Tušinukas"
+    },
+    {
+      "qid": 22779,
+      "slot": 22,
+      "number": 38,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Teisingai",
+      "mark": "1.00",
+      "text": "Daiktas virtuvėje, kur laikome maisto produktus.",
+      "options": [
+        {
+          "value": "0",
+          "label": "Šaldytuvas",
+          "correct": true
+        },
+        {
+          "value": "1",
+          "label": "Viryklė",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "Skalbyklė",
+          "correct": false
+        }
+      ],
+      "correctIndex": 0,
+      "answer": "Šaldytuvas",
+      "rightAnswer": "Šaldytuvas",
+      "feedback": "Teisingas atsakymas: Šaldytuvas"
+    },
+    {
+      "qid": 22799,
+      "slot": 3,
+      "number": 39,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Teisingai",
+      "mark": "1.00",
+      "text": "Matas pusryčiauja ............................... .",
+      "options": [
+        {
+          "value": "0",
+          "label": "septintą trisdešimt",
+          "correct": true
+        },
+        {
+          "value": "1",
+          "label": "septynios su puse",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "trisdešimt po septynios",
+          "correct": false
+        }
+      ],
+      "correctIndex": 0,
+      "answer": "septintą trisdešimt",
+      "rightAnswer": "septintą trisdešimt",
+      "feedback": "Teisingas atsakymas: septintą trisdešimt"
+    },
+    {
+      "qid": 22805,
+      "slot": 21,
+      "number": 40,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Spalis yra …………………. rugsėjo ir lapkričio.",
+      "options": [
+        {
+          "value": "0",
+          "label": "prie",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "vidury",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "tarp",
+          "correct": true
+        }
+      ],
+      "correctIndex": 2,
+      "answer": "tarp",
+      "rightAnswer": "tarp",
+      "feedback": "Teisingas atsakymas: tarp"
+    },
+    {
+      "qid": 22768,
+      "slot": 57,
+      "number": 41,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Teisingai",
+      "mark": "1.00",
+      "text": "Tyrimo rezultatai bus po  ………………. .",
+      "options": [
+        {
+          "value": "0",
+          "label": "trijų dienų",
+          "correct": true
+        },
+        {
+          "value": "1",
+          "label": "trims dienoms",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "trys dienos",
+          "correct": false
+        }
+      ],
+      "correctIndex": 0,
+      "answer": "trijų dienų",
+      "rightAnswer": "trijų dienų",
+      "feedback": "Teisingas atsakymas: trijų dienų"
+    },
+    {
+      "qid": 22776,
+      "slot": 44,
+      "number": 42,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Transporto priemonė, kuri skrenda.",
+      "options": [
+        {
+          "value": "0",
+          "label": "Automobilis",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "Lėktuvas",
+          "correct": true
+        },
+        {
+          "value": "2",
+          "label": "Traukinys",
+          "correct": false
+        }
+      ],
+      "correctIndex": 1,
+      "answer": "Lėktuvas",
+      "rightAnswer": "Lėktuvas",
+      "feedback": "Teisingas atsakymas: Lėktuvas"
+    },
+    {
+      "qid": 22764,
+      "slot": 17,
+      "number": 43,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Mano draugė labai mėgsta ………………. .",
+      "options": [
+        {
+          "value": "0",
+          "label": "juoda kava",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "juodą kavą",
+          "correct": true
+        },
+        {
+          "value": "2",
+          "label": "juodos kavos",
+          "correct": false
+        }
+      ],
+      "correctIndex": 1,
+      "answer": "juodą kavą",
+      "rightAnswer": "juodą kavą",
+      "feedback": "Teisingas atsakymas: juodą kavą"
+    },
+    {
+      "qid": 22798,
+      "slot": 47,
+      "number": 44,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Teisingai",
+      "mark": "1.00",
+      "text": "Matas atsikelia, nusiprausia ir ............................... dantis.",
+      "options": [
+        {
+          "value": "0",
+          "label": "išsivalo",
+          "correct": true
+        },
+        {
+          "value": "1",
+          "label": "susišukuoja",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "išsimaudo",
+          "correct": false
+        }
+      ],
+      "correctIndex": 0,
+      "answer": "išsivalo",
+      "rightAnswer": "išsivalo",
+      "feedback": "Teisingas atsakymas: išsivalo"
+    },
+    {
+      "qid": 22808,
+      "slot": 14,
+      "number": 45,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Ji dėvi tik ……………………….. sukneles.",
+      "options": [
+        {
+          "value": "0",
+          "label": "ilgai",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "ilgas",
+          "correct": true
+        },
+        {
+          "value": "2",
+          "label": "ilgos",
+          "correct": false
+        }
+      ],
+      "correctIndex": 1,
+      "answer": "ilgas",
+      "rightAnswer": "ilgas",
+      "feedback": "Teisingas atsakymas: ilgas"
+    },
+    {
+      "qid": 22784,
+      "slot": 58,
+      "number": 46,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Veido dalis virš akių.",
+      "options": [
+        {
+          "value": "0",
+          "label": "Lūpos",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "Kakta",
+          "correct": true
+        },
+        {
+          "value": "2",
+          "label": "Smakras",
+          "correct": false
+        }
+      ],
+      "correctIndex": 1,
+      "answer": "Kakta",
+      "rightAnswer": "Kakta",
+      "feedback": "Teisingas atsakymas: Kakta"
+    },
+    {
+      "qid": 22757,
+      "slot": 5,
+      "number": 47,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Aš dabar gyvenu prie …………….. .",
+      "options": [
+        {
+          "value": "0",
+          "label": "Dramos teatras",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "Dramos teatro",
+          "correct": true
+        },
+        {
+          "value": "2",
+          "label": "Dramos teatrą",
+          "correct": false
+        }
+      ],
+      "correctIndex": 1,
+      "answer": "Dramos teatro",
+      "rightAnswer": "Dramos teatro",
+      "feedback": "Teisingas atsakymas: Dramos teatro"
+    },
+    {
+      "qid": 22770,
+      "slot": 59,
+      "number": 48,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Teisingai",
+      "mark": "1.00",
+      "text": "Šiandien aš nežiūrėsiu ……………. .",
+      "options": [
+        {
+          "value": "0",
+          "label": "televizoriaus",
+          "correct": true
+        },
+        {
+          "value": "1",
+          "label": "televizorius",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "televizorių",
+          "correct": false
+        }
+      ],
+      "correctIndex": 0,
+      "answer": "televizoriaus",
+      "rightAnswer": "televizoriaus",
+      "feedback": "Teisingas atsakymas: televizoriaus"
+    },
+    {
+      "qid": 22781,
+      "slot": 54,
+      "number": 49,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Raudona saldi daržovė.",
+      "options": [
+        {
+          "value": "0",
+          "label": "Brokolis",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "Burokėlis",
+          "correct": true
+        },
+        {
+          "value": "2",
+          "label": "Agurkas",
+          "correct": false
+        }
+      ],
+      "correctIndex": 1,
+      "answer": "Burokėlis",
+      "rightAnswer": "Burokėlis",
+      "feedback": "Teisingas atsakymas: Burokėlis"
+    },
+    {
+      "qid": 22786,
+      "slot": 1,
+      "number": 50,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Teisingai",
+      "mark": "1.00",
+      "text": "Lietuvoje populiariausias sportas.",
+      "options": [
+        {
+          "value": "0",
+          "label": "Krepšinis",
+          "correct": true
+        },
+        {
+          "value": "1",
+          "label": "Futbolas",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "Tenisas",
+          "correct": false
+        }
+      ],
+      "correctIndex": 0,
+      "answer": "Krepšinis",
+      "rightAnswer": "Krepšinis",
+      "feedback": "Teisingas atsakymas: Krepšinis"
+    },
+    {
+      "qid": 22760,
+      "slot": 26,
+      "number": 51,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Teisingai",
+      "mark": "1.00",
+      "text": "Kaip manai, ko dar reikia mūsų ……………….?",
+      "options": [
+        {
+          "value": "0",
+          "label": "naujam butui",
+          "correct": true
+        },
+        {
+          "value": "1",
+          "label": "naują butą",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "naujas butas",
+          "correct": false
+        }
+      ],
+      "correctIndex": 0,
+      "answer": "naujam butui",
+      "rightAnswer": "naujam butui",
+      "feedback": "Teisingas atsakymas: naujam butui"
+    },
+    {
+      "qid": 22767,
+      "slot": 7,
+      "number": 52,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Teisingai",
+      "mark": "1.00",
+      "text": "Šioje sriuboje yra daug ……………. .",
+      "options": [
+        {
+          "value": "0",
+          "label": "įvairių daržovių",
+          "correct": true
+        },
+        {
+          "value": "1",
+          "label": "įvairios daržovės",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "įvairioms daržovėms",
+          "correct": false
+        }
+      ],
+      "correctIndex": 0,
+      "answer": "įvairių daržovių",
+      "rightAnswer": "įvairių daržovių",
+      "feedback": "Teisingas atsakymas: įvairių daržovių"
+    },
+    {
+      "qid": 22778,
+      "slot": 37,
+      "number": 53,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Savaitės diena po šeštadienio.",
+      "options": [
+        {
+          "value": "0",
+          "label": "Pirmadienis",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "Penktadienis",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "Sekmadienis",
+          "correct": true
+        }
+      ],
+      "correctIndex": 2,
+      "answer": "Sekmadienis",
+      "rightAnswer": "Sekmadienis",
+      "feedback": "Teisingas atsakymas: Sekmadienis"
+    },
+    {
+      "qid": 22807,
+      "slot": 20,
+      "number": 54,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Jis labai ..................... keliauti į Australiją.",
+      "options": [
+        {
+          "value": "0",
+          "label": "norėčiau",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "norėti",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "norėtų",
+          "correct": true
+        }
+      ],
+      "correctIndex": 2,
+      "answer": "norėtų",
+      "rightAnswer": "norėtų",
+      "feedback": "Teisingas atsakymas: norėtų"
+    },
+    {
+      "qid": 22802,
+      "slot": 28,
+      "number": 55,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Norėčiau paklausti, ar yra galimybė dirbti ……………… būdu.",
+      "options": [
+        {
+          "value": "0",
+          "label": "be kontakto",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "nuotoliniu",
+          "correct": true
+        },
+        {
+          "value": "2",
+          "label": "internetu",
+          "correct": false
+        }
+      ],
+      "correctIndex": 1,
+      "answer": "nuotoliniu",
+      "rightAnswer": "nuotoliniu",
+      "feedback": "Teisingas atsakymas: nuotoliniu"
+    },
+    {
+      "qid": 22777,
+      "slot": 27,
+      "number": 56,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Liga, kai labai aukšta temperatūra, skauda gerklę, kosėjame.",
+      "options": [
+        {
+          "value": "0",
+          "label": "Alergija",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "Gripas",
+          "correct": true
+        },
+        {
+          "value": "2",
+          "label": "Apsinuodijimas",
+          "correct": false
+        }
+      ],
+      "correctIndex": 1,
+      "answer": "Gripas",
+      "rightAnswer": "Gripas",
+      "feedback": "Teisingas atsakymas: Gripas"
+    },
+    {
+      "qid": 22783,
+      "slot": 6,
+      "number": 57,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Teisingai",
+      "mark": "1.00",
+      "text": "Drabužis, kurį dažnai dėvime žiemą.",
+      "options": [
+        {
+          "value": "0",
+          "label": "Megztinis",
+          "correct": true
+        },
+        {
+          "value": "1",
+          "label": "Šortai",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "Marškinėliai",
+          "correct": false
+        }
+      ],
+      "correctIndex": 0,
+      "answer": "Megztinis",
+      "rightAnswer": "Megztinis",
+      "feedback": "Teisingas atsakymas: Megztinis"
+    },
+    {
+      "qid": 22775,
+      "slot": 32,
+      "number": 58,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Metų laikas po vasaros.",
+      "options": [
+        {
+          "value": "0",
+          "label": "Žiema",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "Pavasaris",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "Ruduo",
+          "correct": true
+        }
+      ],
+      "correctIndex": 2,
+      "answer": "Ruduo",
+      "rightAnswer": "Ruduo",
+      "feedback": "Teisingas atsakymas: Ruduo"
+    },
+    {
+      "qid": 22806,
+      "slot": 56,
+      "number": 59,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Pasą pagamina ................. keturias savaites.",
+      "options": [
+        {
+          "value": "0",
+          "label": "už",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "per",
+          "correct": true
+        },
+        {
+          "value": "2",
+          "label": "apie",
+          "correct": false
+        }
+      ],
+      "correctIndex": 1,
+      "answer": "per",
+      "rightAnswer": "per",
+      "feedback": "Teisingas atsakymas: per"
+    },
+    {
+      "qid": 22758,
+      "slot": 18,
+      "number": 60,
+      "type": "multichoice",
+      "maxmark": 1,
+      "status": "Neteisingai",
+      "mark": "0.00",
+      "text": "Kai prieisi parką, …………………. į dešinę.",
+      "options": [
+        {
+          "value": "0",
+          "label": "pasukti",
+          "correct": false
+        },
+        {
+          "value": "1",
+          "label": "pasukate",
+          "correct": false
+        },
+        {
+          "value": "2",
+          "label": "pasuk",
+          "correct": true
+        }
+      ],
+      "correctIndex": 2,
+      "answer": "pasuk",
+      "rightAnswer": "pasuk",
+      "feedback": "Teisingas atsakymas: pasuk"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+[
+  {
+    "lt": "apsidrausti, apsidraudžia, apsidraudė (ką?)",
+    "uk": "cтрахуватися, страхується, застрахувався / застрахувалася"
+  },
+  {
+    "lt": "atsiimti, atsiima, atsiėmė (ką?)",
+    "uk": "отримати, отримує, отримав / отримала"
+  },
+  {
+    "lt": "pasiimti, pasiima, pasiėmė (ką?)",
+    "uk": "отримати, отримує, отримав / отримала"
+  },
+  {
+    "lt": "atsiųsti, atsiunčia, atsiuntė (ką? kam?)",
+    "uk": "відправити, відправляє, відправив / відправила"
+  },
+  {
+    "lt": "atvirukas",
+    "uk": "листівка"
+  },
+  {
+    "lt": "atvirutė",
+    "uk": "листівка"
+  },
+  {
+    "lt": "bankas",
+    "uk": "банк"
+  },
+  {
+    "lt": "benzinas",
+    "uk": "бензин"
+  },
+  {
+    "lt": "čekis",
+    "uk": "чек"
+  },
+  {
+    "lt": "degalai",
+    "uk": "паливо"
+  },
+  {
+    "lt": "degalinė",
+    "uk": "заправка"
+  },
+  {
+    "lt": "deklaruoti, deklaruoja, deklaravo (ką?)",
+    "uk": "декларувати, декларує, декларував / декларувала"
+  },
+  {
+    "lt": "dyzelinas",
+    "uk": "дизель"
+  },
+  {
+    "lt": "draudimas",
+    "uk": "страхування"
+  },
+  {
+    "lt": "dujos",
+    "uk": "газ"
+  },
+  {
+    "lt": "gavėjas",
+    "uk": "одержувач"
+  },
+  {
+    "lt": "grąža",
+    "uk": "здача"
+  },
+  {
+    "lt": "grąžinti, grąžina, grąžino (ką)",
+    "uk": "повернути, повертає, повернув / повернула"
+  },
+  {
+    "lt": "ilgalaikis, ilgalaikė",
+    "uk": "довготривалий, довготривала"
+  },
+  {
+    "lt": "įsigyti, įsigyja, įsigijo (ką?)",
+    "uk": "придбати, купує, придбав / придбала (що?)"
+  },
+  {
+    "lt": "išsikeisti, išsikeičia, išsikeitė (ką?)",
+    "uk": "обміняти, обмінює, обміняв / обміняла"
+  },
+  {
+    "lt": "išsiųsti, išsiunčia, išsiuntė (ką? kam?)",
+    "uk": "висилати, висилає, вислав / вислала"
+  },
+  {
+    "lt": "kuras",
+    "uk": "паливо"
+  },
+  {
+    "lt": "kurjeris",
+    "uk": "кур'єр"
+  },
+  {
+    "lt": "laisvas, laisva",
+    "uk": "вільний, вільна"
+  },
+  {
+    "lt": "laiškas",
+    "uk": "лист"
+  },
+  {
+    "lt": "limitas",
+    "uk": "ліміт"
+  },
+  {
+    "lt": "lytis",
+    "uk": "стать"
+  },
+  {
+    "lt": "lizingas",
+    "uk": "лізинг"
+  },
+  {
+    "lt": "mokamas, mokama",
+    "uk": "платний, платна"
+  },
+  {
+    "lt": "nemokamas, nemokama",
+    "uk": "безкоштовний, безкоштовна"
+  },
+  {
+    "lt": "parašas",
+    "uk": "підпис"
+  },
+  {
+    "lt": "pasas",
+    "uk": "паспорт"
+  },
+  {
+    "lt": "pasirašyti, pasirašo, pasirašė (ką?)",
+    "uk": "підписати, підписує, підписав / підписала"
+  },
+  {
+    "lt": "paskola",
+    "uk": "кредит"
+  },
+  {
+    "lt": "paslauga",
+    "uk": "послуга"
+  },
+  {
+    "lt": "paštas",
+    "uk": "пошта"
+  },
+  {
+    "lt": "paštomatas",
+    "uk": "поштомат"
+  },
+  {
+    "lt": "pataisyti, pataiso, pataisė (ką?)",
+    "uk": "полагодити, лагодить, полагодив / полагодила"
+  },
+  {
+    "lt": "pensija",
+    "uk": "пенсія"
+  },
+  {
+    "lt": "pilietybė",
+    "uk": "громадянство"
+  },
+  {
+    "lt": "pinigai",
+    "uk": "гроші"
+  },
+  {
+    "lt": "plovykla",
+    "uk": "мийка"
+  },
+  {
+    "lt": "pranešimas",
+    "uk": "повідомлення"
+  },
+  {
+    "lt": "savitarna",
+    "uk": "самообслуговування"
+  },
+  {
+    "lt": "siunta",
+    "uk": "посилка, вантаж"
+  },
+  {
+    "lt": "siuntėjas",
+    "uk": "відправник"
+  },
+  {
+    "lt": "siuntinys",
+    "uk": "посилка, вантаж"
+  },
+  {
+    "lt": "skola",
+    "uk": "борг"
+  },
+  {
+    "lt": "skolinti, skolina, skolino (ką? kam?)",
+    "uk": "позичити, позичає, позичив / позичила"
+  },
+  {
+    "lt": "sugesti, sugenda, sugedo",
+    "uk": "зламатися, ламається, зламався/зламалася"
+  },
+  {
+    "lt": "supakuoti, supakuoja, supakavo (ką)",
+    "uk": "запакувати, запаковує, запакував / запакувала"
+  },
+  {
+    "lt": "sutartis",
+    "uk": "договір"
+  },
+  {
+    "lt": "terminuotas, terminuota",
+    "uk": "терміновий, термінова"
+  },
+  {
+    "lt": "trumpalaikis, trumpalaikė",
+    "uk": "короткостроковий, короткострокова"
+  },
+  {
+    "lt": "už(si)sakyti, už(si)sako, už(si)sakė (ką?)",
+    "uk": "замовити, замовляє, замовив / замовила (що?)"
+  },
+  {
+    "lt": "užimtas, užimta",
+    "uk": "зайнятий, зайнята"
+  },
+  {
+    "lt": "užklijuoti, užklijuoja, užklijavo (ką?)",
+    "uk": "приклеїти, приклеює, приклеїв / приклеїла"
+  },
+  {
+    "lt": "užpildyti, užpildo, užpildė (ką)",
+    "uk": "заповнити, заповнює, заповнив / заповнила"
+  },
+  {
+    "lt": "valiuta",
+    "uk": "валюта"
+  },
+  {
+    "lt": "viza",
+    "uk": "віза"
+  },
+  {
+    "lt": "vokas",
+    "uk": "конверт"
+  },
+  {
+    "lt": "asmens kodas",
+    "uk": "ідентифікаційний код"
+  },
+  {
+    "lt": "asmens tapatybės kortelė",
+    "uk": "id-картка"
+  },
+  {
+    "lt": "atidaryti, atidaro, atidarė sąskaitą",
+    "uk": "відкрити, відкриває, відкрив / відкрила рахунок"
+  },
+  {
+    "lt": "automobilio draudimas",
+    "uk": "cтрахування автомобіля"
+  },
+  {
+    "lt": "banko sąskaita",
+    "uk": "банківський рахунок"
+  },
+  {
+    "lt": "būsto draudimas",
+    "uk": "cтрахування житла"
+  },
+  {
+    "lt": "civilinės atsakomybės draudimas",
+    "uk": "cтрахування цивільної відповідальності"
+  },
+  {
+    "lt": "dokumento išdavimas",
+    "uk": "видача документа"
+  },
+  {
+    "lt": "dokumento keitimas",
+    "uk": "заміна документа"
+  },
+  {
+    "lt": "dokumento numeris",
+    "uk": "номер документа"
+  },
+  {
+    "lt": "draudimo bendrovė",
+    "uk": "страхова компанія"
+  },
+  {
+    "lt": "gimimo data",
+    "uk": "дата народження"
+  },
+  {
+    "lt": "gimimo vieta",
+    "uk": "місце народження"
+  },
+  {
+    "lt": "gyvybės draudimas",
+    "uk": "cтрахування життя"
+  },
+  {
+    "lt": "įpilti kuro",
+    "uk": "залити пального"
+  },
+  {
+    "lt": "kelionės dokumentas",
+    "uk": "документ подорожуючого"
+  },
+  {
+    "lt": "kelionių draudimas",
+    "uk": "cтрахування подорожей"
+  },
+  {
+    "lt": "Kiek laiko truks pristatymas?",
+    "uk": "Скільки часу займе доставка?"
+  },
+  {
+    "lt": "kredito kortelė",
+    "uk": "кредитна картка"
+  },
+  {
+    "lt": "leidimas laikinai gyventi",
+    "uk": "дозвіл на тимчасове проживання"
+  },
+  {
+    "lt": "migracijos departamentas",
+    "uk": "департамент міграції"
+  },
+  {
+    "lt": "mokėjimo kortelė",
+    "uk": "платіжна картка"
+  },
+  {
+    "lt": "nuplauti automobilį",
+    "uk": "помити автомобіль"
+  },
+  {
+    "lt": "padaryti, padaro, padarė pavedimą",
+    "uk": "зробити, робить, зробив / зробила переказ"
+  },
+  {
+    "lt": "pašto kodas",
+    "uk": "індекс"
+  },
+  {
+    "lt": "pašto ženklas",
+    "uk": "поштова марка"
+  },
+  {
+    "lt": "pervesti, perveda, pervedė pinigus",
+    "uk": "перерахувати, перераховує, перерахував / перерахувала гроші"
+  },
+  {
+    "lt": "piršto atspaudas",
+    "uk": "відбиток пальця"
+  },
+  {
+    "lt": "pripilti kuro",
+    "uk": "долити пального"
+  },
+  {
+    "lt": "registruotas laiškas",
+    "uk": "рекомендований лист"
+  },
+  {
+    "lt": "socialinis draudimas",
+    "uk": "соціальне cтрахування"
+  },
+  {
+    "lt": "sveikatos draudimas",
+    "uk": "cтрахування здоров'я"
+  },
+  {
+    "lt": "turto draudimas",
+    "uk": "cтрахування майна"
+  },
+  {
+    "lt": "valiutos keitykla",
+    "uk": "обмін валют"
+  }
+]

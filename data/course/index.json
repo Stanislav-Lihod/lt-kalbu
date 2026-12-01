@@ -1,0 +1,475 @@
+{
+  "generatedAt": "2026-12-01T20:49:55.350Z",
+  "source": {
+    "course": "openstudies.vdu.lt/course/view.php?id=216",
+    "title": "Литовский язык A1–A2",
+    "license": "U (personal use only)"
+  },
+  "lessons": [
+    {
+      "id": "01",
+      "slug": "01-malonu-susipazinti",
+      "title": "Malonu susipažinti!",
+      "subtitle": "Приятно познакомиться!",
+      "extras": [],
+      "dict": "zodynas-01.pdf",
+      "blockCount": 233,
+      "chapters": [
+        {
+          "title": "Что я изучу?",
+          "blockCount": 4
+        },
+        {
+          "title": "Я слушаю и читаю",
+          "blockCount": 10
+        },
+        {
+          "title": "Я учу словарь",
+          "blockCount": 97
+        },
+        {
+          "title": "Я учу грамматику",
+          "blockCount": 27
+        },
+        {
+          "title": "Я тренируюсь",
+          "blockCount": 78
+        },
+        {
+          "title": "Я проверяю",
+          "blockCount": 2
+        },
+        {
+          "title": "Слышали ли вы о таком?",
+          "blockCount": 15
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "slug": "02-mano-seima",
+      "title": "Mano šeima",
+      "subtitle": "Моя семья",
+      "extras": [
+        "02-kryziazodis"
+      ],
+      "dict": "zodynas-02.pdf",
+      "blockCount": 135,
+      "chapters": [
+        {
+          "title": "Что я изучу?",
+          "blockCount": 4
+        },
+        {
+          "title": "Я слушаю и читаю",
+          "blockCount": 10
+        },
+        {
+          "title": "Я учу словарь",
+          "blockCount": 21
+        },
+        {
+          "title": "Я учу грамматику",
+          "blockCount": 24
+        },
+        {
+          "title": "Я тренируюсь",
+          "blockCount": 66
+        },
+        {
+          "title": "Я проверяю",
+          "blockCount": 2
+        },
+        {
+          "title": "Слышали ли вы о таком?",
+          "blockCount": 8
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "slug": "03-skanaus",
+      "title": "Skanaus!",
+      "subtitle": "Приятного аппетита!",
+      "extras": [
+        "03-flashcards",
+        "03-kryziazodis"
+      ],
+      "dict": "zodynas-03.pdf",
+      "blockCount": 144,
+      "chapters": [
+        {
+          "title": "Что я изучу?",
+          "blockCount": 4
+        },
+        {
+          "title": "Я слушаю и читаю",
+          "blockCount": 10
+        },
+        {
+          "title": "Я учу словарь",
+          "blockCount": 24
+        },
+        {
+          "title": "Я учу грамматику",
+          "blockCount": 38
+        },
+        {
+          "title": "Я тренируюсь (1)",
+          "blockCount": 33
+        },
+        {
+          "title": "Я тренируюсь (2)",
+          "blockCount": 29
+        },
+        {
+          "title": "Я проверяю",
+          "blockCount": 3
+        },
+        {
+          "title": "Слышали ли вы о таком?",
+          "blockCount": 3
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "slug": "04-kur-susitinkame",
+      "title": "Kur susitinkame?",
+      "subtitle": "Где встречаемся?",
+      "extras": [],
+      "dict": "zodynas-04.pdf",
+      "blockCount": 174,
+      "chapters": [
+        {
+          "title": "Что я изучу?",
+          "blockCount": 4
+        },
+        {
+          "title": "Я слушаю и читаю",
+          "blockCount": 10
+        },
+        {
+          "title": "Я учу словарь",
+          "blockCount": 18
+        },
+        {
+          "title": "Я учу грамматику",
+          "blockCount": 46
+        },
+        {
+          "title": "Я тренируюсь",
+          "blockCount": 82
+        },
+        {
+          "title": "Я проверяю",
+          "blockCount": 2
+        },
+        {
+          "title": "Слышали ли вы о таком?",
+          "blockCount": 12
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "slug": "05-koks-jaukus-butas",
+      "title": "Koks jaukus butas!",
+      "subtitle": "Какая уютная квартира!",
+      "extras": [
+        "05-find-the-words"
+      ],
+      "dict": "zodynas-05.pdf",
+      "blockCount": 154,
+      "chapters": [
+        {
+          "title": "Что я изучу?",
+          "blockCount": 4
+        },
+        {
+          "title": "Я слушаю и читаю",
+          "blockCount": 10
+        },
+        {
+          "title": "Я учу словарь",
+          "blockCount": 14
+        },
+        {
+          "title": "Я учу грамматику",
+          "blockCount": 25
+        },
+        {
+          "title": "Я тренируюсь-1",
+          "blockCount": 46
+        },
+        {
+          "title": "Я тренируюсь-2",
+          "blockCount": 43
+        },
+        {
+          "title": "Я проверяю",
+          "blockCount": 2
+        },
+        {
+          "title": "Слышали ли вы о таком?",
+          "blockCount": 10
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "slug": "06-puikiai-atrodai",
+      "title": "Puikiai atrodai!",
+      "subtitle": "Отлично выглядишь!",
+      "extras": [
+        "06-find-the-words"
+      ],
+      "dict": "zodynas-06.pdf",
+      "blockCount": 125,
+      "chapters": [
+        {
+          "title": "Что я изучу?",
+          "blockCount": 4
+        },
+        {
+          "title": "Я слушаю и читаю",
+          "blockCount": 10
+        },
+        {
+          "title": "Я учу словарь",
+          "blockCount": 22
+        },
+        {
+          "title": "Я учу грамматику",
+          "blockCount": 25
+        },
+        {
+          "title": "Я тренируюсь",
+          "blockCount": 51
+        },
+        {
+          "title": "Я проверяю",
+          "blockCount": 4
+        },
+        {
+          "title": "Слышали ли вы о таком?",
+          "blockCount": 9
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "slug": "07-gydytojau",
+      "title": "Gydytojau!",
+      "subtitle": "Доктор!",
+      "extras": [],
+      "dict": "zodynas-07.pdf",
+      "blockCount": 114,
+      "chapters": [
+        {
+          "title": "Что я изучу?",
+          "blockCount": 4
+        },
+        {
+          "title": "Я слушаю и читаю",
+          "blockCount": 10
+        },
+        {
+          "title": "Я учу словарь",
+          "blockCount": 33
+        },
+        {
+          "title": "Я учу грамматику",
+          "blockCount": 19
+        },
+        {
+          "title": "Я тренируюсь",
+          "blockCount": 38
+        },
+        {
+          "title": "Я проверяю",
+          "blockCount": 2
+        },
+        {
+          "title": "Слышали ли вы о таком?",
+          "blockCount": 8
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "slug": "08-gal-galite-padeti",
+      "title": "Gal galite padėti?",
+      "subtitle": "Вы можете помочь?",
+      "extras": [],
+      "dict": "zodynas-08.pdf",
+      "blockCount": 104,
+      "chapters": [
+        {
+          "title": "Что я изучу?",
+          "blockCount": 4
+        },
+        {
+          "title": "Я слушаю и читаю",
+          "blockCount": 10
+        },
+        {
+          "title": "Я учу словарь",
+          "blockCount": 26
+        },
+        {
+          "title": "Я учу грамматику",
+          "blockCount": 15
+        },
+        {
+          "title": "Я тренируюсь",
+          "blockCount": 40
+        },
+        {
+          "title": "Я проверяю",
+          "blockCount": 3
+        },
+        {
+          "title": "Слышали ли вы о таком?",
+          "blockCount": 6
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "slug": "09-mano-diena",
+      "title": "Mano diena",
+      "subtitle": "Мой день",
+      "extras": [],
+      "dict": "zodynas-09.pdf",
+      "blockCount": 123,
+      "chapters": [
+        {
+          "title": "Что я изучу?",
+          "blockCount": 4
+        },
+        {
+          "title": "Я слушаю и читаю",
+          "blockCount": 10
+        },
+        {
+          "title": "Я учу словарь",
+          "blockCount": 14
+        },
+        {
+          "title": "Я учу грамматику",
+          "blockCount": 23
+        },
+        {
+          "title": "Я тренируюсь",
+          "blockCount": 62
+        },
+        {
+          "title": "Я проверяю",
+          "blockCount": 2
+        },
+        {
+          "title": "Слышали ли вы о таком?",
+          "blockCount": 8
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "slug": "10-mano-laisvalaikis",
+      "title": "Mano laisvalaikis",
+      "subtitle": "Мой досуг",
+      "extras": [],
+      "dict": "zodynas-10.pdf",
+      "blockCount": 125,
+      "chapters": [
+        {
+          "title": "Что я изучу?",
+          "blockCount": 4
+        },
+        {
+          "title": "Я слушаю и читаю",
+          "blockCount": 10
+        },
+        {
+          "title": "Я учу словарь",
+          "blockCount": 28
+        },
+        {
+          "title": "Я учу грамматику",
+          "blockCount": 13
+        },
+        {
+          "title": "Я тренируюсь",
+          "blockCount": 59
+        },
+        {
+          "title": "Я проверяю",
+          "blockCount": 3
+        },
+        {
+          "title": "Слышали ли вы о таком?",
+          "blockCount": 8
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "slug": "02-kryziazodis",
+      "title": "2 skyriaus (Mano šeima) kryžiažodis",
+      "kind": "crossword",
+      "library": "H5P.Crossword"
+    },
+    {
+      "slug": "03-flashcards",
+      "title": "2. Задание. Напиши, что нарисовано на картинке.",
+      "kind": "flashcards",
+      "library": "H5P.Flashcards"
+    },
+    {
+      "slug": "03-kryziazodis",
+      "title": "2. Задание. Разгадайте кроссворд.",
+      "kind": "crossword",
+      "library": "H5P.Crossword"
+    },
+    {
+      "slug": "05-find-the-words",
+      "title": "5 Задание. Найди эти слова.",
+      "kind": "findWords",
+      "library": "H5P.FindTheWords"
+    },
+    {
+      "slug": "06-find-the-words",
+      "title": "Задание. Найдите слова, связанные с одеждой",
+      "kind": "findWords",
+      "library": "H5P.FindTheWords"
+    }
+  ],
+  "totals": {
+    "lessons": 10,
+    "chapters": 72,
+    "blocks": 1431,
+    "byKind": {
+      "banner": 396,
+      "text": 230,
+      "blanks": 184,
+      "image": 148,
+      "audio": 139,
+      "vocab": 122,
+      "singleChoiceSet": 82,
+      "dragText": 43,
+      "table": 31,
+      "choice": 19,
+      "hotspots": 16,
+      "dragImage": 13,
+      "link": 4,
+      "markWords": 4
+    },
+    "media": 1254,
+    "mediaRefs": 2009,
+    "mediaBytes": 53427053,
+    "mediaMissing": 0,
+    "unknownLibraries": []
+  }
+}

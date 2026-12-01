@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lietuvių kalba ukrainiečiams (A1–A2) — офлайн-архив</title>
+<style>
+  :root {
+    --bg: #f4f5f7;
+    --card: #ffffff;
+    --ink: #111827;
+    --muted: #6b7280;
+    --accent: #7c3aed;
+    --accent-2: #a78bfa;
+    --line: #e5e7eb;
+    --ok: #059669;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  header.hero {
+    background: linear-gradient(135deg, #312e81 0%, #7c3aed 55%, #a855f7 100%);
+    color: #fff;
+    padding: 40px 0 34px;
+  }
+  .hero-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; flex-wrap: wrap; }
+  .hero h1 { margin: 0 0 8px; font-size: 28px; line-height: 1.2; }
+  .hero p { margin: 0; opacity: .85; max-width: 640px; line-height: 1.5; }
+  .langs { display: flex; gap: 6px; }
+  .langs button {
+    background: rgba(255,255,255,.15);
+    border: 1px solid rgba(255,255,255,.35);
+    color: #fff;
+    border-radius: 8px;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 13px;
+  }
+  .langs button.active { background: #fff; color: #5b21b6; font-weight: 600; }
+  .progress-line { margin-top: 22px; display: flex; align-items: center; gap: 12px; font-size: 14px; }
+  .bar { flex: 1; height: 8px; background: rgba(255,255,255,.25); border-radius: 99px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: #fff; width: 0; transition: width .3s; }
+  main { padding: 28px 0 10px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: box-shadow .2s, transform .2s;
+  }
+  .card:hover { box-shadow: 0 8px 24px rgba(17,24,39,.08); transform: translateY(-1px); }
+  .card .num {
+    width: 34px; height: 34px; border-radius: 10px;
+    background: #ede9fe; color: #5b21b6;
+    display: grid; place-items: center; font-weight: 700; font-size: 15px;
+  }
+  .card h2 { margin: 0; font-size: 18px; line-height: 1.3; }
+  .card .uk { margin: -6px 0 0; color: var(--muted); font-size: 13px; }
+  .acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 6px;
+    border-radius: 9px; padding: 8px 12px; font-size: 13.5px;
+    text-decoration: none; border: 1px solid transparent; cursor: pointer;
+  }
+  .btn.primary { background: var(--accent); color: #fff; }
+  .btn.primary:hover { background: #6d28d9; }
+  .btn.ghost { background: #fff; color: #374151; border-color: var(--line); }
+  .btn.ghost:hover { border-color: var(--accent-2); color: #5b21b6; }
+  .done { color: var(--ok); font-size: 12.5px; display: inline-flex; align-items: center; gap: 5px; }
+  section.extra { margin-top: 30px; }
+  .quiz-banner {
+    display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: space-between;
+    background: linear-gradient(135deg, #4c1d95 0%, #7c3aed 100%);
+    color: #fff; border-radius: 16px; padding: 22px 24px; margin-bottom: 22px;
+    box-shadow: 0 10px 26px rgba(76,29,149,.25);
+  }
+  .quiz-banner h2 { margin: 0 0 6px; font-size: 20px; }
+  .quiz-banner p { margin: 0; opacity: .85; font-size: 13.5px; line-height: 1.5; max-width: 520px; }
+  .quiz-banner .acts { display: flex; gap: 10px; flex-wrap: wrap; }
+  .quiz-banner .btn.primary { background: #fff; color: #5b21b6; }
+  .quiz-banner .btn.primary:hover { background: #f5f3ff; }
+  .quiz-banner .btn.ghost { background: transparent; color: #fff; border-color: rgba(255,255,255,.45); }
+  .quiz-banner .btn.ghost:hover { border-color: #fff; color: #fff; }
+  section.extra h3 { margin: 0 0 12px; font-size: 17px; }
+  .pill-row { display: flex; flex-wrap: wrap; gap: 10px; }
+  footer { margin: 34px 0 40px; color: var(--muted); font-size: 12.5px; line-height: 1.6; }
+  footer code { background: #e9eaee; padding: 1px 5px; border-radius: 4px; }
+  .note { background: #fff7ed; border: 1px solid #fed7aa; color: #9a3412; border-radius: 12px; padding: 14px 16px; font-size: 13px; line-height: 1.55; margin-top: 26px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-top">
+      <div>
+        <h1>Lietuvių kalba ukrainiečiams (A1–A2)</h1>
+        <p id="subtitle"></p>
+      </div>
+      <div class="langs" id="langs">
+        <button data-lang="ru">RU</button>
+        <button data-lang="uk">UK</button>
+        <button data-lang="lt">LT</button>
+      </div>
+    </div>
+    <div class="progress-line">
+      <span id="progress-label"></span>
+      <div class="bar"><i id="progress-bar"></i></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="quiz-banner">
+    <div>
+      <h2 id="quiz-title"></h2>
+      <p id="quiz-sub"></p>
+    </div>
+    <div class="acts">
+      <a class="btn primary" id="quiz-go" href="quiz/"></a>
+      <a class="btn ghost" id="quiz-overview" href="pages/baigiamasis-testas.html"></a>
+    </div>
+  </section>
+
+  <div class="grid" id="grid"></div>
+
+  <section class="extra">
+    <h3 id="extra-title"></h3>
+    <div class="pill-row" id="extras"></div>
+  </section>
+
+  <div class="note" id="rights"></div>
+
+  <footer>
+    <div id="source"></div>
+  </footer>
+</main>
+
+<script>
+  var COURSE = [
+    { n: 1,  title: 'Malonu susipažinti!',  uk: 'Приємно познайомитися!',  book: '01-malonu-susipazinti',  extras: [], dict: 'zodynas-01.pdf' },
+    { n: 2,  title: 'Mano šeima',           uk: 'Моя сім’я',               book: '02-mano-seima',          extras: [{ slug: '02-kryziazodis', kind: 'crossword' }], dict: 'zodynas-02.pdf' },
+    { n: 3,  title: 'Skanaus!',             uk: 'Смачного!',               book: '03-skanaus',             extras: [{ slug: '03-flashcards', kind: 'flashcards' }, { slug: '03-kryziazodis', kind: 'crossword' }], dict: 'zodynas-03.pdf' },
+    { n: 4,  title: 'Kur susitinkame?',     uk: 'Де зустрічаємося?',       book: '04-kur-susitinkame',     extras: [], dict: 'zodynas-04.pdf' },
+    { n: 5,  title: 'Koks jaukus butas!',   uk: 'Яка затишна квартира!',   book: '05-koks-jaukus-butas',   extras: [{ slug: '05-find-the-words', kind: 'words' }], dict: 'zodynas-05.pdf' },
+    { n: 6,  title: 'Puikiai atrodai!',     uk: 'Чудово виглядаєш!',       book: '06-puikiai-atrodai',     extras: [{ slug: '06-find-the-words', kind: 'words' }], dict: 'zodynas-06.pdf' },
+    { n: 7,  title: 'Gydytojau!',           uk: 'Лікарю!',                 book: '07-gydytojau',           extras: [], dict: 'zodynas-07.pdf' },
+    { n: 8,  title: 'Gal galite padėti?',   uk: 'Можете допомогти?',       book: '08-gal-galite-padeti',   extras: [], dict: 'zodynas-08.pdf' },
+    { n: 9,  title: 'Mano diena',           uk: 'Мій день',                book: '09-mano-diena',          extras: [], dict: 'zodynas-09.pdf' },
+    { n: 10, title: 'Mano laisvalaikis',    uk: 'Моє дозвілля',            book: '10-mano-laisvalaikis',   extras: [], dict: 'zodynas-10.pdf' }
+  ];
+
+  var I18N = {
+    ru: {
+      subtitle: 'Полная офлайн-копия интерактивного курса VDU: 10 уроков, кроссворды, флеш-карточки и словари. Работает без интернета.',
+      progress: function (d, t) { return 'Пройдено уроков: ' + d + ' из ' + t; },
+      book: 'Открыть урок',
+      dictionary: 'Словарь PDF',
+      extraTitle: 'Дополнительные материалы',
+      intro: 'Вводная страница',
+      quiz: 'Итоговый тест (обзор)',
+      quizTitle: 'Итоговый тест: тренажёр',
+      quizSub: '60 вопросов с правильными ответами. Тренировка, экзамен и повтор ошибок — полностью офлайн.',
+      quizGo: 'Пройти тест',
+      quizOverview: 'Обзор в Moodle',
+      kinds: { crossword: 'Кроссворд', flashcards: 'Флеш-карточки', words: 'Найди слова' },
+      open: 'Открыть',
+      rights: 'Материалы принадлежат Витовту Великому университету (VDU) и авторам курса: L. Kamandulytė-Merfeldienė, T. Ringailienė, J. Kazlauskas. Эта папка — личная офлайн-копия для повторения; публиковать или распространять её нельзя.',
+      source: 'Источник: openstudies.vdu.lt, курс «Lietuvių kalba ukrainiečiams (A1–A2)». Скачано: ' + new Date(document.lastModified).toLocaleDateString('ru-RU') + '. Запуск: <code>python3 -m http.server</code> в этой папке, затем <code>http://localhost:8000</code>.',
+      done: 'Просмотрено'
+    },
+    uk: {
+      subtitle: 'Повна офлайн-копія інтерактивного курсу VDU: 10 уроків, кросворди, флеш-картки та словники. Працює без інтернету.',
+      progress: function (d, t) { return 'Пройдено уроків: ' + d + ' з ' + t; },
+      book: 'Відкрити урок',
+      dictionary: 'Словник PDF',
+      extraTitle: 'Додаткові матеріали',
+      intro: 'Вступна сторінка',
+      quiz: 'Підсумковий тест (огляд)',
+      quizTitle: 'Підсумковий тест: тренажер',
+      quizSub: '60 питань з правильними відповідями. Тренування, іспит і повтор помилок — повністю офлайн.',
+      quizGo: 'Пройти тест',
+      quizOverview: 'Огляд у Moodle',
+      kinds: { crossword: 'Кросворд', flashcards: 'Флеш-картки', words: 'Знайди слова' },
+      open: 'Відкрити',
+      rights: 'Матеріали належать Університету Вітовта Великого (VDU) та авторам курсу: L. Kamandulytė-Merfeldienė, T. Ringailienė, J. Kazlauskas. Ця тека — особиста офлайн-копія для повторення; публікувати чи поширювати її не можна.',
+      source: 'Джерело: openstudies.vdu.lt, курс «Lietuvių kalba ukrainiečiams (A1–A2)». Завантажено: ' + new Date(document.lastModified).toLocaleDateString('uk-UA') + '. Запуск: <code>python3 -m http.server</code> у цій теці, далі <code>http://localhost:8000</code>.',
+      done: 'Переглянуто'
+    },
+    lt: {
+      subtitle: 'Visas interaktyvaus VDU kurso archyvas: 10 pamokų, kryžiažodžiai, kortelės ir žodynai. Veikia be interneto.',
+      progress: function (d, t) { return 'Peržiūrėta pamokų: ' + d + ' iš ' + t; },
+      book: 'Atidaryti pamoką',
+      dictionary: 'Žodynas PDF',
+      extraTitle: 'Papildoma medžiaga',
+      intro: 'Įvadinis puslapis',
+      quiz: 'Baigiamasis testas (apžvalga)',
+      quizTitle: 'Baigiamasis testas: treniruoklis',
+      quizSub: '60 klausimų su teisingais atsakymais. Treniruotė, egzaminas ir klaidų kartojimas — visiškai neprisijungus.',
+      quizGo: 'Atlikti testą',
+      quizOverview: 'Apžvalga Moodle',
+      kinds: { crossword: 'Kryžiažodis', flashcards: 'Kortelės', words: 'Rask žodžius' },
+      open: 'Atidaryti',
+      rights: 'Medžiaga priklauso Vytauto Didžiojo universitetui (VDU) ir kurso autoriams: L. Kamandulytė-Merfeldienė, T. Ringailienė, J. Kazlauskas. Šis katalogas – asmeninė kopija kartojimui; skelbti ar platinti draudžiama.',
+      source: 'Šaltinis: openstudies.vdu.lt, kursas „Lietuvių kalba ukrainiečiams (A1–A2)“. Atsisiųsta: ' + new Date(document.lastModified).toLocaleDateString('lt-LT') + '. Paleidimas: <code>python3 -m http.server</code> šiame kataloge, tada <code>http://localhost:8000</code>.',
+      done: 'Peržiūrėta'
+    }
+  };
+
+  var lang = localStorage.getItem('ltk:lang') || 'ru';
+
+  function visited() {
+    try { return JSON.parse(localStorage.getItem('ltk:visited') || '[]'); } catch (e) { return []; }
+  }
+
+  function label(slug) {
+    var m = {
+      '02-kryziazodis': 'crossword', '03-kryziazodis': 'crossword',
+      '03-flashcards': 'flashcards',
+      '05-find-the-words': 'words', '06-find-the-words': 'words'
+    };
+    return m[slug] || '';
+  }
+
+  function titleOf(slug) {
+    for (var i = 0; i < COURSE.length; i++) {
+      if (COURSE[i].book === slug) return COURSE[i].title;
+      for (var j = 0; j < COURSE[i].extras.length; j++) {
+        if (COURSE[i].extras[j].slug === slug) return COURSE[i].title + ' — ' + I18N[lang].kinds[label(slug)];
+      }
+    }
+    return slug;
+  }
+
+  function render() {
+    var t = I18N[lang];
+    document.documentElement.lang = lang;
+    document.getElementById('subtitle').textContent = t.subtitle;
+    document.querySelectorAll('#langs button').forEach(function (b) {
+      b.classList.toggle('active', b.dataset.lang === lang);
+    });
+
+    var v = visited();
+    var grid = document.getElementById('grid');
+    grid.innerHTML = COURSE.map(function (l) {
+      var done = v.indexOf(l.book) !== -1;
+      var extras = l.extras.map(function (e) {
+        return '<a class="btn ghost" href="viewer.html?p=' + e.slug + '&lang=' + lang + '&t=' + encodeURIComponent(titleOf(e.slug)) + '">' +
+          t.kinds[label(e.slug)] + '</a>';
+      }).join('');
+      return '<article class="card">' +
+        '<div style="display:flex;gap:12px;align-items:center">' +
+          '<div class="num">' + l.n + '</div>' +
+          '<div>' +
+            '<h2>' + l.title + '</h2>' +
+            '<p class="uk">' + l.uk + '</p>' +
+          '</div>' +
+        '</div>' +
+        '<div class="acts">' +
+          '<a class="btn primary" href="viewer.html?p=' + l.book + '&lang=' + lang + '&t=' + encodeURIComponent(l.title) + '">' + t.book + '</a>' +
+          extras +
+          '<a class="btn ghost" href="raw/' + l.dict + '" target="_blank">' + t.dictionary + '</a>' +
+        '</div>' +
+        (done ? '<span class="done">✓ ' + t.done + '</span>' : '') +
+      '</article>';
+    }).join('');
+
+    document.getElementById('quiz-title').textContent = t.quizTitle;
+    document.getElementById('quiz-sub').textContent = t.quizSub;
+    document.getElementById('quiz-go').textContent = t.quizGo;
+    document.getElementById('quiz-overview').textContent = t.quizOverview;
+
+    document.getElementById('extra-title').textContent = t.extraTitle;
+    document.getElementById('extras').innerHTML =
+      '<a class="btn ghost" href="pages/apie-priemone.html">' + t.intro + '</a>' +
+      '<a class="btn ghost" href="raw/zodynas-bendras.pdf" target="_blank">Lietuvių–ukrainiečių žodynas (PDF)</a>' +
+      '<a class="btn ghost" href="raw/gramatika.pdf" target="_blank">Gramatikos lentelės (PDF)</a>' +
+      '<a class="btn ghost" href="raw/ms-lt-klaviatura.pdf" target="_blank">Lietuviška klaviatūra MS (PDF)</a>';
+
+    document.getElementById('rights').textContent = t.rights;
+    document.getElementById('source').innerHTML = t.source;
+
+    var total = COURSE.length;
+    var d = COURSE.filter(function (l) { return v.indexOf(l.book) !== -1; }).length;
+    document.getElementById('progress-label').textContent = t.progress(d, total);
+    document.getElementById('progress-bar').style.width = (d / total * 100) + '%';
+  }
+
+  document.getElementById('langs').addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (!b) return;
+    lang = b.dataset.lang;
+    localStorage.setItem('ltk:lang', lang);
+    render();
+  });
+
+  render();
+</script>
+</body>
+</html>

@@ -1,0 +1,370 @@
+[
+  {
+    "lt": "administratorius, administratorė",
+    "uk": "адміністратор, адміністраторка"
+  },
+  {
+    "lt": "alga",
+    "uk": "зарплата"
+  },
+  {
+    "lt": "anksti",
+    "uk": "рано"
+  },
+  {
+    "lt": "atidarytas, atidaryta",
+    "uk": "відкритий, відкрита"
+  },
+  {
+    "lt": "atlyginimas",
+    "uk": "зарплата"
+  },
+  {
+    "lt": "atsikelti, atsikelia, atsikėlė",
+    "uk": "вставати, встає, встав / встала"
+  },
+  {
+    "lt": "bedarbis, bedarbė",
+    "uk": "безробітний, безробітна"
+  },
+  {
+    "lt": "bendradarbis, bendradarbė",
+    "uk": "співробітник, співробітниця, колега"
+  },
+  {
+    "lt": "dabar",
+    "uk": "зараз"
+  },
+  {
+    "lt": "dalyvauti, dalyvauja, dalyvavo",
+    "uk": "брати участь, бере участь, брав / брала участь"
+  },
+  {
+    "lt": "darbas",
+    "uk": "робота"
+  },
+  {
+    "lt": "darbo laikas",
+    "uk": "робочий час"
+  },
+  {
+    "lt": "darbo pokalbis",
+    "uk": "співбесіда"
+  },
+  {
+    "lt": "darbuotojas, darbuotoja",
+    "uk": "працівник, працівниця"
+  },
+  {
+    "lt": "data",
+    "uk": "дата"
+  },
+  {
+    "lt": "dažnai",
+    "uk": "часто"
+  },
+  {
+    "lt": "dienos rutina",
+    "uk": "розпорядок дня"
+  },
+  {
+    "lt": "direktorius, direktorė",
+    "uk": "директор, директорка"
+  },
+  {
+    "lt": "etatas",
+    "uk": "ставка (робоче місце)"
+  },
+  {
+    "lt": "gyvenimo aprašymas",
+    "uk": "резюме"
+  },
+  {
+    "lt": "išsimaudyti, išsimaudo, išsimaudė",
+    "uk": "купатися (приймати ванну / душ), купається, покупався/покупалася"
+  },
+  {
+    "lt": "kalendorius",
+    "uk": "календар"
+  },
+  {
+    "lt": "kartais",
+    "uk": "іноді"
+  },
+  {
+    "lt": "kasdien",
+    "uk": "щодня"
+  },
+  {
+    "lt": "klaviatūra",
+    "uk": "клавіатура"
+  },
+  {
+    "lt": "kolega, kolegė",
+    "uk": "співробітник, співробітниця, колега"
+  },
+  {
+    "lt": "komandiruotė",
+    "uk": "відрядження"
+  },
+  {
+    "lt": "kompiuteris",
+    "uk": "комп’ютер"
+  },
+  {
+    "lt": "kopija",
+    "uk": "копія"
+  },
+  {
+    "lt": "kopijavimo aparatas",
+    "uk": "копіювальний апарат"
+  },
+  {
+    "lt": "kursai",
+    "uk": "курси"
+  },
+  {
+    "lt": "laikas",
+    "uk": "час"
+  },
+  {
+    "lt": "laikrodis",
+    "uk": "годинник"
+  },
+  {
+    "lt": "laisva diena",
+    "uk": "вихідний день"
+  },
+  {
+    "lt": "laisvas, laisva",
+    "uk": "вільний, вільна"
+  },
+  {
+    "lt": "minutė",
+    "uk": "хвилина"
+  },
+  {
+    "lt": "niekada",
+    "uk": "ніколи"
+  },
+  {
+    "lt": "nunešti, nuneša, nunešė (kam? ką?)",
+    "uk": "віднести, відносить, відніс / віднесла"
+  },
+  {
+    "lt": "nusiprausti, nusiprausia, nusiprausė",
+    "uk": "вмиватися, вмивається, вмився / вмилася"
+  },
+  {
+    "lt": "nusiskusti, nusiskuta, nusiskuto",
+    "uk": "голитися, голиться, поголився/поголилася"
+  },
+  {
+    "lt": "pabusti, pabunda, pabudo",
+    "uk": "прокинутися, прокидається, прокинувся / прокинулася"
+  },
+  {
+    "lt": "pailsėjęs, pailsėjusi",
+    "uk": "той, що відпочив / відпочила"
+  },
+  {
+    "lt": "pasakyti, pasako, pasakė (kam? ką?)",
+    "uk": "сказати, каже, сказав / сказала"
+  },
+  {
+    "lt": "pasibaigti, pasibaigia, pasibaigė",
+    "uk": "закінчуватися, закінчується, закінчився / закінчилася"
+  },
+  {
+    "lt": "pasidažyti, pasidažo, pasidažė (ką?)",
+    "uk": "нафарбуватися, фарбується, нафарбувався / нафарбувалася"
+  },
+  {
+    "lt": "paskui",
+    "uk": "потім, після цього"
+  },
+  {
+    "lt": "pavaduotojas, pavaduotoja",
+    "uk": "заступник, заступниця"
+  },
+  {
+    "lt": "pavargęs, pavargusi",
+    "uk": "втомлений, втомлена"
+  },
+  {
+    "lt": "pelė",
+    "uk": "мишка"
+  },
+  {
+    "lt": "pieštukas",
+    "uk": "олівець"
+  },
+  {
+    "lt": "pietų pertrauka",
+    "uk": "обідня перерва"
+  },
+  {
+    "lt": "pirmiausia",
+    "uk": "спочатку"
+  },
+  {
+    "lt": "po to",
+    "uk": "потім, після цього"
+  },
+  {
+    "lt": "popieriaus lapas",
+    "uk": "аркуш паперу"
+  },
+  {
+    "lt": "popierius",
+    "uk": "папір"
+  },
+  {
+    "lt": "poryt",
+    "uk": "післязавтра"
+  },
+  {
+    "lt": "prasidėti, prasideda, prasidėjo",
+    "uk": "починатися, починається, почався / почалася"
+  },
+  {
+    "lt": "retai",
+    "uk": "рідко"
+  },
+  {
+    "lt": "ryt",
+    "uk": "завтра"
+  },
+  {
+    "lt": "rytoj",
+    "uk": "завтра"
+  },
+  {
+    "lt": "sekundė",
+    "uk": "секунда"
+  },
+  {
+    "lt": "skyrius",
+    "uk": "відділ"
+  },
+  {
+    "lt": "spausdintuvas",
+    "uk": "принтер"
+  },
+  {
+    "lt": "sportuoti, sportuoja, sportuoja",
+    "uk": "займатися спортом, займається, займався / займалася"
+  },
+  {
+    "lt": "susirinkimas",
+    "uk": "збори, нарада"
+  },
+  {
+    "lt": "susirinkti, susirenka, susirinko",
+    "uk": "збиратися, збирається, зібрався / зібралася"
+  },
+  {
+    "lt": "susišukuoti, susišukuoja, susišukavo (ką?)",
+    "uk": "розчісувати, розчісує, розчесав / розчесала"
+  },
+  {
+    "lt": "šiandien",
+    "uk": "сьогодні"
+  },
+  {
+    "lt": "tada",
+    "uk": "тоді"
+  },
+  {
+    "lt": "trintukas",
+    "uk": "гумка (стирачка)"
+  },
+  {
+    "lt": "tušinukas",
+    "uk": "ручка"
+  },
+  {
+    "lt": "uždarytas, uždaryta",
+    "uk": "закритий, закрита"
+  },
+  {
+    "lt": "užmigti, užmiega, užmigo",
+    "uk": "заснути, засинає, заснув / заснула"
+  },
+  {
+    "lt": "užporyt",
+    "uk": "через два дні"
+  },
+  {
+    "lt": "užrašų knygelė",
+    "uk": "записник"
+  },
+  {
+    "lt": "užsiėmęs, užsiėmusi",
+    "uk": "зайнятий, зайнята"
+  },
+  {
+    "lt": "užvakar",
+    "uk": "позавчора"
+  },
+  {
+    "lt": "vadovas, vadovė",
+    "uk": "керівник, керівниця"
+  },
+  {
+    "lt": "vakar",
+    "uk": "вчора"
+  },
+  {
+    "lt": "valanda",
+    "uk": "година"
+  },
+  {
+    "lt": "vedėjas, vedėja",
+    "uk": "завідувач, завідувачка"
+  },
+  {
+    "lt": "vėlai",
+    "uk": "пізно"
+  },
+  {
+    "lt": "visada",
+    "uk": "завжди"
+  },
+  {
+    "lt": "žadintuvas",
+    "uk": "будильник"
+  },
+  {
+    "lt": "atleisti, atleidžia, atleido iš darbo",
+    "uk": "звільнити, звільняє, звільнив / звільнила з роботи"
+  },
+  {
+    "lt": "dalyvauti, dalyvauja, dalyvavo darbo pokalbyje",
+    "uk": "брати участь, бере участь, брав / брала участь у співбесіді"
+  },
+  {
+    "lt": "darbas kontaktiniu būdu / darbas kontaktu",
+    "uk": "робота в офісі / робота контактно"
+  },
+  {
+    "lt": "darbas nuotoliniu būdu / darbas nuotoliu",
+    "uk": "робота дистанційно / робота на відстані"
+  },
+  {
+    "lt": "eiti miegoti, eina miegoti, ėjo miegoti",
+    "uk": "лягати спати, лягає спати, ліг спати"
+  },
+  {
+    "lt": "išsivalyti, išsivalo, išsivalė (ką?) dantis",
+    "uk": "чистити, чистить, почистив / почистила зуби"
+  },
+  {
+    "lt": "priimti, priima, priėmė į darbą",
+    "uk": "прийняти, приймає, прийняв / прийняла на роботу"
+  },
+  {
+    "lt": "susišukuoti, susišukuoja, susišukavo (ką?) plaukus",
+    "uk": "розчісувати, розчісує, розчесав / розчесала волосся"
+  }
+]

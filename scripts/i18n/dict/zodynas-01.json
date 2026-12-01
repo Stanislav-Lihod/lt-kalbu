@@ -1,0 +1,382 @@
+[
+  {
+    "lt": "ačiū",
+    "uk": "дякую"
+  },
+  {
+    "lt": "angliškai",
+    "uk": "англійською мовою"
+  },
+  {
+    "lt": "aštuoni",
+    "uk": "вісім"
+  },
+  {
+    "lt": "ate",
+    "uk": "па-па"
+  },
+  {
+    "lt": "atsiprašau",
+    "uk": "вибачте"
+  },
+  {
+    "lt": "būti, yra, buvo",
+    "uk": "бути, є, був (була)"
+  },
+  {
+    "lt": "čia",
+    "uk": "тут"
+  },
+  {
+    "lt": "dėkui",
+    "uk": "дякую"
+  },
+  {
+    "lt": "dešimt",
+    "uk": "десять"
+  },
+  {
+    "lt": "devyni",
+    "uk": "дев’ять"
+  },
+  {
+    "lt": "du",
+    "uk": "два"
+  },
+  {
+    "lt": "gerai",
+    "uk": "добре"
+  },
+  {
+    "lt": "iki",
+    "uk": "до зустрічі"
+  },
+  {
+    "lt": "ir",
+    "uk": "і"
+  },
+  {
+    "lt": "ispaniškai",
+    "uk": "іспанською мовою"
+  },
+  {
+    "lt": "itališkai",
+    "uk": "італійською мовою"
+  },
+  {
+    "lt": "kalba",
+    "uk": "мова"
+  },
+  {
+    "lt": "kalbėti, kalba, kalbėjo",
+    "uk": "говорити, говорить, говорив (говорила)"
+  },
+  {
+    "lt": "keturi",
+    "uk": "чотири"
+  },
+  {
+    "lt": "labanakt",
+    "uk": "на добраніч"
+  },
+  {
+    "lt": "labas",
+    "uk": "привіт"
+  },
+  {
+    "lt": "lietuvė",
+    "uk": "литовка"
+  },
+  {
+    "lt": "lietuvis",
+    "uk": "литовець"
+  },
+  {
+    "lt": "lietuviškai",
+    "uk": "литовською мовою"
+  },
+  {
+    "lt": "malonu",
+    "uk": "приємно"
+  },
+  {
+    "lt": "mano",
+    "uk": "мій"
+  },
+  {
+    "lt": "miestas",
+    "uk": "місто"
+  },
+  {
+    "lt": "ne",
+    "uk": "ні"
+  },
+  {
+    "lt": "neblogai",
+    "uk": "непогано"
+  },
+  {
+    "lt": "normaliai",
+    "uk": "нормально"
+  },
+  {
+    "lt": "nulis",
+    "uk": "нуль"
+  },
+  {
+    "lt": "parašas",
+    "uk": "підпис"
+  },
+  {
+    "lt": "penki",
+    "uk": "п’ять"
+  },
+  {
+    "lt": "pilietybė",
+    "uk": "громадянство"
+  },
+  {
+    "lt": "prancūziškai",
+    "uk": "французькою мовою"
+  },
+  {
+    "lt": "prašau",
+    "uk": "будь ласка, прошу"
+  },
+  {
+    "lt": "puikiai",
+    "uk": "чудово"
+  },
+  {
+    "lt": "sėkmės",
+    "uk": "щасти"
+  },
+  {
+    "lt": "septyni",
+    "uk": "сім"
+  },
+  {
+    "lt": "skaičius",
+    "uk": "числа"
+  },
+  {
+    "lt": "suprasti, supranta, suprato",
+    "uk": "розуміти, розуміє, зрозумів (зрозуміла)"
+  },
+  {
+    "lt": "šalis",
+    "uk": "країна"
+  },
+  {
+    "lt": "šeši",
+    "uk": "шість"
+  },
+  {
+    "lt": "šiek tiek",
+    "uk": "трішки"
+  },
+  {
+    "lt": "taip",
+    "uk": "так"
+  },
+  {
+    "lt": "tautybė",
+    "uk": "національність"
+  },
+  {
+    "lt": "tavo",
+    "uk": "твій"
+  },
+  {
+    "lt": "trys",
+    "uk": "три"
+  },
+  {
+    "lt": "truputį",
+    "uk": "трохи"
+  },
+  {
+    "lt": "ukrainietė",
+    "uk": "українка"
+  },
+  {
+    "lt": "ukrainietis",
+    "uk": "українець"
+  },
+  {
+    "lt": "ukrainietiškai",
+    "uk": "українською мовою"
+  },
+  {
+    "lt": "vienas",
+    "uk": "один"
+  },
+  {
+    "lt": "viso",
+    "uk": "бувай"
+  },
+  {
+    "lt": "vokiškai",
+    "uk": "німецькою мовою"
+  },
+  {
+    "lt": "Aš esu iš Ukrainos.",
+    "uk": "Я з України."
+  },
+  {
+    "lt": "Aš esu...",
+    "uk": "Я..."
+  },
+  {
+    "lt": "Aš mokausi lietuvių kalbos.",
+    "uk": "Я вивчаю литовську мову."
+  },
+  {
+    "lt": "Aš nesuprantu lietuviškai.",
+    "uk": "Я не розумію литовською."
+  },
+  {
+    "lt": "Gal gali pakartoti?",
+    "uk": "Ти можеш повторити?"
+  },
+  {
+    "lt": "Gal galite pakartoti?",
+    "uk": "Ви можете повторити?"
+  },
+  {
+    "lt": "Iki pasimatymo!",
+    "uk": "До побачення!"
+  },
+  {
+    "lt": "Iš kur Jūs esate?",
+    "uk": "Звідки Ви?"
+  },
+  {
+    "lt": "Iš kur tu esi?",
+    "uk": "Звідки ти?"
+  },
+  {
+    "lt": "Kaip sekasi?",
+    "uk": "Як справи?"
+  },
+  {
+    "lt": "Kokia Jūsų pavardė?",
+    "uk": "Як Ваше прізвище?"
+  },
+  {
+    "lt": "Kokia tavo pavardė?",
+    "uk": "Як твоє прізвище?"
+  },
+  {
+    "lt": "Koks Jūsų adresas?",
+    "uk": "Яка Ваша адреса?"
+  },
+  {
+    "lt": "Koks Jūsų elektroninis paštas?",
+    "uk": "Яка Ваша електронна пошта?"
+  },
+  {
+    "lt": "Koks Jūsų telefono numeris?",
+    "uk": "Який Ваш номер телефону?"
+  },
+  {
+    "lt": "Koks Jūsų vardas?",
+    "uk": "Як Вас звуть?"
+  },
+  {
+    "lt": "Koks tavo adresas?",
+    "uk": "Яка твоя адреса?"
+  },
+  {
+    "lt": "Koks tavo elektroninis paštas?",
+    "uk": "Яка твоя електронна пошта?"
+  },
+  {
+    "lt": "Koks tavo telefono numeris?",
+    "uk": "Який твій номер телефону?"
+  },
+  {
+    "lt": "Koks tavo vardas?",
+    "uk": "Як тебе звуть?"
+  },
+  {
+    "lt": "Laba diena!",
+    "uk": "Добрий день!"
+  },
+  {
+    "lt": "Labai gerai!",
+    "uk": "Дуже добре!"
+  },
+  {
+    "lt": "Labas rytas!",
+    "uk": "Доброго ранку!"
+  },
+  {
+    "lt": "Labas vakaras!",
+    "uk": "Добрий вечір!"
+  },
+  {
+    "lt": "Malonu susipažinti!",
+    "uk": "Приємно познайомитися!"
+  },
+  {
+    "lt": "Man taip pat!",
+    "uk": "Мені теж!"
+  },
+  {
+    "lt": "Mano adresas yra...",
+    "uk": "Моя адреса..."
+  },
+  {
+    "lt": "Mano elektroninis paštas yra...",
+    "uk": "Моя електронна пошта..."
+  },
+  {
+    "lt": "Mano pavardė yra...",
+    "uk": "Моє прізвище..."
+  },
+  {
+    "lt": "Mano pavardė yra...",
+    "uk": "Моє прізвище..."
+  },
+  {
+    "lt": "Mano telefono numeris yra...",
+    "uk": "Мій номер телефону..."
+  },
+  {
+    "lt": "Mano vardas yra...",
+    "uk": "Мене звати..."
+  },
+  {
+    "lt": "Nėra už ką!",
+    "uk": "Нема за що!"
+  },
+  {
+    "lt": "Nieko tokio.",
+    "uk": "Нічого страшного."
+  },
+  {
+    "lt": "O (kaip) Jums?",
+    "uk": "А як у Вас?"
+  },
+  {
+    "lt": "O (kaip) tau?",
+    "uk": "А як у тебе?"
+  },
+  {
+    "lt": "O Jūsų?",
+    "uk": "А Ваше?"
+  },
+  {
+    "lt": "O tavo?",
+    "uk": "А твоє?"
+  },
+  {
+    "lt": "Šiaip sau.",
+    "uk": "Так собі"
+  },
+  {
+    "lt": "Viso gero!",
+    "uk": "На все добре!"
+  }
+]

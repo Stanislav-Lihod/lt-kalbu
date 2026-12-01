@@ -1,0 +1,458 @@
+[
+  {
+    "lt": "aikštė",
+    "uk": "площа"
+  },
+  {
+    "lt": "ambasada",
+    "uk": "посольство"
+  },
+  {
+    "lt": "antradienis",
+    "uk": "вівторок"
+  },
+  {
+    "lt": "aštuoniasdešimt",
+    "uk": "вісімдесят"
+  },
+  {
+    "lt": "aštuoniolika",
+    "uk": "вісімнадцать"
+  },
+  {
+    "lt": "autobusas",
+    "uk": "автобус"
+  },
+  {
+    "lt": "autobusų stotis",
+    "uk": "автобусна станція"
+  },
+  {
+    "lt": "automobilis",
+    "uk": "автомобіль, машина"
+  },
+  {
+    "lt": "bankas",
+    "uk": "банк"
+  },
+  {
+    "lt": "baseinas",
+    "uk": "бассейн"
+  },
+  {
+    "lt": "bauda",
+    "uk": "штраф"
+  },
+  {
+    "lt": "bažnyčia",
+    "uk": "церква"
+  },
+  {
+    "lt": "biblioteka",
+    "uk": "бібліотека"
+  },
+  {
+    "lt": "bilietas",
+    "uk": "квиток"
+  },
+  {
+    "lt": "boltas",
+    "uk": "болт"
+  },
+  {
+    "lt": "brangus, brangi",
+    "uk": "дорогий, дорогa"
+  },
+  {
+    "lt": "centas",
+    "uk": "цент"
+  },
+  {
+    "lt": "dešinėje",
+    "uk": "праворуч"
+  },
+  {
+    "lt": "dešinėn",
+    "uk": "направо"
+  },
+  {
+    "lt": "devyniasdešimt",
+    "uk": "девʼяносто"
+  },
+  {
+    "lt": "devyniolika",
+    "uk": "девʼятнадцять"
+  },
+  {
+    "lt": "diena",
+    "uk": "день"
+  },
+  {
+    "lt": "dvidešimt",
+    "uk": "двадцять"
+  },
+  {
+    "lt": "dvylika",
+    "uk": "дванадцять"
+  },
+  {
+    "lt": "dviratis",
+    "uk": "велосипед"
+  },
+  {
+    "lt": "euras",
+    "uk": "євро"
+  },
+  {
+    "lt": "fontanas",
+    "uk": "фонтан"
+  },
+  {
+    "lt": "gatvė",
+    "uk": "вулиця"
+  },
+  {
+    "lt": "geležinkelio stotis",
+    "uk": "залізнична станція"
+  },
+  {
+    "lt": "grožio salonas",
+    "uk": "косметичний салон"
+  },
+  {
+    "lt": "kairėje",
+    "uk": "ліворуч"
+  },
+  {
+    "lt": "kairėn",
+    "uk": "наліво"
+  },
+  {
+    "lt": "katedra",
+    "uk": "собор"
+  },
+  {
+    "lt": "keltas",
+    "uk": "пором"
+  },
+  {
+    "lt": "keturiasdešimt",
+    "uk": "сорок"
+  },
+  {
+    "lt": "keturiolika",
+    "uk": "чотирнадцять"
+  },
+  {
+    "lt": "ketvirtadienis",
+    "uk": "четвер"
+  },
+  {
+    "lt": "kinas",
+    "uk": "кінотеатр"
+  },
+  {
+    "lt": "kino teatras",
+    "uk": "кінотеатр"
+  },
+  {
+    "lt": "kioskas",
+    "uk": "кіоск"
+  },
+  {
+    "lt": "kirpykla",
+    "uk": "перукарня"
+  },
+  {
+    "lt": "knygynas",
+    "uk": "книжковий магазин"
+  },
+  {
+    "lt": "kryptis",
+    "uk": "напрямок"
+  },
+  {
+    "lt": "kviesti, kviečia, kvietė (ką?)",
+    "uk": "кликати, кличе, кликав / кликала"
+  },
+  {
+    "lt": "laivas",
+    "uk": "корабель"
+  },
+  {
+    "lt": "lėktuvas",
+    "uk": "літак"
+  },
+  {
+    "lt": "ligoninė",
+    "uk": "лікарня"
+  },
+  {
+    "lt": "mašina",
+    "uk": "автомобіль, машина"
+  },
+  {
+    "lt": "mieste",
+    "uk": "мі́сто"
+  },
+  {
+    "lt": "motociklas",
+    "uk": "мотоцикл"
+  },
+  {
+    "lt": "muziejus",
+    "uk": "музей"
+  },
+  {
+    "lt": "nuolaida",
+    "uk": "знижка"
+  },
+  {
+    "lt": "oro uostas",
+    "uk": "аеропорт"
+  },
+  {
+    "lt": "parduotuvė",
+    "uk": "магазин"
+  },
+  {
+    "lt": "parkas",
+    "uk": "парк"
+  },
+  {
+    "lt": "paspirtukas",
+    "uk": "самокат"
+  },
+  {
+    "lt": "pasukti, pasuka, pasuko",
+    "uk": "завертати, завертає, завернув / завернула"
+  },
+  {
+    "lt": "paštas",
+    "uk": "пошта"
+  },
+  {
+    "lt": "penkiasdešimt",
+    "uk": "пʼятдесят"
+  },
+  {
+    "lt": "penkiolika",
+    "uk": "пʼятнадцять"
+  },
+  {
+    "lt": "penktadienis",
+    "uk": "п’ятниця"
+  },
+  {
+    "lt": "pigus, pigi",
+    "uk": "дешевий, дешева"
+  },
+  {
+    "lt": "pilis",
+    "uk": "палац"
+  },
+  {
+    "lt": "pirmadienis",
+    "uk": "понеділок"
+  },
+  {
+    "lt": "plaukti, plaukia, plaukė (kuo? / su kuo?)",
+    "uk": "плисти, пливе, плив / пливла"
+  },
+  {
+    "lt": "poliklinika",
+    "uk": "поліклініка"
+  },
+  {
+    "lt": "prospektas",
+    "uk": "проспект"
+  },
+  {
+    "lt": "rytas",
+    "uk": "ранок"
+  },
+  {
+    "lt": "rotušė",
+    "uk": "ратуша"
+  },
+  {
+    "lt": "savaitė",
+    "uk": "тиждень"
+  },
+  {
+    "lt": "sekmadienis",
+    "uk": "неділя"
+  },
+  {
+    "lt": "septyniasdešimt",
+    "uk": "сімдесят"
+  },
+  {
+    "lt": "septyniolika",
+    "uk": "сімнадцять"
+  },
+  {
+    "lt": "skambinti, skambina, skambino (kam?)",
+    "uk": "телефонувати, телефонує, телефонував / телефонувала"
+  },
+  {
+    "lt": "skristi, skrenda, skrido (kuo? / su kuo?)",
+    "uk": "летіти, летить, летів / летіла"
+  },
+  {
+    "lt": "skubėti, skuba, skubėjo",
+    "uk": "спішити, спішить, спішив / спішила"
+  },
+  {
+    "lt": "sporto klubas",
+    "uk": "спортзал"
+  },
+  {
+    "lt": "stadionas",
+    "uk": "стадіон"
+  },
+  {
+    "lt": "stotelė",
+    "uk": "зупинка"
+  },
+  {
+    "lt": "sukti, suka, suko",
+    "uk": "повертати, повертає, повертав / повертала"
+  },
+  {
+    "lt": "susitikti, susitinka, susitiko",
+    "uk": "зустрічати, зустрічає, зустрів / зустріла"
+  },
+  {
+    "lt": "sustoti, sustoja, sustojo",
+    "uk": "зупинятися, зупиняється, зупинився / зупинилася"
+  },
+  {
+    "lt": "šešiasdešimt",
+    "uk": "шістдесят"
+  },
+  {
+    "lt": "šešiolika",
+    "uk": "шістнадцять"
+  },
+  {
+    "lt": "šeštadienis",
+    "uk": "субота"
+  },
+  {
+    "lt": "šimtas",
+    "uk": "сто"
+  },
+  {
+    "lt": "taksi",
+    "uk": "таксі"
+  },
+  {
+    "lt": "teatras",
+    "uk": "театр"
+  },
+  {
+    "lt": "tiesiai",
+    "uk": "прямо"
+  },
+  {
+    "lt": "tiltas",
+    "uk": "міст"
+  },
+  {
+    "lt": "transportas",
+    "uk": "транспорт"
+  },
+  {
+    "lt": "traukinių stotis",
+    "uk": "залізнична станція"
+  },
+  {
+    "lt": "trečiadienis",
+    "uk": "середа"
+  },
+  {
+    "lt": "trylika",
+    "uk": "тринадцять"
+  },
+  {
+    "lt": "trisdešimt",
+    "uk": "тридцять"
+  },
+  {
+    "lt": "troleibusas",
+    "uk": "тролейбус"
+  },
+  {
+    "lt": "tūkstantis",
+    "uk": "тисяча"
+  },
+  {
+    "lt": "turgus",
+    "uk": "ринок"
+  },
+  {
+    "lt": "uostas",
+    "uk": "порт"
+  },
+  {
+    "lt": "upė",
+    "uk": "річка"
+  },
+  {
+    "lt": "vaikų darželis",
+    "uk": "дитячий садок"
+  },
+  {
+    "lt": "vaistinė",
+    "uk": "аптека"
+  },
+  {
+    "lt": "vakaras",
+    "uk": "вечір"
+  },
+  {
+    "lt": "važiuoti, važiuoja, važiavo (kuo? / su kuo?)",
+    "uk": "їхати, їде, їхав / їхала"
+  },
+  {
+    "lt": "vėluoti, vėluoja, vėlavo",
+    "uk": "запізнюватися, запізнюється, запізнювався / запізнювалась"
+  },
+  {
+    "lt": "vienuolika",
+    "uk": "одинадцять"
+  },
+  {
+    "lt": "viešbutis",
+    "uk": "готель"
+  },
+  {
+    "lt": "vieta",
+    "uk": "місце"
+  },
+  {
+    "lt": "į dešinę",
+    "uk": "направо"
+  },
+  {
+    "lt": "į kairę",
+    "uk": "наліво"
+  },
+  {
+    "lt": "keleivių kontrolė",
+    "uk": "контроль пасажирів"
+  },
+  {
+    "lt": "Kiek kainuoja?",
+    "uk": "Скільки коштує?"
+  },
+  {
+    "lt": "moksleivio pažymėjimas",
+    "uk": "учнівський квиток"
+  },
+  {
+    "lt": "studento pažymėjimas",
+    "uk": "студентський квиток"
+  }
+]

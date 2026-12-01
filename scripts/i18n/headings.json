@@ -1,0 +1,1159 @@
+{
+  "/media/fdc234917d7deed4.webp": {
+    "variant": "chapter",
+    "uk": "Що я вивчу?",
+    "ru": "Что я изучу?",
+    "icon": "clipboard-check",
+    "color": "#24afe1"
+  },
+  "/media/8a4fe3b501503c8d.webp": {
+    "variant": "chapter",
+    "uk": "Я слухаю і читаю",
+    "ru": "Я слушаю и читаю",
+    "icon": "ear",
+    "color": "#24afe1"
+  },
+  "/media/cef7bafbe72a31cd.webp": {
+    "variant": "dictionary",
+    "uk": "Banke / В банку",
+    "ru": "Banke / В банке",
+    "icon": "landmark"
+  },
+  "/media/7776684cca377704.webp": {
+    "variant": "dictionary",
+    "uk": "Universitete / В університеті",
+    "ru": "Universitete / В университете",
+    "icon": "graduation-cap"
+  },
+  "/media/fdd6aaec2d83103b.webp": {
+    "variant": "dictionary",
+    "uk": "Klube / В клубі",
+    "ru": "Klube / В клубе",
+    "icon": "music"
+  },
+  "/media/76472faa3311cd30.webp": {
+    "variant": "chapter",
+    "uk": "Я тренуюся",
+    "ru": "Я тренируюсь",
+    "icon": "dumbbell",
+    "color": "#24afe1"
+  },
+  "/media/3dbdfb3e78c3b1fb.webp": {
+    "variant": "chapter",
+    "uk": "Чи чули про таке?",
+    "ru": "Слышали ли вы о таком?",
+    "icon": "message-circle-question",
+    "color": "#24afe1"
+  },
+  "/media/d45926c23c282fc9.webp": {
+    "variant": "chapter",
+    "uk": "Що я вивчу?",
+    "ru": "Что я изучу?",
+    "icon": "clipboard-check",
+    "color": "#2bba6a"
+  },
+  "/media/33669af788d51e65.webp": {
+    "variant": "chapter",
+    "uk": "Я слухаю і читаю",
+    "ru": "Я слушаю и читаю",
+    "icon": "ear",
+    "color": "#2bba6a"
+  },
+  "/media/90ded80b8fdd58d0.webp": {
+    "variant": "dictionary",
+    "uk": "Kavinėje / В кафе",
+    "ru": "Kavinėje / В кафе",
+    "icon": "coffee"
+  },
+  "/media/e4e38f59c6456f3a.webp": {
+    "variant": "dictionary",
+    "uk": "Mokykloje / В школі",
+    "ru": "Mokykloje / В школе",
+    "icon": "school"
+  },
+  "/media/6a6e271309d2d1a0.webp": {
+    "variant": "chapter",
+    "uk": "Я тренуюся",
+    "ru": "Я тренируюсь",
+    "icon": "dumbbell",
+    "color": "#2bba6a"
+  },
+  "/media/6e62874201726f55.webp": {
+    "variant": "chapter",
+    "uk": "Чи чули про таке?",
+    "ru": "Слышали ли вы о таком?",
+    "icon": "message-circle-question",
+    "color": "#2bba6a"
+  },
+  "/media/a18622c456fb0999.webp": {
+    "variant": "dictionary",
+    "uk": "Матуся і татусь / Mamytė ir tėvelis",
+    "ru": "Мама и папа / Mamytė ir tėvelis",
+    "icon": "users"
+  },
+  "/media/c55850d414348b19.webp": {
+    "variant": "dictionary",
+    "uk": "Дідусь і баба / Diedukas ir baba",
+    "ru": "Дедушка и бабушка / Diedukas ir baba",
+    "icon": "users-round"
+  },
+  "/media/9f8977fa7a39d893.webp": {
+    "variant": "chapter",
+    "uk": "Що я вивчу?",
+    "ru": "Что я изучу?",
+    "icon": "clipboard-check",
+    "color": "#bf637c"
+  },
+  "/media/18ca0cbf1b8245ca.webp": {
+    "variant": "chapter",
+    "uk": "Я слухаю і читаю",
+    "ru": "Я слушаю и читаю",
+    "icon": "ear",
+    "color": "#bf637c"
+  },
+  "/media/947a257ce6c87c59.webp": {
+    "variant": "dictionary",
+    "uk": "Kavinėje / В кафе",
+    "ru": "Kavinėje / В кафе",
+    "icon": "coffee"
+  },
+  "/media/732499bbc2bd75a9.webp": {
+    "variant": "dictionary",
+    "uk": "Kavinėje / В кафе",
+    "ru": "Kavinėje / В кафе",
+    "icon": "coffee"
+  },
+  "/media/0ebf15efa3e984d5.webp": {
+    "variant": "chapter",
+    "uk": "Я тренуюся (1)",
+    "ru": "Я тренируюсь",
+    "icon": "dumbbell",
+    "color": "#bf637c"
+  },
+  "/media/59c4e0131e356914.webp": {
+    "variant": "chapter",
+    "uk": "Чи чули про таке?",
+    "ru": "Слышали ли вы о таком?",
+    "icon": "message-circle-question",
+    "color": "#bf637c"
+  },
+  "/media/ccd625fb03379220.webp": {
+    "variant": "chapter",
+    "uk": "Що я вивчу?",
+    "ru": "Что я изучу?",
+    "icon": "clipboard-check",
+    "color": "#9572c5"
+  },
+  "/media/5a277f050a49113c.webp": {
+    "variant": "chapter",
+    "uk": "Я слухаю і читаю",
+    "ru": "Я слушаю и читаю",
+    "icon": "ear",
+    "color": "#9572c5"
+  },
+  "/media/11351e313c5ff22c.webp": {
+    "variant": "dictionary",
+    "uk": "Mieste / У місті",
+    "ru": "Mieste / В городе",
+    "icon": "building-2"
+  },
+  "/media/ec394a5558b50345.webp": {
+    "variant": "dictionary",
+    "uk": "Mieste / У місті",
+    "ru": "Mieste / В городе",
+    "icon": "building-2"
+  },
+  "/media/b8e7325f0ce0be6a.webp": {
+    "variant": "dictionary",
+    "uk": "Geležinkelio stotyje / На залізничному вокзалі",
+    "ru": "Geležinkelio stotyje / На железнодорожном вокзале",
+    "icon": "train-front"
+  },
+  "/media/bd92a3a0bf543457.webp": {
+    "variant": "chapter",
+    "uk": "Я вивчаю граматику",
+    "ru": "Я учу грамматику",
+    "icon": "book-open",
+    "color": "#9572c5"
+  },
+  "/media/00513345e8ef5cea.webp": {
+    "variant": "chapter",
+    "uk": "Я тренуюся",
+    "ru": "Я тренируюсь",
+    "icon": "dumbbell",
+    "color": "#9572c5"
+  },
+  "/media/a77c9b491848d3f9.webp": {
+    "variant": "chapter",
+    "uk": "Я перевіряю",
+    "ru": "Я проверяю",
+    "icon": "circle-check",
+    "color": "#9572c5"
+  },
+  "/media/9b3a299208bb82cc.webp": {
+    "variant": "chapter",
+    "uk": "Чи чули про таке?",
+    "ru": "Слышали ли вы о таком?",
+    "icon": "message-circle-question",
+    "color": "#9572c5"
+  },
+  "/media/56333dd812ae7a06.webp": {
+    "variant": "dictionary",
+    "uk": "Вулиця, проспект, шосе, алея / Gatvė, prospektas, plentas, alėja",
+    "ru": "Улица, проспект, шоссе, аллея / Gatvė, prospektas, plentas, alėja",
+    "icon": "route"
+  },
+  "/media/3ea7c40b294541ad.webp": {
+    "variant": "chapter",
+    "uk": "Що я вивчу?",
+    "ru": "Что я изучу?",
+    "icon": "clipboard-check",
+    "color": "#008852"
+  },
+  "/media/5cc0db349fd38c1d.webp": {
+    "variant": "chapter",
+    "uk": "Я слухаю і читаю",
+    "ru": "Я слушаю и читаю",
+    "icon": "ear",
+    "color": "#008852"
+  },
+  "/media/6a19d186e536ae93.webp": {
+    "variant": "chapter",
+    "uk": "Я вивчаю граматику",
+    "ru": "Я учу грамматику",
+    "icon": "book-open",
+    "color": "#008852"
+  },
+  "/media/70745a2e66d7d6a7.webp": {
+    "variant": "chapter",
+    "uk": "Я тренуюся-1",
+    "ru": "Я тренируюсь",
+    "icon": "dumbbell",
+    "color": "#008852"
+  },
+  "/media/c3c9173b9075b8be.webp": {
+    "variant": "chapter",
+    "uk": "Я перевіряю",
+    "ru": "Я проверяю",
+    "icon": "circle-check",
+    "color": "#008852"
+  },
+  "/media/92809cddd685513e.webp": {
+    "variant": "chapter",
+    "uk": "Чи чули про таке?",
+    "ru": "Слышали ли вы о таком?",
+    "icon": "message-circle-question",
+    "color": "#008852"
+  },
+  "/media/c85f7c7ccf18223a.webp": {
+    "variant": "chapter",
+    "uk": "Що я вивчу?",
+    "ru": "Что я изучу?",
+    "icon": "clipboard-check",
+    "color": "#24afe1"
+  },
+  "/media/0a0ef5d2b3c0d58e.webp": {
+    "variant": "chapter",
+    "uk": "Я слухаю і читаю",
+    "ru": "Я слушаю и читаю",
+    "icon": "ear",
+    "color": "#24afe1"
+  },
+  "/media/2087d51f82d3c409.webp": {
+    "variant": "chapter",
+    "uk": "Я тренуюся",
+    "ru": "Я тренируюсь",
+    "icon": "dumbbell",
+    "color": "#24afe1"
+  },
+  "/media/83d3ce16d1bc234e.webp": {
+    "variant": "dictionary",
+    "uk": "Схід, південь, захід / Rytai, pietus, vakarai",
+    "ru": "Восток, юг, запад / Rytai, pietus, vakarai",
+    "icon": "compass"
+  },
+  "/media/f93381eb8ec0e4be.webp": {
+    "variant": "chapter",
+    "uk": "Що я вивчу?",
+    "ru": "Что я изучу?",
+    "icon": "clipboard-check",
+    "color": "#2bba6a"
+  },
+  "/media/8440b25564e4caae.webp": {
+    "variant": "chapter",
+    "uk": "Я слухаю і читаю",
+    "ru": "Я слушаю и читаю",
+    "icon": "ear",
+    "color": "#2bba6a"
+  },
+  "/media/f8067d5a65b1a0ca.webp": {
+    "variant": "dictionary",
+    "uk": "Poliklinikoje / У поліклініці",
+    "ru": "Poliklinikoje / В поликлинике",
+    "icon": "stethoscope"
+  },
+  "/media/602224c19cf21acb.webp": {
+    "variant": "dictionary",
+    "uk": "Telefonu / По телефону",
+    "ru": "Telefonu / По телефону",
+    "icon": "phone"
+  },
+  "/media/97830136464ac78e.webp": {
+    "variant": "dictionary",
+    "uk": "Telefonu / По телефону",
+    "ru": "Telefonu / По телефону",
+    "icon": "phone"
+  },
+  "/media/b9593f246e7f52f2.webp": {
+    "variant": "chapter",
+    "uk": "Я тренуюся",
+    "ru": "Я тренируюсь",
+    "icon": "dumbbell",
+    "color": "#2bba6a"
+  },
+  "/media/8640540b3d4cb6e3.webp": {
+    "variant": "chapter",
+    "uk": "Я перевіряю",
+    "ru": "Я проверяю",
+    "icon": "circle-check",
+    "color": "#2bba6a"
+  },
+  "/media/eefa1873c3cd017a.webp": {
+    "variant": "chapter",
+    "uk": "Чи чули про таке?",
+    "ru": "Слышали ли вы о таком?",
+    "icon": "message-circle-question",
+    "color": "#2bba6a"
+  },
+  "/media/86c1361da71a651e.webp": {
+    "variant": "dictionary",
+    "uk": "Лікар і доктор / Gydytojas ir daktaras",
+    "ru": "Врач и доктор / Gydytojas ir daktaras",
+    "icon": "briefcase-medical"
+  },
+  "/media/c793601eb82b82ba.webp": {
+    "variant": "chapter",
+    "uk": "Що я вивчу?",
+    "ru": "Что я изучу?",
+    "icon": "clipboard-check",
+    "color": "#bf637c"
+  },
+  "/media/1ea28a3d1a16f77a.webp": {
+    "variant": "chapter",
+    "uk": "Я слухаю і читаю",
+    "ru": "Я слушаю и читаю",
+    "icon": "ear",
+    "color": "#bf637c"
+  },
+  "/media/c6b3771a1abdfadf.webp": {
+    "variant": "dictionary",
+    "uk": "Banke / У банку",
+    "ru": "Banke / В банке",
+    "icon": "landmark"
+  },
+  "/media/79579d992380af63.webp": {
+    "variant": "dictionary",
+    "uk": "Pašte / На пошті",
+    "ru": "Pašte / На почте",
+    "icon": "mail"
+  },
+  "/media/df8fb115e8f0290b.webp": {
+    "variant": "dictionary",
+    "uk": "Kieme / У дворі",
+    "ru": "Kieme / Во дворе",
+    "icon": "house"
+  },
+  "/media/6db65cabcdba3d88.webp": {
+    "variant": "chapter",
+    "uk": "Я тренуюся",
+    "ru": "Я тренируюсь",
+    "icon": "dumbbell",
+    "color": "#bf637c"
+  },
+  "/media/5ef4917a7c81ea41.webp": {
+    "variant": "chapter",
+    "uk": "Чи чули про таке?",
+    "ru": "Слышали ли вы о таком?",
+    "icon": "message-circle-question",
+    "color": "#bf637c"
+  },
+  "/media/54220e8ae05b5e34.webp": {
+    "variant": "dictionary",
+    "uk": "Валюта Литви: євро, літ, куниці та ведмеді / Lietuvos valiutos: euras, litas, kiaunės ir meškos",
+    "ru": "Валюта Литвы: евро, лит, куницы и медведи / Lietuvos valiutos: euras, litas, kiaunės ir meškos",
+    "icon": "coins"
+  },
+  "/media/1d5ff82f74b42cd6.webp": {
+    "variant": "chapter",
+    "uk": "Що я вивчу?",
+    "ru": "Что я изучу?",
+    "icon": "clipboard-check",
+    "color": "#9572c5"
+  },
+  "/media/020985c540b44f47.webp": {
+    "variant": "chapter",
+    "uk": "Я слухаю і читаю",
+    "ru": "Я слушаю и читаю",
+    "icon": "ear",
+    "color": "#9572c5"
+  },
+  "/media/f80ebe5366ded4e2.webp": {
+    "variant": "chapter",
+    "uk": "Я вивчаю граматику",
+    "ru": "Я учу грамматику",
+    "icon": "book-open",
+    "color": "#9572c5"
+  },
+  "/media/77a9e39655d4c5ce.webp": {
+    "variant": "chapter",
+    "uk": "Я тренуюся",
+    "ru": "Я тренируюсь",
+    "icon": "dumbbell",
+    "color": "#9572c5"
+  },
+  "/media/c7695ddf799ff4fc.webp": {
+    "variant": "chapter",
+    "uk": "Я перевіряю",
+    "ru": "Я проверяю",
+    "icon": "circle-check",
+    "color": "#9572c5"
+  },
+  "/media/108f9d31d8d7a8a6.webp": {
+    "variant": "chapter",
+    "uk": "Чи чули про таке?",
+    "ru": "Слышали ли вы о таком?",
+    "icon": "message-circle-question",
+    "color": "#9572c5"
+  },
+  "/media/d399e6efa4a350de.webp": {
+    "variant": "chapter",
+    "uk": "Що я вивчу?",
+    "ru": "Что я изучу?",
+    "icon": "clipboard-check",
+    "color": "#008852"
+  },
+  "/media/11f7d0398aeb3e67.webp": {
+    "variant": "chapter",
+    "uk": "Я слухаю і читаю",
+    "ru": "Я слушаю и читаю",
+    "icon": "ear",
+    "color": "#008852"
+  },
+  "/media/0549a971edbe6d4f.webp": {
+    "variant": "chapter",
+    "uk": "Я вивчаю граматику",
+    "ru": "Я учу грамматику",
+    "icon": "book-open",
+    "color": "#008852"
+  },
+  "/media/daf8bd1e9ae7a5d1.webp": {
+    "variant": "chapter",
+    "uk": "Я тренуюся",
+    "ru": "Я тренируюсь",
+    "icon": "dumbbell",
+    "color": "#008852"
+  },
+  "/media/87cfb32de2ce9237.webp": {
+    "variant": "chapter",
+    "uk": "Я перевіряю",
+    "ru": "Я проверяю",
+    "icon": "circle-check",
+    "color": "#008852"
+  },
+  "/media/9aaa85cf1cfd9b02.webp": {
+    "variant": "chapter",
+    "uk": "Чи чули про таке?",
+    "ru": "Слышали ли вы о таком?",
+    "icon": "message-circle-question",
+    "color": "#008852"
+  },
+  "/media/31cfbb7a5c7d2927.webp": {
+    "variant": "cover",
+    "uk": "Malonu susipažinti!",
+    "ru": "Malonu susipažinti!",
+    "color": "#24afe1",
+    "number": 1
+  },
+  "/media/1a3399fc7dcf54ac.webp": {
+    "variant": "cover",
+    "uk": "Mano šeima",
+    "ru": "Mano šeima",
+    "color": "#2bba6a",
+    "number": 2
+  },
+  "/media/62e3235600e40303.webp": {
+    "variant": "cover",
+    "uk": "Skanaus!",
+    "ru": "Skanaus!",
+    "color": "#bf637c",
+    "number": 3
+  },
+  "/media/8d3011f410910425.webp": {
+    "variant": "cover",
+    "uk": "Kur susitinkame?",
+    "ru": "Kur susitinkame?",
+    "color": "#9572c5",
+    "number": 4
+  },
+  "/media/2406d978966cd4ae.webp": {
+    "variant": "cover",
+    "uk": "Koks jaukus butas?",
+    "ru": "Koks jaukus butas?",
+    "color": "#008852",
+    "number": 5
+  },
+  "/media/a1334e610b02e8a5.webp": {
+    "variant": "cover",
+    "uk": "Puikiai atrodai!",
+    "ru": "Puikiai atrodai!",
+    "color": "#24afe1",
+    "number": 6
+  },
+  "/media/c1ca255b6f9bba1b.webp": {
+    "variant": "cover",
+    "uk": "Gydytojau!",
+    "ru": "Gydytojau!",
+    "color": "#008852",
+    "number": 7
+  },
+  "/media/a2717159458d7b7e.webp": {
+    "variant": "cover",
+    "uk": "Gal galite padėti?",
+    "ru": "Gal galite padėti?",
+    "color": "#bf637c",
+    "number": 8
+  },
+  "/media/e13ebe277a0d293d.webp": {
+    "variant": "cover",
+    "uk": "Mano diena",
+    "ru": "Mano diena",
+    "color": "#9572c5",
+    "number": 9
+  },
+  "/media/a683e3904770ba5c.webp": {
+    "variant": "cover",
+    "uk": "Mano laisvalaikis",
+    "ru": "Mano laisvalaikis",
+    "color": "#008852",
+    "number": 10
+  },
+  "/media/3702a311626d386c.webp": {
+    "variant": "chapter",
+    "uk": "Я вивчаю словник",
+    "ru": "Я учу словарь",
+    "icon": "circle-help",
+    "color": "#24afe1"
+  },
+  "/media/ce0bc002f8559756.webp": {
+    "variant": "pill",
+    "uk": "Цікаві звуки",
+    "ru": "Интересные звуки",
+    "icon": "lightbulb",
+    "color": "#24afe1"
+  },
+  "/media/f826e6fe9299a0ef.webp": {
+    "variant": "pill",
+    "uk": "Завдання",
+    "ru": "Задание",
+    "icon": "clipboard-check",
+    "color": "#24afe1"
+  },
+  "/media/87519eda18cdd99b.webp": {
+    "variant": "pill",
+    "uk": "ФРАЗИ ТА СЛОВА",
+    "ru": "ФРАЗЫ И СЛОВА",
+    "icon": "book-a",
+    "color": "#24afe1"
+  },
+  "/media/d0bd48ed292e46ec.webp": {
+    "variant": "label",
+    "uk": "ДІЄСЛОВА",
+    "ru": "ГЛАГОЛЫ",
+    "color": "#24afe1"
+  },
+  "/media/3740a97644c7ae7e.webp": {
+    "variant": "label",
+    "uk": "ІМЕННИКИ",
+    "ru": "СУЩЕСТВИТЕЛЬНЫЕ",
+    "color": "#24afe1"
+  },
+  "/media/d372e256b646bb30.webp": {
+    "variant": "label",
+    "uk": "НАЦІОНАЛЬНОСТІ",
+    "ru": "НАЦИОНАЛЬНОСТИ",
+    "color": "#24afe1"
+  },
+  "/media/47e9da097015d7ed.webp": {
+    "variant": "label",
+    "uk": "ЦИФРИ",
+    "ru": "ЦИФРЫ",
+    "color": "#24afe1"
+  },
+  "/media/e241f0ad33484f57.webp": {
+    "variant": "label",
+    "uk": "МОВИ",
+    "ru": "ЯЗЫКИ",
+    "color": "#24afe1"
+  },
+  "/media/f1cc0b8fb11242b4.webp": {
+    "variant": "label",
+    "uk": "ІНШІ СЛОВА",
+    "ru": "ДРУГИЕ СЛОВА",
+    "color": "#24afe1"
+  },
+  "/media/a387e833e3d806d1.webp": {
+    "variant": "chapter",
+    "uk": "Я вивчаю граматику",
+    "ru": "Я учу грамматику",
+    "icon": "book-open",
+    "color": "#24afe1"
+  },
+  "/media/1f100179e33c11b0.webp": {
+    "variant": "section",
+    "uk": "Дієслова",
+    "ru": "Глаголы",
+    "color": "#24afe1",
+    "number": 1
+  },
+  "/media/abc5c69ae14347d5.webp": {
+    "variant": "pill",
+    "uk": "Завдання",
+    "ru": "Задание",
+    "icon": "clipboard-check",
+    "color": "#24afe1"
+  },
+  "/media/b65bed2151b0e383.webp": {
+    "variant": "section",
+    "uk": "Іменники",
+    "ru": "Существительные",
+    "color": "#24afe1",
+    "number": 2
+  },
+  "/media/916e41464a54e3bf.webp": {
+    "variant": "section",
+    "uk": "Blogai.. Labai blogai... (укр. Погано... Дуже погано...)",
+    "ru": "Blogai.. Labai blogai... (рус. Плохо... Очень плохо...)",
+    "color": "#24afe1"
+  },
+  "/media/1f8f5271735cf703.webp": {
+    "variant": "chapter",
+    "uk": "Я вивчаю словник",
+    "ru": "Я учу словарь",
+    "icon": "circle-help",
+    "color": "#2bba6a"
+  },
+  "/media/6ad8bff591b6a65f.webp": {
+    "variant": "pill",
+    "uk": "Завдання",
+    "ru": "Задание",
+    "icon": "clipboard-check",
+    "color": "#2bba6a"
+  },
+  "/media/51b30b13e4f2473b.webp": {
+    "variant": "chapter",
+    "uk": "Я вивчаю граматику",
+    "ru": "Я учу грамматику",
+    "icon": "book-open",
+    "color": "#2bba6a"
+  },
+  "/media/493c338c23e93a2b.webp": {
+    "variant": "section",
+    "uk": "Дієслова",
+    "ru": "Глаголы",
+    "color": "#2bba6a",
+    "number": 1
+  },
+  "/media/66fb201dfac5554b.webp": {
+    "variant": "section",
+    "uk": "Іменники",
+    "ru": "Существительные",
+    "color": "#2bba6a",
+    "number": 2
+  },
+  "/media/7a5e36f2c9beaf04.webp": {
+    "variant": "section",
+    "uk": "Прикметники",
+    "ru": "Прилагательные",
+    "color": "#2bba6a",
+    "number": 3
+  },
+  "/media/83c31f952d1919d2.webp": {
+    "variant": "chapter",
+    "uk": "Я перевіряю",
+    "ru": "Я проверяю",
+    "icon": "circle-check",
+    "color": "#2bba6a"
+  },
+  "/media/70cfed0ae32cfefd.webp": {
+    "variant": "section",
+    "uk": "Домашні тварини",
+    "ru": "Домашние животные",
+    "color": "#2bba6a"
+  },
+  "/media/023ff1282531cd0c.webp": {
+    "variant": "chapter",
+    "uk": "Я вивчаю словник",
+    "ru": "Я учу словарь",
+    "icon": "circle-help",
+    "color": "#bf637c"
+  },
+  "/media/a16014ee5a109379.webp": {
+    "variant": "pill",
+    "uk": "Завдання",
+    "ru": "Задание",
+    "icon": "clipboard-check",
+    "color": "#bf637c"
+  },
+  "/media/61654a24f589d4ec.webp": {
+    "variant": "pill",
+    "uk": "Завдання",
+    "ru": "Задание",
+    "icon": "clipboard-check",
+    "color": "#bf637c"
+  },
+  "/media/4fd566e2fbd7e7bb.webp": {
+    "variant": "chapter",
+    "uk": "Я вивчаю граматику",
+    "ru": "Я учу грамматику",
+    "icon": "book-open",
+    "color": "#bf637c"
+  },
+  "/media/998a8966417a3074.webp": {
+    "variant": "section",
+    "uk": "Дієслова",
+    "ru": "Глаголы",
+    "color": "#bf637c",
+    "number": 1
+  },
+  "/media/ddc48380599cd012.webp": {
+    "variant": "section",
+    "uk": "Іменники",
+    "ru": "Существительные",
+    "color": "#bf637c",
+    "number": 2
+  },
+  "/media/7074627391223df2.webp": {
+    "variant": "section",
+    "uk": "ПРИЙМЕННИКИ",
+    "ru": "ПРЕДЛОГИ",
+    "color": "#bf637c",
+    "number": 3
+  },
+  "/media/df2e2b9eb70eb044.webp": {
+    "variant": "section",
+    "uk": "Конструкція іменник + іменник",
+    "ru": "Конструкция существительное + существительное",
+    "color": "#bf637c",
+    "number": 4
+  },
+  "/media/48815e37ec621375.webp": {
+    "variant": "section",
+    "uk": "Що тобі подобається? Що ти любиш?",
+    "ru": "Что тебе нравится? Что ты любишь?",
+    "color": "#bf637c",
+    "number": 5
+  },
+  "/media/1cf7b56d04ca4a7e.webp": {
+    "variant": "pill",
+    "uk": "Завдання",
+    "ru": "Задание",
+    "icon": "clipboard-check",
+    "color": "#bf637c"
+  },
+  "/media/2bbdfa03d5a40821.webp": {
+    "variant": "chapter",
+    "uk": "Я перевіряю",
+    "ru": "Я проверяю",
+    "icon": "circle-check",
+    "color": "#bf637c"
+  },
+  "/media/a5b5d24f390edaad.webp": {
+    "variant": "chapter",
+    "uk": "Я вивчаю словник",
+    "ru": "Я учу словарь",
+    "icon": "circle-help",
+    "color": "#9572c5"
+  },
+  "/media/bd402844d0157f53.webp": {
+    "variant": "pill",
+    "uk": "Завдання",
+    "ru": "Задание",
+    "icon": "clipboard-check",
+    "color": "#9572c5"
+  },
+  "/media/8304592b7e0d6804.webp": {
+    "variant": "pill",
+    "uk": "Завдання",
+    "ru": "Задание",
+    "icon": "clipboard-check",
+    "color": "#9572c5"
+  },
+  "/media/123d3c893d6e0e6d.webp": {
+    "variant": "section",
+    "uk": "Конструкція іменник + іменник",
+    "ru": "Конструкция существительное + существительное",
+    "color": "#9572c5",
+    "number": 1
+  },
+  "/media/4cd13018a578ebb5.webp": {
+    "variant": "section",
+    "uk": "Кличний відміник",
+    "ru": "Звательный падеж",
+    "color": "#9572c5",
+    "number": 2
+  },
+  "/media/c4a7c3e47545aec6.webp": {
+    "variant": "section",
+    "uk": "Знахідний відмінок часу",
+    "ru": "Винительный падеж времени",
+    "color": "#9572c5",
+    "number": 3
+  },
+  "/media/ee1d5fbf60c5bea3.webp": {
+    "variant": "section",
+    "uk": "Наказовий спосіб дієслова",
+    "ru": "Повелительное наклонение глагола",
+    "color": "#9572c5",
+    "number": 4
+  },
+  "/media/f700a62d5a1eb55f.webp": {
+    "variant": "section",
+    "uk": "Прийменники місця",
+    "ru": "Предлоги места",
+    "color": "#9572c5",
+    "number": 5
+  },
+  "/media/05d9ecfba3869469.webp": {
+    "variant": "section",
+    "uk": "Числівники",
+    "ru": "Числительные",
+    "color": "#9572c5",
+    "number": 6
+  },
+  "/media/e5fc773d197ca91f.webp": {
+    "variant": "section",
+    "uk": "Найпопулярніші назви вулиць у Литві",
+    "ru": "Самые популярные названия улиц в Литве",
+    "color": "#9572c5"
+  },
+  "/media/83fd3c72d6c11280.webp": {
+    "variant": "section",
+    "uk": "Унікальні музеї Литви",
+    "ru": "Уникальные музеи Литвы",
+    "color": "#9572c5"
+  },
+  "/media/145e8513ea6419b1.webp": {
+    "variant": "section",
+    "uk": "Чи є в Литві трамваї?",
+    "ru": "Есть ли в Литве трамваи?",
+    "color": "#9572c5"
+  },
+  "/media/dd992e33306fc84e.webp": {
+    "variant": "chapter",
+    "uk": "Я вивчаю словник",
+    "ru": "Я учу словарь",
+    "icon": "circle-help",
+    "color": "#008852"
+  },
+  "/media/fe2a69548cfbd29b.webp": {
+    "variant": "pill",
+    "uk": "Завдання",
+    "ru": "Задание",
+    "icon": "clipboard-check",
+    "color": "#008852"
+  },
+  "/media/65c412953d33356a.webp": {
+    "variant": "section",
+    "uk": "Дієслова",
+    "ru": "Глаголы",
+    "color": "#008852",
+    "number": 1
+  },
+  "/media/3d3bb4d455ab0a85.webp": {
+    "variant": "section",
+    "uk": "Іменники",
+    "ru": "Существительные",
+    "color": "#008852",
+    "number": 2
+  },
+  "/media/ac7077ba4ea7a56e.webp": {
+    "variant": "section",
+    "uk": "Прийменники місця",
+    "ru": "Предлоги места",
+    "color": "#008852",
+    "number": 3
+  },
+  "/media/62729653d5237b92.webp": {
+    "variant": "section",
+    "uk": "Як у Литві рахують кімнати?",
+    "ru": "Как в Литве считают комнаты?",
+    "color": "#008852"
+  },
+  "/media/ff3e2fc250bdf988.webp": {
+    "variant": "section",
+    "uk": "Идемо в гості до литовців!",
+    "ru": "Идём в гости к литовцам!",
+    "color": "#008852"
+  },
+  "/media/1886ff1e3113ba8d.webp": {
+    "variant": "section",
+    "uk": "Часто літо литовців - на дачі",
+    "ru": "Часто лето литовцев — на даче",
+    "color": "#008852"
+  },
+  "/media/7be80e1f06edb4cd.webp": {
+    "variant": "chapter",
+    "uk": "Я вивчаю словник",
+    "ru": "Я учу словарь",
+    "icon": "circle-help",
+    "color": "#24afe1"
+  },
+  "/media/2397d18c80cf372b.webp": {
+    "variant": "chapter",
+    "uk": "Я вивчаю граматику",
+    "ru": "Я учу грамматику",
+    "icon": "book-open",
+    "color": "#24afe1"
+  },
+  "/media/295506f88e74918c.webp": {
+    "variant": "section",
+    "uk": "Прикметники і займенники tas, šitas, kitas, visas, toks, koks, kuris",
+    "ru": "Прилагательные и местоимения tas, šitas, kitas, visas, toks, koks, kuris",
+    "color": "#24afe1",
+    "number": 1
+  },
+  "/media/0078019669d3b976.webp": {
+    "variant": "section",
+    "uk": "Слова, які відповідають на запитання „Як?\"",
+    "ru": "Слова, которые отвечают на вопрос «Как?»",
+    "color": "#24afe1",
+    "number": 2
+  },
+  "/media/da76ceb1bc55a935.webp": {
+    "variant": "section",
+    "uk": "Ступені порівняння прикметників",
+    "ru": "Степени сравнения прилагательных",
+    "color": "#24afe1",
+    "number": 3
+  },
+  "/media/d5910bac3e5ff618.webp": {
+    "variant": "section",
+    "uk": "Небо кольору цепелінів",
+    "ru": "Небо цвета дирижаблей",
+    "color": "#24afe1"
+  },
+  "/media/4f5688801c1085bb.webp": {
+    "variant": "section",
+    "uk": "Скільки сонця в Литві?",
+    "ru": "Сколько солнца в Литве?",
+    "color": "#24afe1"
+  },
+  "/media/ce93247f0fbdb654.webp": {
+    "variant": "section",
+    "uk": "Сонце, буря, вітер - не лише природні явища",
+    "ru": "Солнце, буря, ветер — не только природные явления",
+    "color": "#24afe1"
+  },
+  "/media/773a4514ff639e49.webp": {
+    "variant": "chapter",
+    "uk": "Я вивчаю словник",
+    "ru": "Я учу словарь",
+    "icon": "circle-help",
+    "color": "#2bba6a"
+  },
+  "/media/c1a4053d89cbbe89.webp": {
+    "variant": "pill",
+    "uk": "Завдання",
+    "ru": "Задание",
+    "icon": "clipboard-check",
+    "color": "#2bba6a"
+  },
+  "/media/620e0b3e9abb82e8.webp": {
+    "variant": "chapter",
+    "uk": "Я вивчаю граматику",
+    "ru": "Я учу грамматику",
+    "icon": "book-open",
+    "color": "#2bba6a"
+  },
+  "/media/160626e5d16a8824.webp": {
+    "variant": "section",
+    "uk": "Дієслова. Майбутній час",
+    "ru": "Глаголы. Будущее время",
+    "color": "#2bba6a",
+    "number": 1
+  },
+  "/media/776cb592a62d49fa.webp": {
+    "variant": "section",
+    "uk": "Умовний спосіб дієслова",
+    "ru": "Условное наклонение глагола",
+    "color": "#2bba6a",
+    "number": 2
+  },
+  "/media/e42b5c0142150dfe.webp": {
+    "variant": "section",
+    "uk": "Числівники. Відмінювання числівників",
+    "ru": "Числительные. Склонение числительных",
+    "color": "#2bba6a",
+    "number": 3
+  },
+  "/media/752b5cb89d5b82bd.webp": {
+    "variant": "section",
+    "uk": "В Литві - медичне обслуговування високої якості",
+    "ru": "В Литве — медицинское обслуживание высокого качества",
+    "color": "#2bba6a"
+  },
+  "/media/f93666c92e2df57c.webp": {
+    "variant": "chapter",
+    "uk": "Я вивчаю словник",
+    "ru": "Я учу словарь",
+    "icon": "circle-help",
+    "color": "#bf637c"
+  },
+  "/media/98d7798ad255c630.webp": {
+    "variant": "pill",
+    "uk": "Завдання",
+    "ru": "Задание",
+    "icon": "clipboard-check",
+    "color": "#bf637c"
+  },
+  "/media/a6f138d17563574a.webp": {
+    "variant": "chapter",
+    "uk": "Я вивчаю граматику",
+    "ru": "Я учу грамматику",
+    "icon": "book-open",
+    "color": "#bf637c"
+  },
+  "/media/88d78b1ebba1de56.webp": {
+    "variant": "section",
+    "uk": "Префікси",
+    "ru": "Приставки",
+    "color": "#bf637c",
+    "number": 1
+  },
+  "/media/0b83bfe814d5d210.webp": {
+    "variant": "section",
+    "uk": "Прийменники часу",
+    "ru": "Предлоги времени",
+    "color": "#bf637c",
+    "number": 2
+  },
+  "/media/7b9c4ace31100820.webp": {
+    "variant": "chapter",
+    "uk": "Я перевіряю",
+    "ru": "Я проверяю",
+    "icon": "circle-check",
+    "color": "#bf637c"
+  },
+  "/media/bcb5be08d4cf9f34.webp": {
+    "variant": "section",
+    "uk": "Кілька століть до поштоматів",
+    "ru": "Несколько веков до постаматов",
+    "color": "#bf637c"
+  },
+  "/media/10430f2cfdd1223f.webp": {
+    "variant": "chapter",
+    "uk": "Я вивчаю словник",
+    "ru": "Я учу словарь",
+    "icon": "circle-help",
+    "color": "#9572c5"
+  },
+  "/media/7ddf2db58bcf4168.webp": {
+    "variant": "pill",
+    "uk": "Завдання",
+    "ru": "Задание",
+    "icon": "clipboard-check",
+    "color": "#9572c5"
+  },
+  "/media/160b899d7b61de0d.webp": {
+    "variant": "section",
+    "uk": "Порядкові числівники",
+    "ru": "Порядковые числительные",
+    "color": "#9572c5",
+    "number": 1
+  },
+  "/media/6e4932e9839181c4.webp": {
+    "variant": "section",
+    "uk": "Години",
+    "ru": "Время (часы)",
+    "color": "#9572c5",
+    "number": 2
+  },
+  "/media/a1b2c482d2e5830c.webp": {
+    "variant": "section",
+    "uk": "Вранці та ввечері скупчуємося на дорогах, а в обід - у ресторанах",
+    "ru": "Утром и вечером собираемся на дорогах, а в обед — в ресторанах",
+    "color": "#9572c5"
+  },
+  "/media/35f6be269382dc9d.webp": {
+    "variant": "section",
+    "uk": "Про таксистів-офісних працівників, лікарів-музикантів і викладачів литовської, які пишуть статті",
+    "ru": "О таксистах-офисных работниках, врачах-музыкантах и преподавателях литовского, которые пишут статьи",
+    "color": "#9572c5"
+  },
+  "/media/4409e160918903ee.webp": {
+    "variant": "section",
+    "uk": "Коли у відпустці Дарюс, Неріюс і Марюс?",
+    "ru": "Когда в отпуске Дарюс, Нерюс и Марюс?",
+    "color": "#9572c5"
+  },
+  "/media/56ccf756b3eabffc.webp": {
+    "variant": "chapter",
+    "uk": "Я вивчаю словник",
+    "ru": "Я учу словарь",
+    "icon": "circle-help",
+    "color": "#008852"
+  },
+  "/media/73229b397b713370.webp": {
+    "variant": "pill",
+    "uk": "Завдання",
+    "ru": "Задание",
+    "icon": "clipboard-check",
+    "color": "#008852"
+  },
+  "/media/58e0c0a4cc787b94.webp": {
+    "variant": "section",
+    "uk": "Дієслова. Минулий повторюваний час",
+    "ru": "Глаголы. Прошедшее многократное время",
+    "color": "#008852",
+    "number": 1
+  },
+  "/media/8ac7cf39a033dcd3.webp": {
+    "variant": "section",
+    "uk": "Сполучники",
+    "ru": "Союзы",
+    "color": "#008852",
+    "number": 2
+  },
+  "/media/13e94b7be78568b1.webp": {
+    "variant": "section",
+    "uk": "Коли ж ми нарешті виграємо Євробачення?",
+    "ru": "Когда же мы наконец выиграем Евровидение?",
+    "color": "#008852"
+  },
+  "/media/8a081628ac5df7a4.webp": {
+    "variant": "section",
+    "uk": "Баскетбол - друга релігія Литви?",
+    "ru": "Баскетбол — вторая религия Литвы?",
+    "color": "#008852"
+  },
+  "/media/297abe5bb5e41fdb.webp": {
+    "variant": "section",
+    "uk": "Спадщина ЮНЕСКО в Литві",
+    "ru": "Наследие ЮНЕСКО в Литве",
+    "color": "#008852"
+  },
+  "/media/4444a970d3c0cf3e.webp": {
+    "variant": "chapter",
+    "uk": "Я перевіряю",
+    "ru": "Я проверяю",
+    "icon": "circle-check",
+    "color": "#24afe1"
+  },
+  "/media/1064d6ac0d00d612.webp": {
+    "variant": "chapter",
+    "uk": "Я перевіряю",
+    "ru": "Я проверяю",
+    "icon": "circle-check",
+    "color": "#24afe1"
+  }
+}

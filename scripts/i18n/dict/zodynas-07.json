@@ -1,0 +1,386 @@
+[
+  {
+    "lt": "(atsi)gulti, (atsi)gula, (atsi)gulė",
+    "uk": "(при)лягти, (при)лягає, (при)ліг / (при)лягла"
+  },
+  {
+    "lt": "(atsi)sėsti, (atsi)sėda, (atsi)sėdo",
+    "uk": "сісти, сідає, сів / сіла"
+  },
+  {
+    "lt": "akis",
+    "uk": "око"
+  },
+  {
+    "lt": "alergija",
+    "uk": "алергія"
+  },
+  {
+    "lt": "angina",
+    "uk": "ангіна"
+  },
+  {
+    "lt": "antakis",
+    "uk": "брова"
+  },
+  {
+    "lt": "antibiotikai",
+    "uk": "антибіотики"
+  },
+  {
+    "lt": "apsinuodyti, apsinuodija, apsinuodijo (kuo?)",
+    "uk": "отруїтися, отруюється, отруївся / отруїлася"
+  },
+  {
+    "lt": "ausis",
+    "uk": "вухо"
+  },
+  {
+    "lt": "biuletenis",
+    "uk": "бюлетень"
+  },
+  {
+    "lt": "bronchitas",
+    "uk": "бронхіт"
+  },
+  {
+    "lt": "burna",
+    "uk": "рот"
+  },
+  {
+    "lt": "dantis",
+    "uk": "зуб"
+  },
+  {
+    "lt": "galva",
+    "uk": "голова"
+  },
+  {
+    "lt": "gerklė",
+    "uk": "горло"
+  },
+  {
+    "lt": "greitoji pagalba",
+    "uk": "швидка допомога"
+  },
+  {
+    "lt": "gripas",
+    "uk": "грип"
+  },
+  {
+    "lt": "gulėti, guli, gulėjo",
+    "uk": "лежати, лежить, лежав / лежала"
+  },
+  {
+    "lt": "kabinetas",
+    "uk": "кабінет"
+  },
+  {
+    "lt": "kaklas",
+    "uk": "шия"
+  },
+  {
+    "lt": "kakta",
+    "uk": "лоб"
+  },
+  {
+    "lt": "koja",
+    "uk": "нога"
+  },
+  {
+    "lt": "kosėti, kosėja, kosėjo",
+    "uk": "кашляти, кашляє, кашляв / кашляла"
+  },
+  {
+    "lt": "kosulys",
+    "uk": "кашель"
+  },
+  {
+    "lt": "kraujas",
+    "uk": "кров"
+  },
+  {
+    "lt": "krūtinė",
+    "uk": "груди"
+  },
+  {
+    "lt": "kūnas",
+    "uk": "тіло"
+  },
+  {
+    "lt": "kūno dalis",
+    "uk": "частина тіла"
+  },
+  {
+    "lt": "lašai",
+    "uk": "краплі"
+  },
+  {
+    "lt": "liga",
+    "uk": "хвороба"
+  },
+  {
+    "lt": "ligoninė",
+    "uk": "лікарня"
+  },
+  {
+    "lt": "ligonis, ligonė",
+    "uk": "хворий, хвора"
+  },
+  {
+    "lt": "nedarbingumo pažyma",
+    "uk": "лікарняний лист"
+  },
+  {
+    "lt": "nosis",
+    "uk": "ніс"
+  },
+  {
+    "lt": "nugara",
+    "uk": "спина"
+  },
+  {
+    "lt": "oda",
+    "uk": "шкіра"
+  },
+  {
+    "lt": "operacija",
+    "uk": "операція"
+  },
+  {
+    "lt": "organas",
+    "uk": "орган"
+  },
+  {
+    "lt": "pacientas, pacientė",
+    "uk": "пацієнт, пацієнтка"
+  },
+  {
+    "lt": "palata",
+    "uk": "палата"
+  },
+  {
+    "lt": "pasiskiepyti, pasiskiepija, pasiskiepijo (nuo ko?)",
+    "uk": "робити щеплення, робить щеплення, робив / робила щеплення"
+  },
+  {
+    "lt": "pasveikti, pasveiksta, pasveiko",
+    "uk": "одужати, одужує, одужав / одужала"
+  },
+  {
+    "lt": "patikrinti, patikrina, patikrino (ką?)",
+    "uk": "перевірити, перевіряє, перевірив / перевірила"
+  },
+  {
+    "lt": "pėda",
+    "uk": "стопа"
+  },
+  {
+    "lt": "peršalti, peršąla, peršalo",
+    "uk": "застудитися, застуджується, застудився / застудилася"
+  },
+  {
+    "lt": "pilvas",
+    "uk": "живіт"
+  },
+  {
+    "lt": "pirštas",
+    "uk": "палець"
+  },
+  {
+    "lt": "plaučiai",
+    "uk": "легені"
+  },
+  {
+    "lt": "plaučių uždegimas",
+    "uk": "запалення легень"
+  },
+  {
+    "lt": "plaukai",
+    "uk": "волосся"
+  },
+  {
+    "lt": "pleistras",
+    "uk": "пластир"
+  },
+  {
+    "lt": "poliklinika",
+    "uk": "поліклініка"
+  },
+  {
+    "lt": "ranka",
+    "uk": "рука"
+  },
+  {
+    "lt": "receptas",
+    "uk": "рецепт"
+  },
+  {
+    "lt": "registratūra",
+    "uk": "реєстратура"
+  },
+  {
+    "lt": "sėdėti, sėdi, sėdėjo",
+    "uk": "сидіти, сидить, сидів / сиділа"
+  },
+  {
+    "lt": "sirgti, serga, sirgo (kuo?)",
+    "uk": "хворіти, хворіє, хворів / хворіла"
+  },
+  {
+    "lt": "sirupas",
+    "uk": "сироп"
+  },
+  {
+    "lt": "skaudėti, skauda, skaudėjo (ką?)",
+    "uk": "боліти, болить, боліло / боліла"
+  },
+  {
+    "lt": "skausmas",
+    "uk": "біль"
+  },
+  {
+    "lt": "skiepai",
+    "uk": "щеплення"
+  },
+  {
+    "lt": "skrandis",
+    "uk": "шлунок"
+  },
+  {
+    "lt": "slaugytojas, slaugytoja",
+    "uk": "медбрат, медсестра"
+  },
+  {
+    "lt": "sloga",
+    "uk": "нежить"
+  },
+  {
+    "lt": "sloguoti, sloguoja, slogavo",
+    "uk": "мати нежить, має нежить, мав/мала нежить"
+  },
+  {
+    "lt": "smegenys",
+    "uk": "мозок"
+  },
+  {
+    "lt": "stovėti, stovi, stovėjo",
+    "uk": "стояти, стоїть, стояв / стояла"
+  },
+  {
+    "lt": "susilaužyti, susilaužo, susilaužė (ką?)",
+    "uk": "зламати, ламає, зламав / зламала"
+  },
+  {
+    "lt": "susižeisti, susižeidžia, susižeidė (ką?)",
+    "uk": "пошкодити, пошкоджує, пошкодив / пошкодила"
+  },
+  {
+    "lt": "sveikata",
+    "uk": "здоров'я"
+  },
+  {
+    "lt": "sveikatos draudimas",
+    "uk": "медичне страхування"
+  },
+  {
+    "lt": "sveikatos pažyma",
+    "uk": "медична довідка"
+  },
+  {
+    "lt": "šeimos gydytojas, šeimos gydytoja",
+    "uk": "сімейний лікар, сімейна лікарка"
+  },
+  {
+    "lt": "širdis",
+    "uk": "серце"
+  },
+  {
+    "lt": "tabletės",
+    "uk": "таблетки"
+  },
+  {
+    "lt": "tepalas",
+    "uk": "мазь"
+  },
+  {
+    "lt": "termometras",
+    "uk": "термометр"
+  },
+  {
+    "lt": "uždegimas",
+    "uk": "запалення"
+  },
+  {
+    "lt": "užsikrėsti, užsikrečia, užsikrėtė (kuo? nuo ko?)",
+    "uk": "заражатися, заражається, заразився / заразилася"
+  },
+  {
+    "lt": "vaistai",
+    "uk": "ліки"
+  },
+  {
+    "lt": "vidaus organai",
+    "uk": "внутрішній орган"
+  },
+  {
+    "lt": "virusas",
+    "uk": "вірус"
+  },
+  {
+    "lt": "žaizda",
+    "uk": "рана"
+  },
+  {
+    "lt": "(atsi)sėskite / prašom sėsti",
+    "uk": "сідайте / будь ласка, сідайте"
+  },
+  {
+    "lt": "atšaukti, atšaukia, atšaukė vizitą",
+    "uk": "скасувати, скасовує, скасував / скасувала візит"
+  },
+  {
+    "lt": "daryti, daro, darė tyrimus / rentgeno nuotrauką",
+    "uk": "робити, робить, робив/робила обстеження / рентген"
+  },
+  {
+    "lt": "išrašyti, išrašo, išrašė receptą",
+    "uk": "виписати, виписує, виписав / виписала рецепт"
+  },
+  {
+    "lt": "Kaip jaučiatės?",
+    "uk": "Як ви почуваєтесь?"
+  },
+  {
+    "lt": "klijuoti, klijuoja, klijavo pleistrą",
+    "uk": "клеїти, клеїть, клеїв / клеїла пластир"
+  },
+  {
+    "lt": "Linkiu sveikatos!",
+    "uk": "Бажаю здоров'я!"
+  },
+  {
+    "lt": "matuoti, matuoja, matavo temperatūrą / kraujo spaudimą",
+    "uk": "міряти, міряє, міряв / міряла температуру / тиск"
+  },
+  {
+    "lt": "tepti, tepa, tepė tepalą",
+    "uk": "мазати, маже, мазав / мазала мазь"
+  },
+  {
+    "lt": "turėti, turi, turėjo temperatūros",
+    "uk": "мати, має, мав / мала температуру"
+  },
+  {
+    "lt": "užsiregistruoti, užsiregistruoja, užsiregistravo pas gydytoją",
+    "uk": "записатися, записується, записався/записалася до лікаря"
+  },
+  {
+    "lt": "vaistai nuo skausmo / nuo gripo / nuo uždegimo",
+    "uk": "ліки від болю / від грипу / від запалення"
+  },
+  {
+    "lt": "vartoti, vartoja, vartojo / gerti, geria, gėrė vaistus",
+    "uk": "вживати, вживає, вживав / вживала / пити, п’є, пив / пила ліки"
+  }
+]

@@ -1,0 +1,414 @@
+[
+  {
+    "lt": "antklodė",
+    "uk": "ковдра"
+  },
+  {
+    "lt": "aukštas",
+    "uk": "поверх"
+  },
+  {
+    "lt": "baldai",
+    "uk": "меблі"
+  },
+  {
+    "lt": "buitinė technika",
+    "uk": "побутова техніка"
+  },
+  {
+    "lt": "butas",
+    "uk": "квартира"
+  },
+  {
+    "lt": "dujos",
+    "uk": "газ"
+  },
+  {
+    "lt": "dulkių siurblys",
+    "uk": "пилосос"
+  },
+  {
+    "lt": "durys",
+    "uk": "двері"
+  },
+  {
+    "lt": "elektra",
+    "uk": "електрика"
+  },
+  {
+    "lt": "fotelis",
+    "uk": "крісло"
+  },
+  {
+    "lt": "garažas",
+    "uk": "гараж"
+  },
+  {
+    "lt": "grindys",
+    "uk": "підлога"
+  },
+  {
+    "lt": "holas",
+    "uk": "передпокій, хол"
+  },
+  {
+    "lt": "įjungti, įjungia, įjungė (ką?)",
+    "uk": "увімкнути, вмикає, увімкнув / увімкнула"
+  },
+  {
+    "lt": "indaplovė",
+    "uk": "посудомийна машина"
+  },
+  {
+    "lt": "internetas",
+    "uk": "інтернет"
+  },
+  {
+    "lt": "išjungti, išjungia, išjungė (ką?)",
+    "uk": "вимкнути, вимкне, вимкнув / вимкнула"
+  },
+  {
+    "lt": "išsinuomoti, išsinuomoja, išsinuomojo (ką?)",
+    "uk": "здавати в оренду, здає в оренду, здавав / здавала в оренду"
+  },
+  {
+    "lt": "jaukus, jauki",
+    "uk": "затишний, затишна"
+  },
+  {
+    "lt": "kambarys",
+    "uk": "кімната"
+  },
+  {
+    "lt": "karštas vanduo",
+    "uk": "гаряча вода"
+  },
+  {
+    "lt": "kėdė",
+    "uk": "стілець"
+  },
+  {
+    "lt": "kilimas",
+    "uk": "килим"
+  },
+  {
+    "lt": "konteineris",
+    "uk": "контейнер"
+  },
+  {
+    "lt": "koridorius",
+    "uk": "коридор"
+  },
+  {
+    "lt": "kriauklė",
+    "uk": "раковина"
+  },
+  {
+    "lt": "kvadratiniai metrai",
+    "uk": "квадратні метри"
+  },
+  {
+    "lt": "laiptinė",
+    "uk": "під’їзд"
+  },
+  {
+    "lt": "langas",
+    "uk": "вікно"
+  },
+  {
+    "lt": "lempa",
+    "uk": "лампа"
+  },
+  {
+    "lt": "lentyna",
+    "uk": "полиця"
+  },
+  {
+    "lt": "liftas",
+    "uk": "ліфт"
+  },
+  {
+    "lt": "lova",
+    "uk": "ліжко"
+  },
+  {
+    "lt": "lubos",
+    "uk": "стеля"
+  },
+  {
+    "lt": "miegamasis",
+    "uk": "спальня"
+  },
+  {
+    "lt": "mokesčiai",
+    "uk": "комунальні платежі"
+  },
+  {
+    "lt": "mokestis",
+    "uk": "платіж"
+  },
+  {
+    "lt": "namas",
+    "uk": "будинок"
+  },
+  {
+    "lt": "naujas, nauja",
+    "uk": "новий, нова"
+  },
+  {
+    "lt": "nuoma",
+    "uk": "оренда"
+  },
+  {
+    "lt": "nuomoti, nuomoja, nuomojo (ką?)",
+    "uk": "орендувати, орендує, орендував / орендувала"
+  },
+  {
+    "lt": "orkaitė",
+    "uk": "духовка"
+  },
+  {
+    "lt": "oro kondicionierius",
+    "uk": "кондиціонер"
+  },
+  {
+    "lt": "pagalvė",
+    "uk": "подушка"
+  },
+  {
+    "lt": "paklodė",
+    "uk": "простирадло"
+  },
+  {
+    "lt": "palangė",
+    "uk": "підвіконня"
+  },
+  {
+    "lt": "patalynė",
+    "uk": "постільна білизна"
+  },
+  {
+    "lt": "patogus, patogi",
+    "uk": "зручний, зручна"
+  },
+  {
+    "lt": "paveikslas",
+    "uk": "картина"
+  },
+  {
+    "lt": "persikraustyti, persikrausto, persikraustė",
+    "uk": "переїхати, переїжджає, переїхав / переїхала"
+  },
+  {
+    "lt": "plotas",
+    "uk": "площа"
+  },
+  {
+    "lt": "prieškambaris",
+    "uk": "передпокій, хол"
+  },
+  {
+    "lt": "raktas",
+    "uk": "ключ"
+  },
+  {
+    "lt": "rankšluostis",
+    "uk": "рушник"
+  },
+  {
+    "lt": "reikėti, reikia, reikėjo (kam reikia ko?)",
+    "uk": "потребувати, потрібно, було потрібно"
+  },
+  {
+    "lt": "senas, sena",
+    "uk": "старий, стара"
+  },
+  {
+    "lt": "siena",
+    "uk": "стіна"
+  },
+  {
+    "lt": "skalbyklė",
+    "uk": "пральна машина, пралка"
+  },
+  {
+    "lt": "skalbimo mašina",
+    "uk": "пральна машина, пралка"
+  },
+  {
+    "lt": "sofa",
+    "uk": "диван"
+  },
+  {
+    "lt": "spinta",
+    "uk": "шафа"
+  },
+  {
+    "lt": "spintelė",
+    "uk": "тумбочка"
+  },
+  {
+    "lt": "stalas",
+    "uk": "стіл"
+  },
+  {
+    "lt": "staliukas",
+    "uk": "столик"
+  },
+  {
+    "lt": "sugesti, sugenda, sugedo",
+    "uk": "зламатися, ламається, зламався/зламалася"
+  },
+  {
+    "lt": "sumokėti, sumoka, sumokėjo (už ką?)",
+    "uk": "заплатити, платить, заплатив / заплатила"
+  },
+  {
+    "lt": "svetainė",
+    "uk": "вітальня"
+  },
+  {
+    "lt": "šaldytuvas",
+    "uk": "холодильник"
+  },
+  {
+    "lt": "šaltas vanduo",
+    "uk": "холодна вода"
+  },
+  {
+    "lt": "šildymas",
+    "uk": "опалення"
+  },
+  {
+    "lt": "šiukšlės",
+    "uk": "сміття"
+  },
+  {
+    "lt": "šiukšlių dėžė",
+    "uk": "сміттєвий кошик"
+  },
+  {
+    "lt": "šluota",
+    "uk": "мітла"
+  },
+  {
+    "lt": "švarus, švari",
+    "uk": "чистий, чиста"
+  },
+  {
+    "lt": "šviestuvas",
+    "uk": "світильник"
+  },
+  {
+    "lt": "taisyti, taiso, taisė (ką?)",
+    "uk": "ремонтувати, ремонтує, ремонтував / ремонтувала"
+  },
+  {
+    "lt": "televizija",
+    "uk": "телебачення"
+  },
+  {
+    "lt": "televizorius",
+    "uk": "телевізор"
+  },
+  {
+    "lt": "tualetas",
+    "uk": "туалет"
+  },
+  {
+    "lt": "tvarkingas, tvarkinga",
+    "uk": "охайний, охайна"
+  },
+  {
+    "lt": "tvarkyti, tvarko, tvarkė (ką?)",
+    "uk": "прибирати, прибирає, прибрав / прибрала"
+  },
+  {
+    "lt": "užuolaidos",
+    "uk": "штори"
+  },
+  {
+    "lt": "vaikų kambarys",
+    "uk": "дитяча кімната"
+  },
+  {
+    "lt": "veidrodis",
+    "uk": "дзеркало"
+  },
+  {
+    "lt": "viryklė",
+    "uk": "плита"
+  },
+  {
+    "lt": "virtuvė",
+    "uk": "кухня"
+  },
+  {
+    "lt": "vonia",
+    "uk": "ванна"
+  },
+  {
+    "lt": "apžiūrėti butą",
+    "uk": "оглянути квартиру"
+  },
+  {
+    "lt": "atidaryti langą",
+    "uk": "відкрити вікно"
+  },
+  {
+    "lt": "atrakinti duris",
+    "uk": "відімкнути двері"
+  },
+  {
+    "lt": "esu namie",
+    "uk": "я вдома"
+  },
+  {
+    "lt": "išmesti šiukšles",
+    "uk": "викидати сміття"
+  },
+  {
+    "lt": "išnešti šiukšles",
+    "uk": "винести сміття"
+  },
+  {
+    "lt": "mano namai",
+    "uk": "моя домівка"
+  },
+  {
+    "lt": "mokėti mokesčius",
+    "uk": "платити комунальні платежі"
+  },
+  {
+    "lt": "plauti indus",
+    "uk": "мити посуд"
+  },
+  {
+    "lt": "siurbti kilimą",
+    "uk": "пилососити килим"
+  },
+  {
+    "lt": "skalbti rūbus",
+    "uk": "прати одяг"
+  },
+  {
+    "lt": "šluoti kambarį",
+    "uk": "підмітати кімнату"
+  },
+  {
+    "lt": "uždaryti langą",
+    "uk": "закрити вікно"
+  },
+  {
+    "lt": "užrakinti duris",
+    "uk": "замкнути двері"
+  },
+  {
+    "lt": "valyti dulkes",
+    "uk": "витирати пил"
+  },
+  {
+    "lt": "važiuoju namo",
+    "uk": "їду додому"
+  }
+]

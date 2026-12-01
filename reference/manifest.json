@@ -1,0 +1,224 @@
+{
+  "course": {
+    "title": "Lietuvių kalba ukrainiečiams (A1–A2)",
+    "source": "https://openstudies.vdu.lt/course/view.php?id=216",
+    "author": "VDU (Vytauto Didžiojo universitetas), L. Kamandulytė-Merfeldienė, T. Ringailienė, J. Kazlauskas",
+    "license": "Права принадлежат VDU и авторам. Личная офлайн-копия; распространение запрещено."
+  },
+  "created": "2026-12-01T09:00:20.697Z",
+  "counts": {
+    "lessons": 10,
+    "h5p": 15,
+    "pdf": 13
+  },
+  "lessons": [
+    {
+      "lesson": 1,
+      "titleLt": "Malonu susipažinti!",
+      "titleUk": "Приємно познайомитися!",
+      "book": {
+        "file": "01-malonu-susipazinti.h5p",
+        "bytes": 23422516,
+        "sha256": "933f84ec494fb02918c867be1bbade83ee2756517739208c1dab36bf045cb07e"
+      },
+      "extras": [],
+      "dictionary": {
+        "file": "zodynas-01.pdf",
+        "bytes": 134845,
+        "sha256": "8b04d390e82bcde4cd6f507423ad38c2bc9f55752fd385b93eec62778f8c7237"
+      }
+    },
+    {
+      "lesson": 2,
+      "titleLt": "Mano šeima",
+      "titleUk": "Моя сім’я",
+      "book": {
+        "file": "02-mano-seima.h5p",
+        "bytes": 18879467,
+        "sha256": "9c7ecc060275dfbfc271794c7bbece49572c7de7928ec8a1cc9a73c8d7ab2c06"
+      },
+      "extras": [
+        {
+          "file": "02-kryziazodis.h5p",
+          "bytes": 1116154,
+          "sha256": "d833c7a9375f8f2e23e19f2d2ab185475b758c697f027cfd0c84a6938467237c"
+        }
+      ],
+      "dictionary": {
+        "file": "zodynas-02.pdf",
+        "bytes": 105212,
+        "sha256": "8d40b86e4d7193ea205e429d4f22015da2ad7fd8664fefacbea304fbe31d5e82"
+      }
+    },
+    {
+      "lesson": 3,
+      "titleLt": "Skanaus!",
+      "titleUk": "Смачного!",
+      "book": {
+        "file": "03-skanaus.h5p",
+        "bytes": 21714486,
+        "sha256": "9c7746059ce88dd1e203f1fc020985ef702d73627bed011b6e3c53444a254222"
+      },
+      "extras": [
+        {
+          "file": "03-flashcards.h5p",
+          "bytes": 4690353,
+          "sha256": "391afa766950212f8bbccea9420464c73a1b69562320b64d72f836cec309f629"
+        },
+        {
+          "file": "03-kryziazodis.h5p",
+          "bytes": 1106619,
+          "sha256": "409d8c1b57dd1512b2e0f58b0f9e7cd7627b9f0646b879ba7e17d37b517414e5"
+        }
+      ],
+      "dictionary": {
+        "file": "zodynas-03.pdf",
+        "bytes": 167750,
+        "sha256": "457b3e98832d8e7a77cf2f791236d1812576fd43f7360949760089f5955c114a"
+      }
+    },
+    {
+      "lesson": 4,
+      "titleLt": "Kur susitinkame?",
+      "titleUk": "Де зустрічаємося?",
+      "book": {
+        "file": "04-kur-susitinkame.h5p",
+        "bytes": 31182098,
+        "sha256": "650bc800cebe64353244aad6a4ac0322195f543a7649bdd710705d1e1e451225"
+      },
+      "extras": [],
+      "dictionary": {
+        "file": "zodynas-04.pdf",
+        "bytes": 158248,
+        "sha256": "4eda9551617f7e73a9cc9730b2a9e8f12eceaf7a49acc8264f60d4aded6840ca"
+      }
+    },
+    {
+      "lesson": 5,
+      "titleLt": "Koks jaukus butas!",
+      "titleUk": "Яка затишна квартира!",
+      "book": {
+        "file": "05-koks-jaukus-butas.h5p",
+        "bytes": 26860719,
+        "sha256": "17af4e4b75c3fe0f58915363c18c9efca4f5245ce86f3634cd7e3fdfab6627e2"
+      },
+      "extras": [
+        {
+          "file": "05-find-the-words.h5p",
+          "bytes": 635610,
+          "sha256": "c770eee1f38ad908da9b10bd40ea35b2742d76b3b97c94f7f9517afd322fb402"
+        }
+      ],
+      "dictionary": {
+        "file": "zodynas-05.pdf",
+        "bytes": 151759,
+        "sha256": "a97ae725e464d2f607a5981de9c97390327efb49c0cc0cfc05bd6ea437790911"
+      }
+    },
+    {
+      "lesson": 6,
+      "titleLt": "Puikiai atrodai!",
+      "titleUk": "Чудово виглядаєш!",
+      "book": {
+        "file": "06-puikiai-atrodai.h5p",
+        "bytes": 23077535,
+        "sha256": "3e532081e1b601c0b9b73713ae3162848210dc3bdbbfae125914b085e9ae51b7"
+      },
+      "extras": [
+        {
+          "file": "06-find-the-words.h5p",
+          "bytes": 635739,
+          "sha256": "1fc58335d13f29ffe5c09de56296b6bc9620ef9e152149b90d76dd3a33f24a7e"
+        }
+      ],
+      "dictionary": {
+        "file": "zodynas-06.pdf",
+        "bytes": 159863,
+        "sha256": "93182fded6306af7335d8224d52de79fc398bac1e9e9dbb2c11d3d8ec6443619"
+      }
+    },
+    {
+      "lesson": 7,
+      "titleLt": "Gydytojau!",
+      "titleUk": "Лікарю!",
+      "book": {
+        "file": "07-gydytojau.h5p",
+        "bytes": 27114409,
+        "sha256": "40b15c22ee2c9dfac9bb577a3e3cbab2da5a3825a8ee0319a138ca3c22228d8d"
+      },
+      "extras": [],
+      "dictionary": {
+        "file": "zodynas-07.pdf",
+        "bytes": 150868,
+        "sha256": "26d59fbad709a232a679bd97b0ffc4dea2e1e72918e6c802c548790af6188c61"
+      }
+    },
+    {
+      "lesson": 8,
+      "titleLt": "Gal galite padėti?",
+      "titleUk": "Можете допомогти?",
+      "book": {
+        "file": "08-gal-galite-padeti.h5p",
+        "bytes": 27249677,
+        "sha256": "be4ed817c2472d9ea18d9b93a32b145e8e58337757da6d7ebdaa767a07a59ad7"
+      },
+      "extras": [],
+      "dictionary": {
+        "file": "zodynas-08.pdf",
+        "bytes": 129012,
+        "sha256": "d5352123493287e38b481dac2dad30b937d2448252a4ae9d4484838758baf9de"
+      }
+    },
+    {
+      "lesson": 9,
+      "titleLt": "Mano diena",
+      "titleUk": "Мій день",
+      "book": {
+        "file": "09-mano-diena.h5p",
+        "bytes": 36232775,
+        "sha256": "a429164aa5c47b8c460bc6f5c926e0477166cf5a5497b629944bdcdf1e8226ba"
+      },
+      "extras": [],
+      "dictionary": {
+        "file": "zodynas-09.pdf",
+        "bytes": 121846,
+        "sha256": "70b9bc659c3d21f26eb2df2aad3f20c538496bd7d5d597d33033016d87613bd6"
+      }
+    },
+    {
+      "lesson": 10,
+      "titleLt": "Mano laisvalaikis",
+      "titleUk": "Моє дозвілля",
+      "book": {
+        "file": "10-mano-laisvalaikis.h5p",
+        "bytes": 44657912,
+        "sha256": "281974aa55ef4bd05b4010cf97b8debb39ca146c1fca1feff790a90cade883cb"
+      },
+      "extras": [],
+      "dictionary": {
+        "file": "zodynas-10.pdf",
+        "bytes": 137703,
+        "sha256": "2192bb817ef35cd4893ce9d285aaf3b04434a153b9cbcea864708848d2e1c0d0"
+      }
+    }
+  ],
+  "extraMaterials": [
+    {
+      "file": "zodynas-bendras.pdf",
+      "bytes": 325901,
+      "sha256": "86b0e765f82bbadaecb816fe3329f89dc34ba35efcdddc52f6d0d34ec15c6bfa"
+    },
+    {
+      "file": "gramatika.pdf",
+      "bytes": 660143,
+      "sha256": "cbcf73758820f3f06cd4e0d970cb9b8fcff119e9687244d6be9078ec317cbee7"
+    },
+    {
+      "file": "ms-lt-klaviatura.pdf",
+      "bytes": 285309,
+      "sha256": "c79035b5b4279b902f1610e2f3f62dedcb42505f8e8a60b3dbc1a51a6e6ea013"
+    }
+  ],
+  "unlistedFiles": [],
+  "player": "h5p-standalone 3.8.2 (player/)"
+}

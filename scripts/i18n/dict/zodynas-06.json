@@ -1,0 +1,502 @@
+[
+  {
+    "lt": "(nusi)pirkti, (nusi)perka, (nusi)pirko (ką?)",
+    "uk": "купити, купує, купував / купувала"
+  },
+  {
+    "lt": "akiniai",
+    "uk": "окуляри"
+  },
+  {
+    "lt": "aksesuaras",
+    "uk": "аксесуар"
+  },
+  {
+    "lt": "apyrankė",
+    "uk": "браслет"
+  },
+  {
+    "lt": "apsiauti, apsiauna, apsiavė (ką?)",
+    "uk": "взути, взуває, взув / взула"
+  },
+  {
+    "lt": "apsirengti, apsirengia, apsirengė (ką?)",
+    "uk": "вдягнути, вдягається, вдягнувся / вдягнулася"
+  },
+  {
+    "lt": "atrodyti, atrodo, atrodė",
+    "uk": "виглядати, виглядає, виглядав / виглядала"
+  },
+  {
+    "lt": "auskarai",
+    "uk": "сережки"
+  },
+  {
+    "lt": "avalynė",
+    "uk": "взуття"
+  },
+  {
+    "lt": "avėti, avi, avėjo (ką?)",
+    "uk": "носити, носить, носив/носила (тільки для взуття)"
+  },
+  {
+    "lt": "balandis",
+    "uk": "квітень"
+  },
+  {
+    "lt": "basutės",
+    "uk": "сандалі"
+  },
+  {
+    "lt": "batai",
+    "uk": "черевики"
+  },
+  {
+    "lt": "bateliai",
+    "uk": "туфлі"
+  },
+  {
+    "lt": "bėgioti",
+    "uk": "бігати"
+  },
+  {
+    "lt": "birželis",
+    "uk": "червень"
+  },
+  {
+    "lt": "dangus",
+    "uk": "небо"
+  },
+  {
+    "lt": "debesis",
+    "uk": "хмара"
+  },
+  {
+    "lt": "debesuotas, debesuota",
+    "uk": "хмарний, хмарна"
+  },
+  {
+    "lt": "dėvėti, dėvi, dėvėjo (ką?)",
+    "uk": "надівати, надіває, надівав  /надівала"
+  },
+  {
+    "lt": "dydis",
+    "uk": "розмір"
+  },
+  {
+    "lt": "diržas",
+    "uk": "ремінь"
+  },
+  {
+    "lt": "drabužis",
+    "uk": "oдяг"
+  },
+  {
+    "lt": "duoti, duoda, davė (ką?)",
+    "uk": "дати, дає, дав / дала"
+  },
+  {
+    "lt": "džinsai",
+    "uk": "джинси"
+  },
+  {
+    "lt": "gegužė",
+    "uk": "травень"
+  },
+  {
+    "lt": "grandinėlė",
+    "uk": "ланцюжок"
+  },
+  {
+    "lt": "grąža",
+    "uk": "решта"
+  },
+  {
+    "lt": "gruodis",
+    "uk": "грудень"
+  },
+  {
+    "lt": "ieškoti, ieško, ieškojo (ko?)",
+    "uk": "шукати, шукає, шукав / шукал"
+  },
+  {
+    "lt": "ilgas, ilga",
+    "uk": "довгий, довга"
+  },
+  {
+    "lt": "imti, ima, ėmė (ką?)",
+    "uk": "взяти, бере, взяв / взяла"
+  },
+  {
+    "lt": "karštas, karšta",
+    "uk": "спекотний, спекотна"
+  },
+  {
+    "lt": "karštis",
+    "uk": "спека"
+  },
+  {
+    "lt": "kelnės",
+    "uk": "штани"
+  },
+  {
+    "lt": "kepurė",
+    "uk": "капелюх"
+  },
+  {
+    "lt": "kojinės",
+    "uk": "носки"
+  },
+  {
+    "lt": "kostiumas",
+    "uk": "костюм"
+  },
+  {
+    "lt": "kovas",
+    "uk": "березень"
+  },
+  {
+    "lt": "krepšys",
+    "uk": "сумка"
+  },
+  {
+    "lt": "kuprinė",
+    "uk": "рюкзак"
+  },
+  {
+    "lt": "laipsnis",
+    "uk": "градус"
+  },
+  {
+    "lt": "laisvalaikis",
+    "uk": "відпочинок"
+  },
+  {
+    "lt": "lapkritis",
+    "uk": "листопад"
+  },
+  {
+    "lt": "ledas",
+    "uk": "лід"
+  },
+  {
+    "lt": "liepa",
+    "uk": "липень"
+  },
+  {
+    "lt": "lietingas, lietinga",
+    "uk": "дощовий, дощова"
+  },
+  {
+    "lt": "lietus",
+    "uk": "дощ"
+  },
+  {
+    "lt": "lininis, lininė",
+    "uk": "льняний, лляна"
+  },
+  {
+    "lt": "lyti, lyja, lijo",
+    "uk": "дощити, йде дощ, йшов дощ"
+  },
+  {
+    "lt": "madingas, madinga",
+    "uk": "модний, модна"
+  },
+  {
+    "lt": "marškinėliai",
+    "uk": "футболка"
+  },
+  {
+    "lt": "marškiniai",
+    "uk": "сорочка"
+  },
+  {
+    "lt": "maudymosi kostiumėlis",
+    "uk": "купальний костюм"
+  },
+  {
+    "lt": "megztinis",
+    "uk": "светр"
+  },
+  {
+    "lt": "mėnuo",
+    "uk": "місяць"
+  },
+  {
+    "lt": "nešioti, nešioja, nešiojo (ką?)",
+    "uk": "носити, носить, носив / носила"
+  },
+  {
+    "lt": "nusiauti, nusiauna, nusiavė (ką?)",
+    "uk": "зняти, знімати, зняв / зняла (тільки для взуття)"
+  },
+  {
+    "lt": "nusirengti, nusirengia, nusirengė (ką?)",
+    "uk": "роздягнутися, роздягається, роздягався / роздягалася"
+  },
+  {
+    "lt": "oras",
+    "uk": "погода"
+  },
+  {
+    "lt": "orų prognozė",
+    "uk": "прогноз погоди"
+  },
+  {
+    "lt": "palaidinė",
+    "uk": "блузка"
+  },
+  {
+    "lt": "paltas",
+    "uk": "пальто"
+  },
+  {
+    "lt": "parodyti, parodo, parodė (ką?)",
+    "uk": "показати, показує, показав / показала"
+  },
+  {
+    "lt": "pasimatuoti, pasimatuoja, pasimatavo (ką?)",
+    "uk": "приміряти, приміряє, приміряв / приміряла"
+  },
+  {
+    "lt": "pasivaikščioti",
+    "uk": "погуляти"
+  },
+  {
+    "lt": "patogus, patogi",
+    "uk": "зручний, зручна"
+  },
+  {
+    "lt": "pavasaris",
+    "uk": "весна"
+  },
+  {
+    "lt": "perkūnija",
+    "uk": "гроза"
+  },
+  {
+    "lt": "pietūs",
+    "uk": "південь"
+  },
+  {
+    "lt": "piniginė",
+    "uk": "гаманці"
+  },
+  {
+    "lt": "pirštinės",
+    "uk": "рукавички"
+  },
+  {
+    "lt": "pižama",
+    "uk": "піжама"
+  },
+  {
+    "lt": "pūga",
+    "uk": "завірюха"
+  },
+  {
+    "lt": "pūsti, pučia, pūtė",
+    "uk": "дути, дує, дув"
+  },
+  {
+    "lt": "rankinė",
+    "uk": "сумка (жіноча)"
+  },
+  {
+    "lt": "rasti, randa, rado (ką?)",
+    "uk": "знайти, знаходить, знайшов / знайшла"
+  },
+  {
+    "lt": "rytai",
+    "uk": "схід"
+  },
+  {
+    "lt": "rūbas",
+    "uk": "oдяг"
+  },
+  {
+    "lt": "ruduo",
+    "uk": "осінь"
+  },
+  {
+    "lt": "rugpjūtis",
+    "uk": "серпень"
+  },
+  {
+    "lt": "rugsėjis",
+    "uk": "вересень"
+  },
+  {
+    "lt": "rūkas",
+    "uk": "туман"
+  },
+  {
+    "lt": "saulė",
+    "uk": "сонце"
+  },
+  {
+    "lt": "saulės akiniai",
+    "uk": "сонячні окуляри"
+  },
+  {
+    "lt": "saulėtas, saulėta",
+    "uk": "сонячний, сонячна"
+  },
+  {
+    "lt": "sausis",
+    "uk": "січень"
+  },
+  {
+    "lt": "sijonas",
+    "uk": "спідниця"
+  },
+  {
+    "lt": "skėtis",
+    "uk": "парасолька"
+  },
+  {
+    "lt": "sniegas",
+    "uk": "сніг"
+  },
+  {
+    "lt": "snigti, sninga, snigo",
+    "uk": "сніжити, йде сніг, йшов сніг (сніжило)"
+  },
+  {
+    "lt": "spalis",
+    "uk": "жовтень"
+  },
+  {
+    "lt": "sportbačiai",
+    "uk": "кросівки"
+  },
+  {
+    "lt": "striukė",
+    "uk": "куртка"
+  },
+  {
+    "lt": "suknelė",
+    "uk": "сукня"
+  },
+  {
+    "lt": "šalikas",
+    "uk": "шарф"
+  },
+  {
+    "lt": "šaltas, šalta",
+    "uk": "холодний, холодна"
+  },
+  {
+    "lt": "šaltis",
+    "uk": "холод"
+  },
+  {
+    "lt": "šiaurė",
+    "uk": "північ"
+  },
+  {
+    "lt": "šiltas, šilta",
+    "uk": "теплий, тепла"
+  },
+  {
+    "lt": "šiluma",
+    "uk": "тепло"
+  },
+  {
+    "lt": "šlepetės",
+    "uk": "тапочки"
+  },
+  {
+    "lt": "šortai",
+    "uk": "шорти"
+  },
+  {
+    "lt": "švarkas",
+    "uk": "піджак"
+  },
+  {
+    "lt": "šviesti, šviečia, švietė",
+    "uk": "світити, світить, світило (про сонце)"
+  },
+  {
+    "lt": "temperatūra",
+    "uk": "температура"
+  },
+  {
+    "lt": "trumpas, trumpa",
+    "uk": "короткий, коротка"
+  },
+  {
+    "lt": "vaikščioti",
+    "uk": "гуляти"
+  },
+  {
+    "lt": "vakarai",
+    "uk": "захід"
+  },
+  {
+    "lt": "vasara",
+    "uk": "літо"
+  },
+  {
+    "lt": "vasarinis, vasarinė",
+    "uk": "літній, літня"
+  },
+  {
+    "lt": "vasaris",
+    "uk": "лютий"
+  },
+  {
+    "lt": "vėjas",
+    "uk": "вітер"
+  },
+  {
+    "lt": "vėjuotas, vėjuota",
+    "uk": "вітряний, вітряна"
+  },
+  {
+    "lt": "žaibas",
+    "uk": "блискавка"
+  },
+  {
+    "lt": "žiedas",
+    "uk": "перстень"
+  },
+  {
+    "lt": "žiema",
+    "uk": "зима"
+  },
+  {
+    "lt": "žieminis, žieminė",
+    "uk": "зимовий, зимова"
+  },
+  {
+    "lt": "būti prie jūros / ežero",
+    "uk": "бути біля моря / озера"
+  },
+  {
+    "lt": "čiuožinėti (su pačiūžomis / rogutėmis)",
+    "uk": "кататися на ковзанах / санках"
+  },
+  {
+    "lt": "Kokio dydžio?",
+    "uk": "Який розмір?"
+  },
+  {
+    "lt": "Kokios spalvos?",
+    "uk": "Який колір?"
+  },
+  {
+    "lt": "Man tinka (kas?)",
+    "uk": "Мені підходить (що?)"
+  },
+  {
+    "lt": "statyti sniego senį",
+    "uk": "лепити снігову бабу"
+  },
+  {
+    "lt": "važiuoti / keliauti prie jūros / ežero",
+    "uk": "їхати / подорожувати біля моря / озера"
+  }
+]
