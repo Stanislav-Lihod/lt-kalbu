@@ -41,6 +41,31 @@ const ru: Dict = {
   openLesson: 'Открыть урок',
   moreActions: 'Ещё',
 
+  // навигация по разделам
+  sectionNav: 'Разделы',
+  sectionCourses: 'Курсы',
+  sectionWords: 'Карточки',
+
+  // карточки слов
+  wordsTitle: 'Карточки слов',
+  wordsSub: 'Литовский ↔ русский: переверните карточку и свайпните вправо или влево.',
+  wordsLessonSub: 'Только слова урока {n}.',
+  wordsProgressLabel: 'Изучено слов: {done} из {total}',
+  wordsLearnedLabel: 'Выучено: {n}',
+  wordsCounter: '{index} из {total}',
+  wordsFlipHint: 'Нажмите, чтобы перевернуть',
+  wordsKnow: 'Знаю',
+  wordsDontKnow: 'Не знаю',
+  wordsListen: 'Прослушать',
+  wordsDoneTitle: 'Подход завершён',
+  wordsDoneKnown: 'Знаю: {n} из {total}',
+  wordsDoneUnknown: 'Не знаю: {n}',
+  wordsAgain: 'Ещё 20 слов',
+  lessonCards: 'Карточки урока',
+  wordsReset: 'Сбросить прогресс слов',
+  wordsResetConfirm: 'Сбросить прогресс карточек слов? Уроки и результаты теста останутся.',
+  wordsEmpty: 'Для этого урока пока нет слов.',
+
   // главная
   heroTitle: 'Литовский язык A1–A2',
   progressLabel: 'Пройдено уроков: {done} из {total}',
@@ -86,7 +111,8 @@ const ru: Dict = {
   mistakesLeft: 'Вопросов для повтора: ',
   resetProgress: 'Сбросить прогресс',
   resetQuiz: 'Сбросить результаты теста',
-  resetConfirmCourse: 'Сбросить пройденные уроки и баллы заданий? Результаты теста останутся.',
+  resetConfirmCourse:
+    'Сбросить пройденные уроки, баллы заданий и прогресс карточек слов? Результаты теста останутся.',
   resetConfirmQuiz: 'Сбросить лучший результат теста, попытки и список ошибок?',
   savedResult: 'Ваш результат: {score} из {total}',
   resetLesson: 'Сбросить урок',

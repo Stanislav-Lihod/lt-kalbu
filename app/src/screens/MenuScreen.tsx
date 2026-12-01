@@ -1,10 +1,12 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { LessonCard } from '../components/LessonCard';
+import { SectionNav } from '../components/SectionNav';
 import { loadIndex } from '../data/load';
 import type { CourseIndex } from '../data/types';
 import { useT } from '../i18n';
 import { isLessonKey, useProgress } from '../store/progress';
+import { useWords } from '../store/words';
 
 export function MenuScreen() {
   const t = useT();
@@ -16,6 +18,8 @@ export function MenuScreen() {
   const init = useProgress((s) => s.init);
   const reset = useProgress((s) => s.reset);
   const resetLesson = useProgress((s) => s.resetLesson);
+  const resetWords = useWords((s) => s.resetAll);
+  const resetWordsLesson = useWords((s) => s.resetLesson);
 
   useEffect(() => {
     void init();
@@ -69,7 +73,10 @@ export function MenuScreen() {
   const resetLessonProgress = (lesson: CourseIndex['lessons'][number]) => {
     const ok = window.confirm(t('resetLessonConfirm', { title: lesson.title }));
     setOpenMenu(null);
-    if (ok) resetLesson(lesson.id, lesson.extras);
+    if (ok) {
+      resetLesson(lesson.id, lesson.extras);
+      resetWordsLesson(lesson.id);
+    }
   };
 
   return (
@@ -84,6 +91,8 @@ export function MenuScreen() {
             </div>
           </div>
 
+          <SectionNav />
+
           <div className="hero__progress">
             <span>{t('progressLabel', { done, total })}</span>
             <div className="bar">
@@ -94,7 +103,10 @@ export function MenuScreen() {
                 type="button"
                 className="hero__reset"
                 onClick={() => {
-                  if (window.confirm(t('resetConfirmCourse'))) reset();
+                  if (window.confirm(t('resetConfirmCourse'))) {
+                    reset();
+                    resetWords();
+                  }
                 }}
               >
                 {t('resetProgress')}

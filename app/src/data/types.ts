@@ -84,6 +84,21 @@ export interface VocabBlock extends BlockBase {
   };
 }
 
+/** Слово для карточек: пара литовский ↔ русский из блоков `vocab`. */
+export interface WordEntry {
+  id: string;
+  /** Уроки, в которых встречается пара (может быть несколько). */
+  lessons: string[];
+  lt: string;
+  tr: string;
+  audio?: string;
+}
+
+export interface WordsData {
+  generatedAt: string;
+  words: WordEntry[];
+}
+
 export interface BlanksBlock extends BlockBase {
   kind: 'blanks';
   params: {

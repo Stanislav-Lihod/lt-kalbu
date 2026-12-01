@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T20:49:55.350Z",
+  "generatedAt": "2026-12-01T21:47:01.968Z",
   "source": {
     "course": "openstudies.vdu.lt/course/view.php?id=216",
     "title": "Литовский язык A1–A2",
@@ -450,6 +450,7 @@
     "lessons": 10,
     "chapters": 72,
     "blocks": 1431,
+    "words": 873,
     "byKind": {
       "banner": 396,
       "text": 230,

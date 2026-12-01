@@ -69,6 +69,9 @@ export function LessonCard({
                 </Link>
               );
             })}
+            <Link to={`/words/${lesson.id}`} role="menuitem" onClick={onClose}>
+              {t('lessonCards')}
+            </Link>
             {lesson.dict && (
               <a
                 href={`/pdf/${lesson.dict}`}

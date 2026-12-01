@@ -1,4 +1,4 @@
-import type { CourseIndex, ExtraContent, Lesson, QuizData } from './types';
+import type { CourseIndex, ExtraContent, Lesson, QuizData, WordsData } from './types';
 
 const cache = new Map<string, unknown>();
 
@@ -27,4 +27,8 @@ export function loadExtra(slug: string): Promise<ExtraContent> {
 
 export function loadQuiz(): Promise<QuizData> {
   return loadJSON<QuizData>('/course/quiz.json');
+}
+
+export function loadWords(): Promise<WordsData> {
+  return loadJSON<WordsData>('/course/words.json');
 }

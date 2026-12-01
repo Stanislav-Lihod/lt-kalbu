@@ -754,6 +754,61 @@ function pruneMedia() {
   return { refs, removed, bytes };
 }
 
+/**
+ * Словарь курса для карточек слов: собирается из блоков `vocab` всех уроков.
+ * Одна и та же пара встречается в нескольких уроках — склеиваем по `lt|tr`,
+ * список уроков храним для режима «карточки урока». `id` — стабильный хеш
+ * пары, чтобы прогресс не терялся при пересборке данных.
+ */
+function buildWords() {
+  const byKey = new Map();
+  const files = fs
+    .readdirSync(COURSE_DIR)
+    .filter((name) => /^\d{2}\.json$/.test(name))
+    .sort();
+  for (const name of files) {
+    const lesson = name.slice(0, 2);
+    const data = JSON.parse(
+      fs.readFileSync(path.join(COURSE_DIR, name), "utf8"),
+    );
+    for (const chapter of data.chapters ?? []) {
+      for (const block of chapter.blocks ?? []) {
+        if (block.kind !== "vocab") continue;
+        for (const row of block.params?.rows ?? []) {
+          const lt = (row.lt ?? "").trim();
+          const tr = (row.tr ?? "").trim();
+          if (!lt || !tr) continue;
+          const key = `${lt}\u0000${tr}`;
+          const existing = byKey.get(key);
+          if (existing) {
+            if (!existing.lessons.includes(lesson)) existing.lessons.push(lesson);
+            if (!existing.audio && row.audio) existing.audio = row.audio;
+            continue;
+          }
+          byKey.set(key, {
+            id:
+              "w_" +
+              crypto.createHash("sha1").update(key).digest("hex").slice(0, 10),
+            lessons: [lesson],
+            lt,
+            tr,
+            audio: row.audio || undefined,
+          });
+        }
+      }
+    }
+  }
+  const words = [...byKey.values()].map((word) => ({
+    ...word,
+    lessons: word.lessons.sort(),
+  }));
+  fs.writeFileSync(
+    path.join(COURSE_DIR, "words.json"),
+    JSON.stringify({ generatedAt: new Date().toISOString(), words }),
+  );
+  return words;
+}
+
 function main() {
   if (!fs.existsSync(EXTRACTED)) {
     console.error(
@@ -888,6 +943,8 @@ function main() {
   }
   totalBlocks = finalBlocks;
 
+  const words = buildWords();
+
   const mediaStats = getMediaStats();
   const index = {
     generatedAt: new Date().toISOString(),
@@ -902,6 +959,7 @@ function main() {
       lessons: lessons.length,
       chapters: lessons.reduce((a, l) => a + l.chapters.length, 0),
       blocks: totalBlocks,
+      words: words.length,
       byKind: Object.fromEntries(
         Object.entries(totals).sort((a, b) => b[1] - a[1]),
       ),
@@ -927,6 +985,12 @@ function main() {
     lessons.length,
   );
   console.log("типы:", JSON.stringify(index.totals.byKind));
+  console.log(
+    "слова:",
+    words.length,
+    "| с аудио:",
+    words.filter((w) => w.audio).length,
+  );
   console.log(
     "медиа:",
     media.size,
