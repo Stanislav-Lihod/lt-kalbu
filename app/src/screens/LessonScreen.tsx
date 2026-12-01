@@ -14,6 +14,7 @@ export function LessonScreen() {
   const [error, setError] = useState<string | null>(null);
   const markChapter = useProgress((s) => s.markChapter);
   const init = useProgress((s) => s.init);
+  const ready = useProgress((s) => s.ready);
 
   const chapterIndex = Math.max(0, Number(chapterParam ?? 0) || 0);
 
@@ -48,7 +49,8 @@ export function LessonScreen() {
         {t('error')}: {error}
       </div>
     );
-  if (!lesson || lesson.id !== id || !chapter) return <div className="center">{t('loading')}</div>;
+  if (!lesson || lesson.id !== id || !chapter || !ready)
+    return <div className="center">{t('loading')}</div>;
 
   const go = (next: number) => {
     void nav(`/lesson/${lesson.id}/${next}`);

@@ -89,7 +89,10 @@ const ru: Dict = {
   resetQuiz: 'Сбросить результаты теста',
   resetConfirmCourse: 'Сбросить пройденные уроки и баллы заданий? Результаты теста останутся.',
   resetConfirmQuiz: 'Сбросить лучший результат теста, попытки и список ошибок?',
-  savedResult: 'Сохранено: {score} из {total}',
+  savedResult: 'Ваш результат: {score} из {total}',
+  resetLesson: 'Сбросить урок',
+  resetLessonConfirm:
+    'Сбросить прогресс урока «{title}»? Отметка «Просмотрено» и баллы заданий этого урока исчезнут. Результаты теста останутся.',
 };
 
 export type TKey = keyof typeof ru;

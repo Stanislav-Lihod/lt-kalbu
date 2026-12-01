@@ -3,23 +3,38 @@ import { createPortal } from 'react-dom';
 import type { BlanksBlock } from '../../data/types';
 import { useT } from '../../i18n';
 import { isGapCorrect, parseBlanks } from '../../lib/blanks';
+import { useDraftSaver, useRestoredDraft } from '../../lib/draft';
 import { useProgress } from '../../store/progress';
+
+interface BlanksDraft {
+  values: string[];
+  checked: boolean;
+}
 
 export function BlanksView({ block }: { block: BlanksBlock }) {
   const t = useT();
   const setResult = useProgress((s) => s.setResult);
+  const clearResult = useProgress((s) => s.clearResult);
   const { html, gaps } = useMemo(() => parseBlanks(block.params.questions ?? []), [block]);
   const container = useRef<HTMLDivElement>(null);
+  const previousHtml = useRef(html);
+  const total = gaps.length;
+  const restored = useRestoredDraft<BlanksDraft>(block.id, total);
   const [slots, setSlots] = useState<HTMLElement[]>([]);
-  const [values, setValues] = useState<string[]>(() => gaps.map(() => ''));
-  const [checked, setChecked] = useState(false);
+  const [values, setValues] = useState<string[]>(() => restored?.values ?? gaps.map(() => ''));
+  const [checked, setChecked] = useState(restored?.checked ?? false);
+  useDraftSaver(block.id, total, { values, checked });
 
   useEffect(() => {
     if (!container.current) return;
     container.current.innerHTML = html;
     setSlots([...container.current.querySelectorAll<HTMLElement>('[data-gap]')]);
-    setValues(gaps.map(() => ''));
-    setChecked(false);
+    // Восстановленные ответы не трогаем; чистим только при смене данных задания.
+    if (previousHtml.current !== html) {
+      previousHtml.current = html;
+      setValues(gaps.map(() => ''));
+      setChecked(false);
+    }
   }, [html, gaps]);
 
   const correctness = gaps.map((gap, i) => isGapCorrect(gap, values[i] ?? ''));
@@ -85,6 +100,7 @@ export function BlanksView({ block }: { block: BlanksBlock }) {
           onClick={() => {
             setValues(gaps.map(() => ''));
             setChecked(false);
+            clearResult(block.id);
           }}
         >
           {t('reset')}

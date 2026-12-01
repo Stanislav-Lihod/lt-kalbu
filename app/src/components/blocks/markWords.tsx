@@ -1,9 +1,15 @@
 import { useMemo, useState } from 'react';
 import type { MarkWordsBlock } from '../../data/types';
 import { useT } from '../../i18n';
+import { useDraftSaver, useRestoredDraft } from '../../lib/draft';
 import { useProgress } from '../../store/progress';
 
 const WORD = /\*([^*]+)\*/g;
+
+interface MarkWordsDraft {
+  picked: number[];
+  checked: boolean;
+}
 
 /**
  * `*слово*` превращается в кликабельный span, а остальная разметка H5P
@@ -30,14 +36,16 @@ function buildHtml(
 export function MarkWordsView({ block }: { block: MarkWordsBlock }) {
   const t = useT();
   const setResult = useProgress((s) => s.setResult);
+  const clearResult = useProgress((s) => s.clearResult);
 
-  const [picked, setPicked] = useState<Set<number>>(new Set());
-  const [checked, setChecked] = useState(false);
+  const text = block.params.textField ?? '';
+  const wordCount = useMemo(() => (text.match(WORD) ?? []).length, [text]);
+  const restored = useRestoredDraft<MarkWordsDraft>(block.id, wordCount);
+  const [picked, setPicked] = useState<Set<number>>(() => new Set(restored?.picked ?? []));
+  const [checked, setChecked] = useState(restored?.checked ?? false);
+  useDraftSaver(block.id, wordCount, { picked: [...picked], checked });
 
-  const { html, count: wordCount } = useMemo(
-    () => buildHtml(block.params.textField ?? '', picked, checked),
-    [block, picked, checked],
-  );
+  const { html } = useMemo(() => buildHtml(text, picked, checked), [text, picked, checked]);
 
   const correct = picked.size;
   const wrong = 0;
@@ -103,6 +111,7 @@ export function MarkWordsView({ block }: { block: MarkWordsBlock }) {
           onClick={() => {
             setPicked(new Set());
             setChecked(false);
+            clearResult(block.id);
           }}
         >
           {t('reset')}

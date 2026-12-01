@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import type { DragElement, DragImageBlock } from '../../data/types';
 import { useT } from '../../i18n';
+import { useDraftSaver, useRestoredDraft } from '../../lib/draft';
 import { useProgress } from '../../store/progress';
 import { useDragSource } from '../dnd/useDragSource';
 
@@ -12,18 +13,26 @@ function ElementContent({ element }: { element: DragElement }) {
   return <span dangerouslySetInnerHTML={{ __html: params.text ?? '' }} />;
 }
 
+interface DragImageDraft {
+  placed: Record<string, string>;
+  checked: boolean;
+}
+
 export function DragImageView({ block }: { block: DragImageBlock }) {
   const t = useT();
   const setResult = useProgress((s) => s.setResult);
+  const clearResult = useProgress((s) => s.clearResult);
   const { settings, task } = block.params.question;
   const elements = task.elements;
   const zones = task.dropZones;
+  const restored = useRestoredDraft<DragImageDraft>(block.id, elements.length);
 
   /** zoneId -> elementId */
-  const [placed, setPlaced] = useState<Record<string, string>>({});
+  const [placed, setPlaced] = useState<Record<string, string>>(restored?.placed ?? {});
   const [selected, setSelected] = useState<string | null>(null);
-  const [checked, setChecked] = useState(false);
+  const [checked, setChecked] = useState(restored?.checked ?? false);
   const [crop, setCrop] = useState(100);
+  useDraftSaver(block.id, elements.length, { placed, checked });
 
   const onPointerDown = useDragSource({
     onDrop: (elementId, zoneId) => {
@@ -268,6 +277,7 @@ export function DragImageView({ block }: { block: DragImageBlock }) {
             setPlaced({});
             setSelected(null);
             setChecked(false);
+            clearResult(block.id);
           }}
         >
           {t('reset')}

@@ -1,7 +1,13 @@
 import { useMemo, useRef, useState } from 'react';
 import type { CrosswordBlock } from '../../data/types';
 import { useT } from '../../i18n';
+import { useDraftSaver, useRestoredDraft } from '../../lib/draft';
 import { useProgress } from '../../store/progress';
+
+interface CrosswordDraft {
+  values: string[][];
+  checked: boolean;
+}
 
 /** Comparaison tolérante : casse et diacritiques ignorés (clavier sans ą/ė/ų). */
 const fold = (value: string) =>
@@ -14,14 +20,20 @@ const fold = (value: string) =>
 export function CrosswordView({ block }: { block: CrosswordBlock }) {
   const t = useT();
   const setResult = useProgress((s) => s.setResult);
+  const clearResult = useProgress((s) => s.clearResult);
   const gen = block.generated;
+  const letters = (gen?.grid ?? []).flat().filter(Boolean).length;
+  const restored = useRestoredDraft<CrosswordDraft>(block.id, letters);
 
-  const [values, setValues] = useState<string[][]>(() =>
-    (gen?.grid ?? []).map((row) => row.map(() => '')),
-  );
-  const [checked, setChecked] = useState(false);
+  const [values, setValues] = useState<string[][]>(() => {
+    const empty = (gen?.grid ?? []).map((row) => row.map(() => ''));
+    if (!restored) return empty;
+    return empty.map((row, r) => row.map((_, c) => restored.values[r]?.[c] ?? ''));
+  });
+  const [checked, setChecked] = useState(restored?.checked ?? false);
   const [active, setActive] = useState<number | null>(null);
   const inputs = useRef(new Map<string, HTMLInputElement | null>());
+  useDraftSaver(block.id, letters, { values, checked });
 
   const starts = useMemo(() => {
     const map = new Map<string, number>();
@@ -48,7 +60,6 @@ export function CrosswordView({ block }: { block: CrosswordBlock }) {
   }
 
   const { grid, width, entries } = gen;
-  const letters = grid.flat().filter(Boolean).length;
 
   const focus = (row: number, col: number) => {
     inputs.current.get(`${row},${col}`)?.focus();
@@ -229,6 +240,7 @@ export function CrosswordView({ block }: { block: CrosswordBlock }) {
           onClick={() => {
             setValues(grid.map((row) => row.map(() => '')));
             setChecked(false);
+            clearResult(block.id);
           }}
         >
           {t('reset')}

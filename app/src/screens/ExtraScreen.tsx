@@ -10,6 +10,7 @@ export function ExtraScreen() {
   const t = useT();
   const { slug = '' } = useParams();
   const init = useProgress((s) => s.init);
+  const ready = useProgress((s) => s.ready);
   const [extra, setExtra] = useState<ExtraContent | null>(null);
   const [error, setError] = useState<string | null>(null);
 
@@ -37,7 +38,7 @@ export function ExtraScreen() {
         {t('error')}: {error}
       </div>
     );
-  if (!extra) return <div className="center">{t('loading')}</div>;
+  if (!extra || !ready) return <div className="center">{t('loading')}</div>;
 
   const block: Block = {
     id: `extra:${extra.slug}`,

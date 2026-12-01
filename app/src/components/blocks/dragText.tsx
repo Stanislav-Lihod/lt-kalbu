@@ -2,20 +2,29 @@ import { useMemo, useState } from 'react';
 import type { DragTextBlock } from '../../data/types';
 import { normalizeAnswer as normalize } from '../../lib/blanks';
 import { parseDragText } from '../../lib/dragText';
+import { useDraftSaver, useRestoredDraft } from '../../lib/draft';
 import { useT } from '../../i18n';
 import { useProgress } from '../../store/progress';
 import { useDragSource } from '../dnd/useDragSource';
 
+interface DragTextDraft {
+  placed: Record<number, number>;
+  checked: boolean;
+}
+
 export function DragTextView({ block }: { block: DragTextBlock }) {
   const t = useT();
   const setResult = useProgress((s) => s.setResult);
+  const clearResult = useProgress((s) => s.clearResult);
   const parsed = useMemo(() => parseDragText(block.params.textField ?? ''), [block]);
 
-  const [placed, setPlaced] = useState<Record<number, number>>({}); // trou -> puce
-  const [selected, setSelected] = useState<number | null>(null);
-  const [checked, setChecked] = useState(false);
-
   const gapCount = parsed.answers.length;
+  const restored = useRestoredDraft<DragTextDraft>(block.id, gapCount);
+  const [placed, setPlaced] = useState<Record<number, number>>(restored?.placed ?? {}); // trou -> puce
+  const [selected, setSelected] = useState<number | null>(null);
+  const [checked, setChecked] = useState(restored?.checked ?? false);
+  useDraftSaver(block.id, gapCount, { placed, checked });
+
   const usedChips = new Set(Object.values(placed));
   const bank = Array.from({ length: gapCount }, (_, i) => i).filter((i) => !usedChips.has(i));
 
@@ -159,6 +168,7 @@ export function DragTextView({ block }: { block: DragTextBlock }) {
             setPlaced({});
             setSelected(null);
             setChecked(false);
+            clearResult(block.id);
           }}
         >
           {t('reset')}

@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { FindWordsBlock } from '../../data/types';
 import { useT } from '../../i18n';
+import { useDraftSaver, useRestoredDraft } from '../../lib/draft';
 import { useProgress } from '../../store/progress';
 
 type Cell = { r: number; c: number };
@@ -10,6 +11,11 @@ interface Selection {
   end: Cell;
   cells: Cell[];
   word: string;
+}
+
+interface FindWordsDraft {
+  found: string[];
+  checked: boolean;
 }
 
 const DIRECTIONS = [
@@ -42,19 +48,53 @@ function buildPath(start: Cell, end: Cell, size: number): Cell[] | null {
   return cells;
 }
 
+/** Клетки всех найденных слов: нужны для подсветки после перезагрузки. */
+function cellsOf(words: string[], grid: string[][], size: number): Set<string> {
+  const all = new Set<string>();
+  for (const word of words) {
+    for (let r = 0; r < size; r++) {
+      for (let c = 0; c < size; c++) {
+        for (const [dr, dc] of DIRECTIONS) {
+          const cells: Cell[] = [];
+          let ok = true;
+          for (let i = 0; i < word.length; i++) {
+            const rr = r + (dr ?? 0) * i;
+            const cc = c + (dc ?? 0) * i;
+            if (rr < 0 || rr >= size || cc < 0 || cc >= size) {
+              ok = false;
+              break;
+            }
+            cells.push({ r: rr, c: cc });
+          }
+          if (!ok) continue;
+          if (cells.map((cell) => grid[cell.r]?.[cell.c]).join('') === word) {
+            for (const cell of cells) all.add(`${cell.r}-${cell.c}`);
+          }
+        }
+      }
+    }
+  }
+  return all;
+}
+
 export function FindWordsView({ block }: { block: FindWordsBlock }) {
   const t = useT();
   const setResult = useProgress((s) => s.setResult);
+  const clearResult = useProgress((s) => s.clearResult);
   const gen = block.generated;
   const size = gen?.size ?? 0;
-  const grid = gen?.grid ?? [];
+  const grid = useMemo(() => gen?.grid ?? [], [gen]);
   const words = useMemo(() => gen?.words ?? [], [gen]);
+  const restored = useRestoredDraft<FindWordsDraft>(block.id, words.length);
 
-  const [found, setFound] = useState<string[]>([]);
-  const [foundCells, setFoundCells] = useState<Set<string>>(new Set());
+  const [found, setFound] = useState<string[]>(restored?.found ?? []);
+  const [foundCells, setFoundCells] = useState<Set<string>>(
+    () => new Set(restored ? cellsOf(restored.found, grid, size) : []),
+  );
   const [selection, setSelection] = useState<Selection | null>(null);
-  const [checked, setChecked] = useState(false);
+  const [checked, setChecked] = useState(restored?.checked ?? false);
   const dragging = useRef(false);
+  useDraftSaver(block.id, words.length, { found, checked });
 
   useEffect(() => {
     const stop = () => {
@@ -191,31 +231,7 @@ export function FindWordsView({ block }: { block: FindWordsBlock }) {
           type="button"
           className="btn btn--ghost"
           onClick={() => {
-            const all = new Set<string>();
-            for (const word of words) {
-              const dirs = DIRECTIONS;
-              for (let r = 0; r < size; r++) {
-                for (let c = 0; c < size; c++) {
-                  for (const [dr, dc] of dirs) {
-                    const cells: Cell[] = [];
-                    let ok = true;
-                    for (let i = 0; i < word.length; i++) {
-                      const rr = r + (dr ?? 0) * i;
-                      const cc = c + (dc ?? 0) * i;
-                      if (rr < 0 || rr >= size || cc < 0 || cc >= size) {
-                        ok = false;
-                        break;
-                      }
-                      cells.push({ r: rr, c: cc });
-                    }
-                    if (!ok) continue;
-                    if (cells.map((cell) => grid[cell.r]?.[cell.c]).join('') === word) {
-                      for (const cell of cells) all.add(`${cell.r}-${cell.c}`);
-                    }
-                  }
-                }
-              }
-            }
+            const all = cellsOf(words, grid, size);
             setFound([...words]);
             setFoundCells(all);
             setChecked(true);
@@ -230,6 +246,7 @@ export function FindWordsView({ block }: { block: FindWordsBlock }) {
             setFound([]);
             setFoundCells(new Set());
             setChecked(false);
+            clearResult(block.id);
           }}
         >
           {t('reset')}

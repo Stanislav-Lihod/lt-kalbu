@@ -1,16 +1,27 @@
 import { useState } from 'react';
 import type { ChoiceBlock } from '../../data/types';
 import { useT } from '../../i18n';
+import { useDraftSaver, useRestoredDraft } from '../../lib/draft';
+import { htmlToText } from '../../lib/html';
 import { useProgress } from '../../store/progress';
+
+interface ChoiceDraft {
+  picked: number[];
+  checked: boolean;
+}
 
 export function ChoiceView({ block }: { block: ChoiceBlock }) {
   const t = useT();
   const setResult = useProgress((s) => s.setResult);
+  const clearResult = useProgress((s) => s.clearResult);
   const multiple = block.params.behaviour?.multiple ?? false;
-  const [picked, setPicked] = useState<number[]>([]);
-  const [checked, setChecked] = useState(false);
-
   const answers = block.params.answers;
+  const total = answers.length;
+  const restored = useRestoredDraft<ChoiceDraft>(block.id, total);
+  const [picked, setPicked] = useState<number[]>(restored?.picked ?? []);
+  const [checked, setChecked] = useState(restored?.checked ?? false);
+  useDraftSaver(block.id, total, { picked, checked });
+
   const correctIndexes = answers.map((a, i) => (a.correct ? i : -1)).filter((i) => i >= 0);
 
   function toggle(index: number) {
@@ -68,6 +79,7 @@ export function ChoiceView({ block }: { block: ChoiceBlock }) {
           onClick={() => {
             setPicked([]);
             setChecked(false);
+            clearResult(block.id);
           }}
         >
           {t('reset')}
@@ -80,7 +92,8 @@ export function ChoiceView({ block }: { block: ChoiceBlock }) {
           {score !== correctIndexes.length && (
             <>
               {' — '}
-              {t('correctAnswer')}: {correctIndexes.map((i) => answers[i]?.text ?? '').join(', ')}
+              {t('correctAnswer')}:{' '}
+              {correctIndexes.map((i) => htmlToText(answers[i]?.text)).join(', ')}
             </>
           )}
         </div>

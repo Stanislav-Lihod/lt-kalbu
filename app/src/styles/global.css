@@ -1789,22 +1789,44 @@ div.ex > * {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
-.card__menu a {
+.card__menu a,
+.card__menu button {
   display: flex;
   align-items: center;
+  width: 100%;
   min-height: 40px;
   padding: 0 10px;
+  border: 0;
   border-radius: 8px;
+  background: none;
   color: var(--ink);
+  font: inherit;
   font-size: 13.5px;
+  text-align: left;
   text-decoration: none;
   white-space: nowrap;
+  cursor: pointer;
 }
 
 .card__menu a:hover,
-.card__menu a:focus-visible {
+.card__menu a:focus-visible,
+.card__menu button:hover,
+.card__menu button:focus-visible {
   background: var(--accent-soft);
   color: var(--accent-dark);
+}
+
+.card__menu .card__menu-danger {
+  margin-top: 4px;
+  border-top: 1px solid var(--line);
+  border-radius: 0 0 8px 8px;
+  color: var(--flag-red);
+}
+
+.card__menu .card__menu-danger:hover,
+.card__menu .card__menu-danger:focus-visible {
+  background: rgba(193, 39, 45, 0.08);
+  color: var(--flag-red);
 }
 
 .card__acts .btn,

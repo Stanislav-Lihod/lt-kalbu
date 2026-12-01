@@ -4,7 +4,7 @@ import { LessonCard } from '../components/LessonCard';
 import { loadIndex } from '../data/load';
 import type { CourseIndex } from '../data/types';
 import { useT } from '../i18n';
-import { useProgress } from '../store/progress';
+import { isLessonKey, useProgress } from '../store/progress';
 
 export function MenuScreen() {
   const t = useT();
@@ -15,6 +15,7 @@ export function MenuScreen() {
   const results = useProgress((s) => s.results);
   const init = useProgress((s) => s.init);
   const reset = useProgress((s) => s.reset);
+  const resetLesson = useProgress((s) => s.resetLesson);
 
   useEffect(() => {
     void init();
@@ -27,7 +28,11 @@ export function MenuScreen() {
     if (!openMenu) return;
     const onPointerDown = (event: PointerEvent) => {
       const target = event.target as HTMLElement | null;
-      if (target?.closest(`[data-lesson-menu="${openMenu}"]`)) return;
+      // Клик внутри выпадающего меню его не закрывает.
+      if (target?.closest('.card__menu')) return;
+      // Своя кнопка «⋯» — переключатель: иначе она закроет меню и тут же откроет.
+      const more = target?.closest('.card__more');
+      if (more?.closest(`[data-lesson-menu="${openMenu}"]`)) return;
       setOpenMenu(null);
     };
     const onKeyDown = (event: KeyboardEvent) => {
@@ -56,6 +61,16 @@ export function MenuScreen() {
 
   const total = index.lessons.length;
   const done = index.lessons.filter((lesson) => visited[lesson.id] !== undefined).length;
+
+  const hasLessonProgress = (lesson: CourseIndex['lessons'][number]) =>
+    visited[lesson.id] !== undefined ||
+    Object.keys(results).some((key) => isLessonKey(key, lesson.id, lesson.extras));
+
+  const resetLessonProgress = (lesson: CourseIndex['lessons'][number]) => {
+    const ok = window.confirm(t('resetLessonConfirm', { title: lesson.title }));
+    setOpenMenu(null);
+    if (ok) resetLesson(lesson.id, lesson.extras);
+  };
 
   return (
     <div className="menu">
@@ -109,8 +124,11 @@ export function MenuScreen() {
               lesson={lesson}
               extrasBySlug={extrasBySlug}
               done={visited[lesson.id] !== undefined}
+              hasProgress={hasLessonProgress(lesson)}
               open={openMenu === lesson.id}
               onToggle={() => setOpenMenu(openMenu === lesson.id ? null : lesson.id)}
+              onClose={() => setOpenMenu(null)}
+              onResetLesson={() => resetLessonProgress(lesson)}
             />
           ))}
         </div>

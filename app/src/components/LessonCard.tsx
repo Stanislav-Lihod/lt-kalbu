@@ -12,11 +12,23 @@ interface LessonCardProps {
   lesson: LessonSummary;
   extrasBySlug: Map<string, ExtraSummary>;
   done: boolean;
+  hasProgress: boolean;
   open: boolean;
   onToggle: () => void;
+  onClose: () => void;
+  onResetLesson: () => void;
 }
 
-export function LessonCard({ lesson, extrasBySlug, done, open, onToggle }: LessonCardProps) {
+export function LessonCard({
+  lesson,
+  extrasBySlug,
+  done,
+  hasProgress,
+  open,
+  onToggle,
+  onClose,
+  onResetLesson,
+}: LessonCardProps) {
   const t = useT();
 
   return (
@@ -52,7 +64,7 @@ export function LessonCard({ lesson, extrasBySlug, done, open, onToggle }: Lesso
               if (!extra) return null;
               const key = KIND_KEY[extra.kind as keyof typeof KIND_KEY];
               return (
-                <Link key={slug} to={`/extra/${slug}`} role="menuitem">
+                <Link key={slug} to={`/extra/${slug}`} role="menuitem" onClick={onClose}>
                   {key ? t(key) : extra.title}
                 </Link>
               );
@@ -63,9 +75,20 @@ export function LessonCard({ lesson, extrasBySlug, done, open, onToggle }: Lesso
                 target="_blank"
                 rel="noreferrer noopener"
                 role="menuitem"
+                onClick={onClose}
               >
                 {t('dictionary')}
               </a>
+            )}
+            {hasProgress && (
+              <button
+                type="button"
+                role="menuitem"
+                className="card__menu-danger"
+                onClick={onResetLesson}
+              >
+                {t('resetLesson')}
+              </button>
             )}
           </div>
         )}

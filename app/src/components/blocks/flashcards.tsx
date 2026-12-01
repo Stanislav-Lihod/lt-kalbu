@@ -1,29 +1,25 @@
 import { useMemo, useState } from 'react';
 import type { FlashcardsBlock } from '../../data/types';
 import { useT } from '../../i18n';
+import { useDraftSaver, useRestoredDraft } from '../../lib/draft';
+import { htmlToText } from '../../lib/html';
+import { seededShuffle } from '../../lib/shuffle';
 import { useProgress } from '../../store/progress';
 
 const normalize = (value: string) => value.trim().replace(/\s+/g, ' ').toLocaleLowerCase('lt');
 
-/** Mélange déterministe (dérivé de l'id du bloc) : rendu pur, ordre stable. */
-function seededShuffle<T>(list: T[], seed: string): T[] {
-  let h = 2166136261;
-  for (let i = 0; i < seed.length; i++) {
-    h ^= seed.charCodeAt(i);
-    h = Math.imul(h, 16777619);
-  }
-  const out = [...list];
-  for (let i = out.length - 1; i > 0; i--) {
-    h = Math.imul(h ^ (h >>> 13), 1274126177);
-    const j = Math.abs(h) % (i + 1);
-    [out[i], out[j]] = [out[j] as T, out[i] as T];
-  }
-  return out;
+interface FlashcardsDraft {
+  step: number;
+  value: string;
+  checked: boolean;
+  score: number;
+  done: boolean;
 }
 
 export function FlashcardsView({ block }: { block: FlashcardsBlock }) {
   const t = useT();
   const setResult = useProgress((s) => s.setResult);
+  const clearResult = useProgress((s) => s.clearResult);
   const cards = useMemo(() => block.params.cards ?? [], [block]);
   const random = block.params.randomCards ?? false;
 
@@ -32,11 +28,14 @@ export function FlashcardsView({ block }: { block: FlashcardsBlock }) {
     return random ? seededShuffle(list, block.id) : list;
   }, [cards, random, block.id]);
 
-  const [step, setStep] = useState(0);
-  const [value, setValue] = useState('');
-  const [checked, setChecked] = useState(false);
-  const [score, setScore] = useState(0);
-  const [done, setDone] = useState(false);
+  const total = order.length;
+  const restored = useRestoredDraft<FlashcardsDraft>(block.id, total);
+  const [step, setStep] = useState(restored?.step ?? 0);
+  const [value, setValue] = useState(restored?.value ?? '');
+  const [checked, setChecked] = useState(restored?.checked ?? false);
+  const [score, setScore] = useState(restored?.score ?? 0);
+  const [done, setDone] = useState(restored?.done ?? false);
+  useDraftSaver(block.id, total, { step, value, checked, score, done });
 
   const card = cards[order[step] ?? 0];
   if (!card) return null;
@@ -70,6 +69,7 @@ export function FlashcardsView({ block }: { block: FlashcardsBlock }) {
               setDone(false);
               setValue('');
               setChecked(false);
+              clearResult(block.id);
             }}
           >
             {t('retry')}
@@ -121,7 +121,9 @@ export function FlashcardsView({ block }: { block: FlashcardsBlock }) {
 
       {checked && (
         <div className={`ex__result ${correct ? 'is-ok' : 'is-bad'}`}>
-          {correct ? t('correct') : `${t('wrong')} — ${t('correctAnswer')}: ${card.answer}`}
+          {correct
+            ? t('correct')
+            : `${t('wrong')} — ${t('correctAnswer')}: ${htmlToText(card.answer)}`}
         </div>
       )}
 

@@ -1,32 +1,43 @@
 import { useMemo, useState } from 'react';
 import type { SingleChoiceSetBlock } from '../../data/types';
 import { useT } from '../../i18n';
+import { useDraftSaver, useRestoredDraft } from '../../lib/draft';
+import { seededShuffle } from '../../lib/shuffle';
 import { useProgress } from '../../store/progress';
 
-function shuffle<T>(list: T[]): T[] {
-  const out = [...list];
-  for (let i = out.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [out[i], out[j]] = [out[j] as T, out[i] as T];
-  }
-  return out;
+interface SingleDraft {
+  index: number;
+  picked: number | null;
+  score: number;
+  finished: boolean;
 }
 
 export function SingleChoiceSetView({ block }: { block: SingleChoiceSetBlock }) {
   const t = useT();
   const setResult = useProgress((s) => s.setResult);
   const choices = block.params.choices;
+  const total = choices.length;
+  const restored = useRestoredDraft<SingleDraft>(block.id, total);
 
   // La première réponse est toujours la bonne (règle du type SingleChoiceSet).
+  // Порядок стабилен (seed от id задания), иначе после перезагрузки
+  // сохранённый индекс указывал бы на другой вариант.
   const decks = useMemo(
-    () => choices.map((c) => shuffle(c.answers.map((text, i) => ({ text, correct: i === 0 })))),
-    [choices],
+    () =>
+      choices.map((c, i) =>
+        seededShuffle(
+          c.answers.map((text, j) => ({ text, correct: j === 0 })),
+          `${block.id}:${i}`,
+        ),
+      ),
+    [choices, block.id],
   );
 
-  const [index, setIndex] = useState(0);
-  const [picked, setPicked] = useState<number | null>(null);
-  const [score, setScore] = useState(0);
-  const [finished, setFinished] = useState(false);
+  const [index, setIndex] = useState(restored?.index ?? 0);
+  const [picked, setPicked] = useState<number | null>(restored?.picked ?? null);
+  const [score, setScore] = useState(restored?.score ?? 0);
+  const [finished, setFinished] = useState(restored?.finished ?? false);
+  useDraftSaver(block.id, total, { index, picked, score, finished });
 
   const deck = decks[index] ?? [];
   const choice = choices[index];
