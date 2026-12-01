@@ -105,18 +105,6 @@ export function MenuScreen() {
       </header>
 
       <div className="wrap menu__body">
-        <section className="quiz-banner">
-          <div>
-            <h2>{t('quizTitle')}</h2>
-            <p>{t('quizSub')}</p>
-          </div>
-          <div className="quiz-banner__acts">
-            <Link className="btn btn--primary" to="/quiz">
-              {t('quizGo')}
-            </Link>
-          </div>
-        </section>
-
         <div className="cards">
           {index.lessons.map((lesson) => (
             <LessonCard
@@ -132,6 +120,18 @@ export function MenuScreen() {
             />
           ))}
         </div>
+
+        <section className="quiz-banner">
+          <div>
+            <h2>{t('quizTitle')}</h2>
+            <p>{t('quizSub')}</p>
+          </div>
+          <div className="quiz-banner__acts">
+            <Link className="btn btn--primary" to="/quiz">
+              {t('quizGo')}
+            </Link>
+          </div>
+        </section>
 
         <h3 className="menu__materials">{t('materials')}</h3>
         <div className="chips">

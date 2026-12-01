@@ -1661,7 +1661,7 @@ div.ex > * {
   align-items: center;
   justify-content: space-between;
   padding: 22px 24px;
-  margin-bottom: 22px;
+  margin: 22px 0;
   border: 1px solid var(--line);
   border-left: 4px solid var(--flag-yellow);
   border-radius: 8px;
