@@ -1,0 +1,706 @@
+{
+  "/media/445009c270b11bee.webp": {
+    "caption": "Глагол būti в настоящем времени",
+    "head": [["", "Литовский", "Русский"]],
+    "rows": [
+      ["Aš", "<strong>es-u</strong>", "я есть"],
+      ["Tu", "<strong>es-i</strong>", "ты есть"],
+      ["Jis, ji", "yra", "он, она есть"],
+      ["Mes", "<strong>es-ame</strong>", "мы есть"],
+      ["Jūs", "<strong>es-ate</strong>", "вы есть"],
+      ["Jie, jos", "yra", "они есть"]
+    ],
+    "note": "В русском языке глагол «быть» в настоящем времени обычно не употребляется: aš esu — «я», tu esi — «ты»."
+  },
+  "/media/b3a2552b0f854f7c.webp": {
+    "caption": "Глагол suprasti в настоящем времени",
+    "head": [["", "suprasti", "Русский"]],
+    "rows": [
+      ["Aš", "<strong>suprant-u</strong>", "я понимаю"],
+      ["Tu", "<strong>suprant-i</strong>", "ты понимаешь"],
+      ["Jis, ji", "<strong>suprant-a</strong>", "он, она понимает"],
+      ["Mes", "<strong>suprant-ame</strong>", "мы понимаем"],
+      ["Jūs", "<strong>suprant-ate</strong>", "вы понимаете"],
+      ["Jie, jos", "<strong>suprant-a</strong>", "они понимают"]
+    ]
+  },
+  "/media/b7e3b89bc9b17312.webp": {
+    "caption": "Склонение существительных: именительный и родительный падежи",
+    "head": [
+      ["", { "text": "Мужской род", "colspan": 3 }, { "text": "Женский род", "colspan": 2 }]
+    ],
+    "rows": [
+      [
+        "Именительный (кто? что?)",
+        "<strong>-as</strong> Kaunas",
+        "<strong>-is / -ys</strong> Ternopilis",
+        "<strong>-us</strong> Vilnius",
+        "<strong>-a</strong> Odesa",
+        "<strong>-ė</strong> Malmė"
+      ],
+      [
+        "Родительный (кого? чего?)",
+        "<strong>-o</strong> Kauno",
+        "<strong>-io</strong> Ternopilio",
+        "<strong>-aus</strong> Vilniaus",
+        "<strong>-os</strong> Odesos",
+        "<strong>-ės</strong> Malmės"
+      ]
+    ]
+  },
+  "/media/92a4057a57e0d3bd.webp": {
+    "caption": "Склонение существительных во множественном числе",
+    "head": [
+      ["", { "text": "Мужской род", "colspan": 1 }, { "text": "Женский род", "colspan": 2 }]
+    ],
+    "rows": [
+      [
+        "Именительный (кто? что?)",
+        "<strong>-ai</strong> Černivcai",
+        "<strong>-os</strong> auditorijos",
+        "<strong>-ės</strong> studentės"
+      ],
+      [
+        "Родительный (кого? чего?)",
+        "<strong>-ų</strong> Černivcų",
+        "<strong>-ų</strong> auditorijų",
+        "<strong>-ių</strong> studentčių"
+      ]
+    ]
+  },
+  "/media/fcfad10c42ad1a36.webp": {
+    "text": "<p><strong>Парадигма -ė</strong></p><p>Родительный падеж во множественном числе: <strong>t &gt; č</strong><br>studentė &gt; studentčių</p>"
+  },
+  "/media/4b3286e218589e23.webp": {
+    "caption": "Склонение существительных в единственном числе",
+    "head": [
+      ["", { "text": "Мужской род", "colspan": 3 }, { "text": "Женский род", "colspan": 2 }]
+    ],
+    "rows": [
+      [
+        "Именительный (кто? что?)",
+        "<strong>-as</strong> Kaunas",
+        "<strong>-is / -ys</strong> Ternopilis",
+        "<strong>-us</strong> Vilnius",
+        "<strong>-a</strong> Odesa",
+        "<strong>-ė</strong> Malmė"
+      ],
+      [
+        "Винительный (кого? что?)",
+        "<strong>-ą</strong> į Kauną",
+        "<strong>-į</strong> į Ternopilį",
+        "<strong>-ų</strong> į Vilnių",
+        "<strong>-ą</strong> į Odesą",
+        "<strong>-ę</strong> į Malmę"
+      ],
+      [
+        "Местный (где?)",
+        "<strong>-e</strong> Kaune",
+        "<strong>-yje</strong> Ternopilyje",
+        "<strong>-iuje</strong> Vilniuje",
+        "<strong>-oje</strong> Odesoje",
+        "<strong>-ėje</strong> Malmėje"
+      ]
+    ]
+  },
+  "/media/6fdbe53d8fed39e0.webp": {
+    "caption": "Склонение существительных во множественном числе",
+    "head": [
+      ["", { "text": "Мужской род", "colspan": 1 }, { "text": "Женский род", "colspan": 2 }]
+    ],
+    "rows": [
+      [
+        "Именительный (кто? что?)",
+        "<strong>-ai</strong> Černivcai",
+        "<strong>-os</strong> auditorijos",
+        "<strong>-ės</strong> studentės"
+      ],
+      [
+        "Родительный (кого? чего?)",
+        "<strong>-ų</strong> Černivcų",
+        "<strong>-ų</strong> auditorijų",
+        "<strong>-ių</strong> studentčių"
+      ]
+    ]
+  },
+  "/media/167c64452cc19b1a.webp": {
+    "caption": "Дательный и творительный падежи в единственном числе",
+    "head": [
+      ["", { "text": "Мужской род", "colspan": 3 }, { "text": "Женский род", "colspan": 2 }]
+    ],
+    "rows": [
+      [
+        "Именительный (кто? что?)",
+        "<strong>-as</strong> draugas",
+        "<strong>-is / -ys</strong> brolis",
+        "<strong>-us</strong> sūnus",
+        "<strong>-a</strong> teta",
+        "<strong>-ė</strong> draugė"
+      ],
+      [
+        "Дательный (кому? чему?)",
+        "<strong>-ui</strong> draugui",
+        "<strong>-iui</strong> broliui",
+        "<strong>-ui</strong> sūnui",
+        "<strong>-ai</strong> tetai",
+        "<strong>-ei</strong> draugei"
+      ],
+      [
+        "Творительный (кем? чем?)",
+        "<strong>-u</strong> su draugu",
+        "<strong>-iu</strong> su broliu",
+        "<strong>-umi</strong> su sūnumi",
+        "<strong>-a</strong> su teta",
+        "<strong>-e</strong> su drauge"
+      ]
+    ]
+  },
+  "/media/29a5729cab7da493.webp": {
+    "caption": "Дательный и творительный падежи во множественном числе",
+    "head": [
+      ["", { "text": "Мужской род", "colspan": 3 }, { "text": "Женский род", "colspan": 2 }]
+    ],
+    "rows": [
+      [
+        "Именительный (кто? что?)",
+        "<strong>-ai</strong> draugai",
+        "<strong>-iai</strong> broliai",
+        "<strong>-ūs</strong> sūnūs",
+        "<strong>-os</strong> tetos",
+        "<strong>-ės</strong> draugės"
+      ],
+      [
+        "Дательный (кому? чему?)",
+        "<strong>-ams</strong> draugams",
+        "<strong>-iams</strong> broliams",
+        "<strong>-ums</strong> sūnūms",
+        "<strong>-oms</strong> tetoms",
+        "<strong>-ėms</strong> draugėms"
+      ],
+      [
+        "Творительный (кем? чем?)",
+        "<strong>-ais</strong> su draugais",
+        "<strong>-iais</strong> su broliais",
+        "<strong>-umis</strong> su sūnumis",
+        "<strong>-omis</strong> su tetomis",
+        "<strong>-ėmis</strong> su draugėmis"
+      ]
+    ]
+  },
+  "/media/df1fb31ef8f20f60.webp": {
+    "caption": "Именительный и звательный падежи",
+    "rows": [
+      [
+        "Именительный",
+        "<strong>-as</strong> Ponas Vytautas",
+        "<strong>-is / -ys</strong> Joris / Balys",
+        "<strong>-(i)us</strong> Andrius",
+        "<strong>-a</strong> Laura",
+        "<strong>-ė</strong> Teresė"
+      ],
+      [
+        "Звательный (обращение)",
+        "<strong>-e, -ai</strong> pone Vytautai*",
+        "<strong>-i / -y</strong> Jori / Baly",
+        "<strong>-(i)au</strong> Andriau",
+        "<strong>-a</strong> Laura",
+        "<strong>-e</strong> Terese"
+      ]
+    ],
+    "note": "* Форма обращения к мужчине: pone Vytautai."
+  },
+  "/media/51491de37feb270d.webp": {
+    "caption": "Количественные числительные 1–9",
+    "head": [["Число", "Мужской род", "Женский род"]],
+    "rows": [
+      ["1", "vienas", "viena"],
+      ["2", "du", "dvi"],
+      ["3", "trys", "trys"],
+      ["4", "keturi", "keturios"],
+      ["5", "penki", "penkios"],
+      ["6", "šeši", "šešios"],
+      ["7", "septyni", "septynios"],
+      ["8", "aštuoni", "aštuonios"],
+      ["9", "devyni", "devynios"]
+    ]
+  },
+  "/media/34ad49f48cd72de8.webp": {
+    "caption": "Числительные 1–9: именительный и винительный падежи",
+    "head": [
+      ["", { "text": "Мужской род", "colspan": 2 }, { "text": "Женский род", "colspan": 2 }],
+      ["Число", "Именительный", "Винительный", "Именительный", "Винительный"]
+    ],
+    "rows": [
+      ["1", "vienas", "vieną", "viena", "vieną"],
+      ["2", "du", "du", "dvi", "dvi"],
+      ["3", "trys", "tris", "trys", "tris"],
+      ["4", "keturi", "keturis", "keturios", "keturias"],
+      ["5", "penki", "penkis", "penkios", "penkias"],
+      ["6", "šeši", "šešis", "šešios", "šešias"],
+      ["7", "septyni", "septynis", "septynios", "septynias"],
+      ["8", "aštuoni", "aštuonis", "aštuonios", "aštuonias"],
+      ["9", "devyni", "devynis", "devynios", "devynias"]
+    ]
+  },
+  "/media/8f5b2793cd4281d4.webp": {
+    "caption": "Склонение существительных на -uo, -is, -er- в единственном числе",
+    "head": [
+      ["", { "text": "Мужской род", "colspan": 2 }, { "text": "Женский род", "colspan": 2 }]
+    ],
+    "rows": [
+      [
+        "Именительный (кто? что?)",
+        "<strong>-uo</strong> akmuo",
+        "<strong>-is</strong> dantis",
+        "<strong>-is</strong> pilis",
+        "sesuo, duktė"
+      ],
+      [
+        "Родительный (кого? чего?)",
+        "<strong>-en-s</strong> akmens",
+        "<strong>-ies</strong> danties",
+        "<strong>-ies</strong> pilies",
+        "<strong>-er-s</strong> sesers, dukters"
+      ],
+      [
+        "Дательный (кому? чему?)",
+        "<strong>-en-iui</strong> akmeniui",
+        "<strong>-iui</strong> dančiui",
+        "<strong>-iai</strong> piliai",
+        "<strong>-er-iai</strong> seseriai, dukteriai"
+      ],
+      [
+        "Винительный (кого? что?)",
+        "<strong>-en-į</strong> akmenį",
+        "<strong>-į</strong> dantį",
+        "<strong>-į</strong> pilį",
+        "<strong>-er-į</strong> seserį, dukterį"
+      ],
+      [
+        "Творительный (кем? чем?)",
+        "<strong>-en-imi</strong> akmenimi",
+        "<strong>-imi</strong> dantimi",
+        "<strong>-imi</strong> pilimi",
+        "<strong>-er-imi</strong> seserimi, dukterimi"
+      ],
+      [
+        "Местный (где?)",
+        "<strong>-en-yje</strong> akmenyje",
+        "<strong>-yje</strong> dantyje",
+        "<strong>-yje</strong> pilyje",
+        "<strong>-er-yje</strong> seseryje, dukteryje"
+      ]
+    ]
+  },
+  "/media/56c973a9bd13bb00.webp": {
+    "caption": "Склонение существительных на -uo, -is, -er- во множественном числе",
+    "head": [
+      ["", { "text": "Мужской род", "colspan": 2 }, { "text": "Женский род", "colspan": 2 }]
+    ],
+    "rows": [
+      [
+        "Именительный (кто? что?)",
+        "<strong>-en-ys</strong> akmenys",
+        "<strong>-ys</strong> dantys",
+        "<strong>-ys</strong> pilys",
+        "seserys, dukterys"
+      ],
+      [
+        "Родительный (кого? чего?)",
+        "<strong>-en-ų</strong> akmenų",
+        "<strong>-ų</strong> dantų",
+        "<strong>-ių</strong> pilių",
+        "<strong>-er-ų</strong> seserų, dukterų"
+      ],
+      [
+        "Дательный (кому? чему?)",
+        "<strong>-en-ims</strong> akmenims",
+        "<strong>-ims</strong> dantims",
+        "<strong>-ims</strong> pilims",
+        "<strong>-er-ims</strong> seserims, dukterims"
+      ],
+      [
+        "Винительный (кого? что?)",
+        "<strong>-en-is</strong> akmenis",
+        "<strong>-is</strong> dantis",
+        "<strong>-is</strong> pilis",
+        "<strong>-er-is</strong> seseris, dukteris"
+      ],
+      [
+        "Творительный (кем? чем?)",
+        "<strong>-en-imis</strong> akmenimis",
+        "<strong>-imis</strong> dantimis",
+        "<strong>-imis</strong> pilimis",
+        "<strong>-er-imis</strong> seserimis, dukterimis"
+      ],
+      [
+        "Местный (где?)",
+        "<strong>-en-yse</strong> akmenyse",
+        "<strong>-yse</strong> dantyse",
+        "<strong>-yse</strong> pilyse",
+        "<strong>-er-yse</strong> seseryse, dukteryse"
+      ]
+    ]
+  },
+  "/media/b15cae911e8583a0.webp": {
+    "caption": "Мужской род, множественное число",
+    "wide": true,
+    "head": [
+      ["", { "text": "Мужской род", "colspan": 6 }],
+      ["", { "text": "Tie ilgi dideli gražūs žieminiai šalikai — те длинные большие красивые зимние шарфы", "colspan": 6, "cls": "grammar-example" }],
+      ["", "Местоимения", { "text": "Прилагательные", "colspan": 4 }, "Существительные (тип „-as\")"]
+    ],
+    "rows": [
+      [
+        "Именительный (кто? что?)",
+        "tie / šitie / kiti / visi / tokie / kokie / kurie",
+        "<strong>-i</strong> ilgi",
+        "<strong>-i</strong> dideli",
+        "<strong>-ūs</strong> gražūs",
+        "<strong>-iai</strong> žieminiai",
+        "<strong>-ai</strong> šalikai"
+      ],
+      [
+        "Родительный (кого? чего?)",
+        "tų / šitų / kitų / visų / tokių / kokių / kurių",
+        "<strong>-ų</strong> ilgų",
+        "<strong>-ių</strong> didelių",
+        "<strong>-ių</strong> gražių",
+        "<strong>-ių</strong> žieminių",
+        "<strong>-ų</strong> šalikų"
+      ],
+      [
+        "Дательный (кому? чему?)",
+        "tiems / šitiems / kitiems / visiems / tokiems / kokiems / kuriems",
+        "<strong>-iems</strong> ilgiems",
+        "<strong>-iems</strong> dideliems",
+        "<strong>-iems</strong> gražiems",
+        "<strong>-iams</strong> žieminiams",
+        "<strong>-ams</strong> šalikams"
+      ],
+      [
+        "Винительный (кого? что?)",
+        "tuos / šituos / kitus / visus / tokius / kokius / kuriuos",
+        "<strong>-us</strong> ilgus",
+        "<strong>-ius</strong> didelius",
+        "<strong>-ius</strong> gražius",
+        "<strong>-ius</strong> žieminius",
+        "<strong>-us</strong> šalikus"
+      ],
+      [
+        "Творительный (кем? чем?)",
+        "tais / šitais / kitais / visais / tokiais / kokiais / kuriais",
+        "<strong>-ais</strong> ilgais",
+        "<strong>-iais</strong> dideliais",
+        "<strong>-iais</strong> gražiais",
+        "<strong>-iais</strong> žieminiais",
+        "<strong>-ais</strong> šalikais"
+      ],
+      [
+        "Местный (где?)",
+        "tuose / šituose / kituose / visuose / tokiuose / kokiuose / kuriuose",
+        "<strong>-uose</strong> ilguose",
+        "<strong>-iuose</strong> dideliuose",
+        "<strong>-iuose</strong> gražiuose",
+        "<strong>-iuose</strong> žieminiuose",
+        "<strong>-uose</strong> šalikuose"
+      ]
+    ]
+  },
+  "/media/039f5b11c8f75ab6.webp": {
+    "caption": "Женский род, единственное число",
+    "wide": true,
+    "head": [
+      ["", { "text": "Женский род", "colspan": 6 }],
+      ["", { "text": "Ta ilga graži pūga — та длинная красивая метель · Didelė kuprinė — большой рюкзак", "colspan": 6, "cls": "grammar-example" }],
+      ["", "Местоимения", { "text": "Прилагательные", "colspan": 2 }, "Существительные (тип „-a\")", "Прилагательные", "Существительные (тип „-ė\")"]
+    ],
+    "rows": [
+      [
+        "Именительный (кто? что?)",
+        "ta / šita / kita / visa / tokia / kokia / kuri",
+        "<strong>-a</strong> ilga",
+        "<strong>-i</strong> graži",
+        "<strong>-a</strong> pūga",
+        "<strong>-ė</strong> didelė",
+        "<strong>-ė</strong> kuprinė"
+      ],
+      [
+        "Родительный (кого? чего?)",
+        "tos / šitos / kitos / visos / tokios / kokios / kurios",
+        "<strong>-os</strong> ilgos",
+        "<strong>-ios</strong> gražios",
+        "<strong>-os</strong> pūgos",
+        "<strong>-ės</strong> didelės",
+        "<strong>-ės</strong> kuprinės"
+      ],
+      [
+        "Дательный (кому? чему?)",
+        "tai / šitai / kitai / visai / tokiai / kokiai / kuriai",
+        "<strong>-ai</strong> ilgai",
+        "<strong>-iai</strong> gražiai",
+        "<strong>-ai</strong> pūgai",
+        "<strong>-ei</strong> didelei",
+        "<strong>-ei</strong> kuprinei"
+      ],
+      [
+        "Винительный (кого? что?)",
+        "tą / šitą / kitą / visą / tokią / kokią / kurią",
+        "<strong>-ą</strong> ilgą",
+        "<strong>-ią</strong> gražią",
+        "<strong>-ą</strong> pūgą",
+        "<strong>-ę</strong> didelę",
+        "<strong>-ę</strong> kuprinę"
+      ],
+      [
+        "Творительный (кем? чем?)",
+        "ta / šita / kita / visa / tokia / kokia / kuria",
+        "<strong>-a</strong> ilga",
+        "<strong>-ia</strong> gražia",
+        "<strong>-a</strong> pūga",
+        "<strong>-e</strong> didele",
+        "<strong>-e</strong> kuprine"
+      ],
+      [
+        "Местный (где?)",
+        "toje / šitoje / kitoje / visoje / tokioje / kokioje / kurioje",
+        "<strong>-oje</strong> ilgoje",
+        "<strong>-ioje</strong> gražioje",
+        "<strong>-oje</strong> pūgoje",
+        "<strong>-ėje</strong> didelėje",
+        "<strong>-ėje</strong> kuprinėje"
+      ]
+    ]
+  },
+  "/media/00ea678c34e1bc98.webp": {
+    "caption": "Женский род, множественное число",
+    "wide": true,
+    "head": [
+      ["", { "text": "Женский род", "colspan": 6 }],
+      ["", { "text": "Tos ilgos gražios pūgos — те длинные красивые метели · Didelės kuprinės — большие рюкзаки", "colspan": 6, "cls": "grammar-example" }],
+      ["", "Местоимения", { "text": "Прилагательные", "colspan": 2 }, "Существительные (тип „-a\")", "Прилагательные", "Существительные (тип „-ė\")"]
+    ],
+    "rows": [
+      [
+        "Именительный (кто? что?)",
+        "tos / šitos / kitos / visos / tokios / kokios / kurios",
+        "<strong>-os</strong> ilgos",
+        "<strong>-ios</strong> gražios",
+        "<strong>-os</strong> pūgos",
+        "<strong>-ės</strong> didelės",
+        "<strong>-ės</strong> kuprinės"
+      ],
+      [
+        "Родительный (кого? чего?)",
+        "tų / šitų / kitų / visų / tokių / kokių / kurių",
+        "<strong>-ų</strong> ilgų",
+        "<strong>-ių</strong> gražių",
+        "<strong>-ų</strong> pūgų",
+        "<strong>-ių</strong> didelių",
+        "<strong>-ių</strong> kuprinių"
+      ],
+      [
+        "Дательный (кому? чему?)",
+        "toms / šitoms / kitoms / visoms / tokioms / kokioms / kurioms",
+        "<strong>-oms</strong> ilgoms",
+        "<strong>-ioms</strong> gražioms",
+        "<strong>-oms</strong> pūgoms",
+        "<strong>-ėms</strong> didelėms",
+        "<strong>-ėms</strong> kuprinėms"
+      ],
+      [
+        "Винительный (кого? что?)",
+        "tas / šitas / kitas / visas / tokias / kokias / kurias",
+        "<strong>-as</strong> ilgas",
+        "<strong>-ias</strong> gražias",
+        "<strong>-as</strong> pūgas",
+        "<strong>-es</strong> dideles",
+        "<strong>-es</strong> kuprines"
+      ],
+      [
+        "Творительный (кем? чем?)",
+        "tomis / šitomis / kitomis / visomis / tokiomis / kokiomis / kuriomis",
+        "<strong>-omis</strong> ilgomis",
+        "<strong>-iomis</strong> gražiomis",
+        "<strong>-omis</strong> pūgomis",
+        "<strong>-ėmis</strong> didelėmis",
+        "<strong>-ėmis</strong> kuprinėmis"
+      ],
+      [
+        "Местный (где?)",
+        "tose / šitose / kitose / visose / tokiose / kokiose / kuriose",
+        "<strong>-ose</strong> ilgose",
+        "<strong>-iose</strong> gražiose",
+        "<strong>-ose</strong> pūgose",
+        "<strong>-ėse</strong> didelėse",
+        "<strong>-ėse</strong> kuprinėse"
+      ]
+    ]
+  },
+  "/media/64adb85b371d411f.webp": {
+    "caption": "Числительные 1–9, мужской род",
+    "wide": true,
+    "head": [
+      ["", { "text": "Мужской род", "colspan": 4 }]
+    ],
+    "rows": [
+      [
+        "Именительный (кто? что?)",
+        "vienas",
+        "du",
+        "trys",
+        "keturi, penki, šeši, septyni, aštuoni, devyni"
+      ],
+      [
+        "Родительный (кого? чего?)",
+        "vieno",
+        "dviejų",
+        "trijų",
+        "keturių, penkių, šešių, septynių, aštuonių, devynių"
+      ],
+      [
+        "Дательный (кому? чему?)",
+        "vienam",
+        "dviem",
+        "trims",
+        "keturiems, penkiems, šešiems, septyniems, aštuoniems, devyniems"
+      ],
+      [
+        "Винительный (кого? что?)",
+        "vieną",
+        "du",
+        "tris",
+        "keturis, penkis, šešis, septynis, aštuonis, devynis"
+      ],
+      [
+        "Творительный (кем? чем?)",
+        "vienu",
+        "dviem",
+        "trimis",
+        "keturiais, penkais, šešiais, septyniais, aštuoniais, devyniais"
+      ],
+      [
+        "Местный (где?)",
+        "viename",
+        "dviejuose",
+        "trijuose",
+        "keturiuose, penkiuose, šešiuose, septyniuose, aštuoniuose, devyniuose"
+      ]
+    ]
+  },
+  "/media/90dcae5919c5b72a.webp": {
+    "caption": "Числительные 1–9, женский род",
+    "wide": true,
+    "head": [
+      ["", { "text": "Женский род", "colspan": 4 }]
+    ],
+    "rows": [
+      [
+        "Именительный (кто? что?)",
+        "viena",
+        "dvi",
+        "trys",
+        "keturios, penkios, šešios, septynios, aštuonios, devynios"
+      ],
+      [
+        "Родительный (кого? чего?)",
+        "vienos",
+        "dviejų",
+        "trijų",
+        "keturių, penkių, šešių, septynių, aštuonių, devynių"
+      ],
+      [
+        "Дательный (кому? чему?)",
+        "vienai",
+        "dviem",
+        "trims",
+        "keturioms, penkioms, šešioms, septynioms, aštuonioms, devynioms"
+      ],
+      [
+        "Винительный (кого? что?)",
+        "vieną",
+        "dvi",
+        "tris",
+        "keturias, penkias, šešias, septynias, aštuonias, devynias"
+      ],
+      [
+        "Творительный (кем? чем?)",
+        "viena",
+        "dviem",
+        "trimis",
+        "keturiomis, penkiomis, šešiomis, septyniomis, aštuoniomis, devyniomis"
+      ],
+      [
+        "Местный (где?)",
+        "vienoje",
+        "dviejose",
+        "trijose",
+        "keturiose, penkiose, šešiose, septyniose, aštuoniose, devyniose"
+      ]
+    ]
+  },
+  "/media/566900fc004501c7.webp": {
+    "caption": "Мужской род, единственное число",
+    "head": [
+      ["", { "text": "Мужской род", "colspan": 3 }],
+      ["", { "text": "Pirmas geras darbas — первая хорошая работа", "colspan": 3, "cls": "grammar-example" }],
+      ["", "Числительные", "Прилагательные (тип „-as\")", "Существительные (тип „-as\")"]
+    ],
+    "rows": [
+      ["Именительный (кто? что?)", "<strong>-as</strong> pirmas", "<strong>-as</strong> geras", "<strong>-as</strong> darbas"],
+      ["Родительный (кого? чего?)", "<strong>-o</strong> pirmo", "<strong>-o</strong> gero", "<strong>-o</strong> darbo"],
+      ["Дательный (кому? чему?)", "<strong>-am</strong> pirmam", "<strong>-am</strong> geram", "<strong>-ui</strong> darbui"],
+      ["Винительный (кого? что?)", "<strong>-ą</strong> pirmą", "<strong>-ą</strong> gerą", "<strong>-ą</strong> darbą"],
+      ["Творительный (кем? чем?)", "<strong>-u</strong> pirmu", "<strong>-u</strong> geru", "<strong>-u</strong> darbu"],
+      ["Местный (где?)", "<strong>-ame</strong> pirmame", "<strong>-ame</strong> gerame", "<strong>-e</strong> darbe"]
+    ]
+  },
+  "/media/ec6dc887cbadc3c7.webp": {
+    "caption": "Мужской род, множественное число",
+    "head": [
+      ["", { "text": "Мужской род", "colspan": 3 }],
+      ["", { "text": "Pirmi geri darbai — первые хорошие работы", "colspan": 3, "cls": "grammar-example" }],
+      ["", "Числительные", "Прилагательные (тип „-as\")", "Существительные (тип „-as\")"]
+    ],
+    "rows": [
+      ["Именительный (кто? что?)", "<strong>-i</strong> pirmi", "<strong>-i</strong> geri", "<strong>-ai</strong> darbai"],
+      ["Родительный (кого? чего?)", "<strong>-ų</strong> pirmų", "<strong>-ų</strong> gerų", "<strong>-ų</strong> darbų"],
+      ["Дательный (кому? чему?)", "<strong>-iems</strong> pirmiems", "<strong>-iems</strong> geriems", "<strong>-ams</strong> darbams"],
+      ["Винительный (кого? что?)", "<strong>-us</strong> pirmus", "<strong>-us</strong> gerus", "<strong>-us</strong> darbus"],
+      ["Творительный (кем? чем?)", "<strong>-ais</strong> pirmais", "<strong>-ais</strong> gerais", "<strong>-ais</strong> darbais"],
+      ["Местный (где?)", "<strong>-uose</strong> pirmuose", "<strong>-uose</strong> geruose", "<strong>-uose</strong> darbuose"]
+    ]
+  },
+  "/media/735984e2f1035d8d.webp": {
+    "caption": "Женский род, единственное число",
+    "head": [
+      ["", { "text": "Женский род", "colspan": 3 }],
+      ["", { "text": "Pirma gera diena — первый хороший день", "colspan": 3, "cls": "grammar-example" }],
+      ["", "Числительные", "Прилагательные (тип „-a\")", "Существительные (тип „-a\")"]
+    ],
+    "rows": [
+      ["Именительный (кто? что?)", "<strong>-a</strong> pirma", "<strong>-a</strong> gera", "<strong>-a</strong> diena"],
+      ["Родительный (кого? чего?)", "<strong>-os</strong> pirmos", "<strong>-os</strong> geros", "<strong>-os</strong> dienos"],
+      ["Дательный (кому? чему?)", "<strong>-ai</strong> pirmai", "<strong>-ai</strong> gerai", "<strong>-ai</strong> dienai"],
+      ["Винительный (кого? что?)", "<strong>-ą</strong> pirmą", "<strong>-ą</strong> gerą", "<strong>-ą</strong> dieną"],
+      ["Творительный (кем? чем?)", "<strong>-a</strong> pirma", "<strong>-a</strong> gera", "<strong>-a</strong> diena"],
+      ["Местный (где?)", "<strong>-oje</strong> pirmoje", "<strong>-oje</strong> geroje", "<strong>-oje</strong> dienoje"]
+    ]
+  },
+  "/media/4d8ac058ceea66ea.webp": {
+    "caption": "Женский род, множественное число",
+    "head": [
+      ["", { "text": "Женский род", "colspan": 3 }],
+      ["", { "text": "Pirmos geros dienos — первые хорошие дни", "colspan": 3, "cls": "grammar-example" }],
+      ["", "Числительные", "Прилагательные (тип „-a\")", "Существительные (тип „-a\")"]
+    ],
+    "rows": [
+      ["Именительный (кто? что?)", "<strong>-os</strong> pirmos", "<strong>-os</strong> geros", "<strong>-os</strong> dienos"],
+      ["Родительный (кого? чего?)", "<strong>-ų</strong> pirmų", "<strong>-ų</strong> gerų", "<strong>-ų</strong> dienų"],
+      ["Дательный (кому? чему?)", "<strong>-oms</strong> pirmoms", "<strong>-oms</strong> geroms", "<strong>-oms</strong> dienoms"],
+      ["Винительный (кого? что?)", "<strong>-as</strong> pirmas", "<strong>-as</strong> geras", "<strong>-as</strong> dienas"],
+      ["Творительный (кем? чем?)", "<strong>-omis</strong> pirmomis", "<strong>-omis</strong> geromis", "<strong>-omis</strong> dienomis"],
+      ["Местный (где?)", "<strong>-ose</strong> pirmose", "<strong>-ose</strong> gerose", "<strong>-ose</strong> dienose"]
+    ]
+  }
+}

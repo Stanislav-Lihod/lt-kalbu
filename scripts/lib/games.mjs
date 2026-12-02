@@ -1,12 +1,3 @@
-/**
- * Générateurs de grilles pour les deux jeux autonomes du cours.
- *
- * H5P génère ces grilles dans le navigateur, avec une taille fixe (15×15 pour le
- * mot croisé) inutilisable sur téléphone. On les calcule donc à la compilation :
- * résultat déterministe, taille maîtrisée, et vérifiable par les tests.
- */
-
-/** PRNG déterministe (mulberry32) : même graine -> même grille. */
 export function makeRng(seed) {
   let a = seed >>> 0;
   return function rng() {
@@ -29,17 +20,9 @@ const shuffle = (list, rng) => {
 
 const upper = (word) => word.trim().toLocaleUpperCase("lt");
 
-/* ------------------------------------------------------------------ */
-/* Mots croisés                                                        */
-/* ------------------------------------------------------------------ */
-
-/**
- * Place les mots en croisant les lettres, sans jamais créer de mot parasite.
- * Retourne { grid, entries, width, height } ou null si la graine échoue.
- */
 function tryCrossword(words, rng) {
-  const placed = []; // { word, row, col, dir }
-  const cells = new Map(); // "r,c" -> lettre
+  const placed = [];
+  const cells = new Map();
 
   const key = (r, c) => `${r},${c}`;
   const at = (r, c) => cells.get(key(r, c)) ?? null;

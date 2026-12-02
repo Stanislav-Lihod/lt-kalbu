@@ -34,7 +34,7 @@ function buildPath(start: Cell, end: Cell, size: number): Cell[] | null {
   const dc = end.c - start.c;
   if (dr === 0 && dc === 0) return [start];
   const len = Math.max(Math.abs(dr), Math.abs(dc));
-  // ligne droite uniquement (horizontale, verticale ou diagonale)
+
   if (!(dr === 0 || dc === 0 || Math.abs(dr) === Math.abs(dc))) return null;
   const sr = Math.sign(dr);
   const sc = Math.sign(dc);
@@ -48,7 +48,6 @@ function buildPath(start: Cell, end: Cell, size: number): Cell[] | null {
   return cells;
 }
 
-/** Клетки всех найденных слов: нужны для подсветки после перезагрузки. */
 function cellsOf(words: string[], grid: string[][], size: number): Set<string> {
   const all = new Set<string>();
   for (const word of words) {

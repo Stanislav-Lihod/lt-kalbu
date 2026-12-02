@@ -5,7 +5,7 @@ export function Shell() {
   const t = useT();
   const nav = useNavigate();
   const { pathname } = useLocation();
-  // Главная и карточки слов сами рисуют шапку с вкладками разделов.
+
   const isMenu = pathname === '/' || pathname === '/words' || pathname.startsWith('/words/');
 
   return (

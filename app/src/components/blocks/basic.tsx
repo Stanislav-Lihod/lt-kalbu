@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import type { AudioBlock, ImageBlock, LinkBlock, TableBlock, TextBlock } from '../../data/types';
+import { useModal } from '../../lib/useModal';
 
 export function TextView({ block }: { block: TextBlock }) {
   return <div className="prose" dangerouslySetInnerHTML={{ __html: block.params.text }} />;
@@ -8,6 +9,7 @@ export function TextView({ block }: { block: TextBlock }) {
 
 export function ImageView({ block }: { block: ImageBlock }) {
   const [open, setOpen] = useState(false);
+  useModal(open, () => setOpen(false));
   const src = block.params.file?.path;
   if (!src) return null;
   const alt = block.params.alt ?? '';
@@ -71,7 +73,7 @@ export function TableView({ block }: { block: TableBlock }) {
   return (
     <div
       className="prose block--table"
-      // Le HTML vient de l'archive H5P, pas d'une entrée utilisateur.
+
       dangerouslySetInnerHTML={{ __html: block.params.text }}
     />
   );

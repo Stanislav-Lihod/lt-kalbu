@@ -11,11 +11,6 @@ interface MarkWordsDraft {
   checked: boolean;
 }
 
-/**
- * `*слово*` превращается в кликабельный span, а остальная разметка H5P
- * (`<p>`, `<strong>`, `<br>`) остаётся как есть — раньше она выводилась
- * текстом и на экране были видны теги.
- */
 function buildHtml(
   source: string,
   picked: Set<number>,

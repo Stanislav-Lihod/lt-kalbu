@@ -1,7 +1,6 @@
 import { NavLink } from 'react-router-dom';
 import { useT } from '../i18n';
 
-/** Вкладки разделов: курсы и карточки слов. */
 export function SectionNav() {
   const t = useT();
   return (

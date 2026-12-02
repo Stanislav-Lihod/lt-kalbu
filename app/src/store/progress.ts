@@ -7,7 +7,6 @@ export interface BlockResult {
   at: number;
 }
 
-/** Снимок ответов задания, чтобы после перезагрузки оно открылось как было. */
 export interface BlockDraft {
   v: 1;
   total: number;
@@ -15,7 +14,7 @@ export interface BlockDraft {
 }
 
 interface ProgressData {
-  visited: Record<string, number>; // lessonId -> plus loin chapitre ouvert
+  visited: Record<string, number>;
   results: Record<string, BlockResult>;
   drafts: Record<string, BlockDraft>;
 }
@@ -33,7 +32,6 @@ interface ProgressState extends ProgressData {
   reset: () => void;
 }
 
-/** Ключ задания принадлежит уроку: `01/c4/b10` или `extra:01-...`. */
 export function isLessonKey(key: string, lessonId: string, extraSlugs: string[]): boolean {
   return key.startsWith(`${lessonId}/`) || extraSlugs.some((slug) => key === `extra:${slug}`);
 }

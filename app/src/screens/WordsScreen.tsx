@@ -14,6 +14,11 @@ type Exit = 'left' | 'right';
 const DIRECTION_KEY = 'ltk-words-direction';
 const SWIPE_THRESHOLD = 70;
 
+const TAP_SLOP = 10;
+
+const FLICK_DISTANCE = 32;
+const FLICK_VELOCITY = 0.45;
+
 function readDirection(): Direction {
   try {
     return localStorage.getItem(DIRECTION_KEY) === 'ru' ? 'ru' : 'lt';
@@ -34,7 +39,6 @@ interface DeckProps {
   onRestart: () => void;
 }
 
-/** Один подход: 20 карточек, переворот, свайпы и итог. */
 function WordsDeck({ words, direction, onChangeDirection, onRestart }: DeckProps) {
   const t = useT();
   const answerWord = useWords((s) => s.answer);
@@ -49,14 +53,19 @@ function WordsDeck({ words, direction, onChangeDirection, onRestart }: DeckProps
   const [exiting, setExiting] = useState<Exit | null>(null);
   const [dx, setDx] = useState(0);
 
-  // Смена направления показывает новую лицевую сторону.
   const [shownDirection, setShownDirection] = useState(direction);
   if (shownDirection !== direction) {
     setShownDirection(direction);
     setFlipped(false);
   }
 
-  const drag = useRef<{ x: number; y: number; active: boolean } | null>(null);
+  const drag = useRef<{
+    x: number;
+    y: number;
+    active: boolean;
+    pointerId: number;
+    startedAt: number;
+  } | null>(null);
   const audio = useRef<HTMLAudioElement | null>(null);
 
   useEffect(() => {
@@ -90,7 +99,6 @@ function WordsDeck({ words, direction, onChangeDirection, onRestart }: DeckProps
     }, 180);
   };
 
-  // Клавиатура: ← не знаю, → знаю, Space/Enter — перевернуть.
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
       if (!current || exiting || finished) return;
@@ -117,14 +125,25 @@ function WordsDeck({ words, direction, onChangeDirection, onRestart }: DeckProps
   };
 
   const onPointerDown = (event: React.PointerEvent<HTMLDivElement>) => {
-    if (exiting) return;
-    drag.current = { x: event.clientX, y: event.clientY, active: false };
-    event.currentTarget.setPointerCapture?.(event.pointerId);
+    if (exiting || !event.isPrimary) return;
+    if (event.pointerType === 'mouse' && event.button !== 0) return;
+    drag.current = {
+      x: event.clientX,
+      y: event.clientY,
+      active: false,
+      pointerId: event.pointerId,
+      startedAt: performance.now(),
+    };
+    try {
+      event.currentTarget.setPointerCapture?.(event.pointerId);
+    } catch {
+      drag.current = null;
+    }
   };
 
   const onPointerMove = (event: React.PointerEvent<HTMLDivElement>) => {
     const state = drag.current;
-    if (!state) return;
+    if (!state || event.pointerId !== state.pointerId) return;
     const deltaX = event.clientX - state.x;
     const deltaY = event.clientY - state.y;
     if (!state.active && Math.abs(deltaX) > 8 && Math.abs(deltaX) > Math.abs(deltaY)) {
@@ -136,18 +155,22 @@ function WordsDeck({ words, direction, onChangeDirection, onRestart }: DeckProps
   const onPointerUp = (event: React.PointerEvent<HTMLDivElement>) => {
     const state = drag.current;
     drag.current = null;
-    if (!state) return;
+    if (!state || event.pointerId !== state.pointerId) return;
     const deltaX = event.clientX - state.x;
+    const deltaY = event.clientY - state.y;
+    const elapsed = Math.max(1, performance.now() - state.startedAt);
     setDx(0);
     if (state.active) {
-      if (deltaX > SWIPE_THRESHOLD) judge(true);
-      else if (deltaX < -SWIPE_THRESHOLD) judge(false);
-    } else {
+      const distance = Math.abs(deltaX);
+      const flick = distance >= FLICK_DISTANCE && distance / elapsed >= FLICK_VELOCITY;
+      if (distance >= SWIPE_THRESHOLD || flick) judge(deltaX > 0);
+    } else if (Math.hypot(deltaX, deltaY) <= TAP_SLOP) {
       setFlipped((value) => !value);
     }
   };
 
-  const onPointerCancel = () => {
+  const onPointerCancel = (event: React.PointerEvent<HTMLDivElement>) => {
+    if (drag.current && event.pointerId !== drag.current.pointerId) return;
     drag.current = null;
     setDx(0);
   };
@@ -205,6 +228,7 @@ function WordsDeck({ words, direction, onChangeDirection, onRestart }: DeckProps
 
       <div className="words__stage">
         <div
+          key={current.id}
           className={`words__drag ${exiting ? 'is-exiting' : ''} ${dx ? 'is-dragging' : ''}`}
           style={{
             transform: exiting
@@ -338,10 +362,10 @@ export function WordsScreen() {
         <div className="wrap">
           <div className="hero__top">
             <div>
-              <h1 className="hero__title">{t('wordsTitle')}</h1>
-              <p className="words__sub">
-                {lesson ? t('wordsLessonSub', { n: lesson }) : t('wordsSub')}
-              </p>
+              <h1 className="hero__title">
+                {lesson ? t('wordsLessonTitle', { n: lesson }) : t('wordsTitle')}
+              </h1>
+              <p className="words__sub">{t('wordsSub')}</p>
             </div>
           </div>
 

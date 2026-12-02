@@ -1,23 +1,23 @@
 import type { WordEntry } from '../data/types';
 
 export const DECK_SIZE = 20;
-/** Интервалы повторения по коробкам Лейтнера, в днях. */
+
 export const BOX_DAYS = [0, 1, 3, 7, 21];
 export const MAX_BOX = BOX_DAYS.length - 1;
 export const DAY_MS = 24 * 60 * 60 * 1000;
-/** Слово считается выученным с третьей коробки. */
+
 export const LEARNED_BOX = 3;
 
 export interface WordState {
   box: number;
-  /** Когда слово снова показать (таймстемп). */
+
   due: number;
   seen: number;
   correct: number;
   wrong: number;
-  /** Последний ответ. */
+
   at: number;
-  /** Уроки слова: нужны для сброса прогресса одного урока. */
+
   lessons: string[];
 }
 
@@ -33,7 +33,6 @@ export function dueAt(box: number, now: number): number {
   return now + days * DAY_MS;
 }
 
-/** Вес для случайного выбора: плохо знакомые слова выпадают чаще. */
 export function weightOf(box: number): number {
   return 2 ** (MAX_BOX - Math.min(MAX_BOX, Math.max(0, box)));
 }
@@ -47,7 +46,6 @@ interface Candidate {
   weight: number;
 }
 
-/** Взвешенный выбор без повторов. */
 function pickWeighted(pool: Candidate[], count: number, rng: () => number): WordEntry[] {
   const items = [...pool];
   const picked: WordEntry[] = [];
@@ -65,10 +63,6 @@ function pickWeighted(pool: Candidate[], count: number, rng: () => number): Word
   return picked;
 }
 
-/**
- * Колода на подход: сначала слова, у которых срок подошёл (и новые), с весом
- * по коробке; если их меньше `size`, добираем остальные по ближайшему сроку.
- */
 export function selectDeck(
   words: WordEntry[],
   states: WordStates,
@@ -98,12 +92,10 @@ export function selectDeck(
   return picked;
 }
 
-/** Сколько слов уже встречалось (есть любая запись прогресса). */
 export function countStarted(words: WordEntry[], states: WordStates): number {
   return words.filter((word) => Boolean(states[word.id])).length;
 }
 
-/** Сколько слов уже выучено (3–4 коробка). */
 export function countLearned(words: WordEntry[], states: WordStates): number {
   return words.filter((word) => {
     const state = states[word.id];

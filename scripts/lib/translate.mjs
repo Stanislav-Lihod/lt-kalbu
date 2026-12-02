@@ -1,25 +1,9 @@
-/**
- * Русский слой контента.
- *
- * Архив H5P украинский: пояснения, задания, подписи, словарные пары. Перевод
- * живёт отдельно от данных, чтобы его можно было читать и править:
- *
- *   scripts/i18n/glossary.json   украинская словарная статья -> русская
- *                                (хотспоты, словари PDF)
- *   scripts/i18n/ru/titles.json  заголовки глав (одинаковые во всех уроках)
- *   scripts/i18n/ru/content.json любые другие строки: пояснение -> перевод
- *
- * Конвертер собирает только русский вариант: `01.json`. Украинский оригинал
- * остаётся в `reference/` и в поставку приложения не попадает.
- */
-
 import fs from "node:fs";
 import path from "node:path";
 
 const CYRILLIC = /[\u0400-\u04FF]/;
 const TABLE_CELL = /<(td|th)([^>]*)>([\s\S]*?)<\/\1>/gi;
 
-/** Текст ячейки таблицы: без тегов, сущностей и лишних пробелов. */
 function cellText(html) {
   return html
     .replace(/<[^>]*>/g, "")
@@ -40,14 +24,9 @@ function escapeHtml(text) {
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;");
 }
-/** Буквы, которых нет в русском: по ним и ловится непереведённое. */
+
 const UKRAINIAN = /[іїєґІЇЄҐ]/;
 
-/**
- * Украинские слова без «особых» букв («Завдання», «Вставте», «Де знаходиться»).
- * Только слова, которых нет в русском: «про», «тому», «чи» рядом с русскими
- * формами сюда не попадают.
- */
 const UKRAINIAN_WORD = new RegExp(
   "(?<![а-яё])(?:" +
     [
@@ -162,17 +141,44 @@ const UKRAINIAN_WORD = new RegExp(
       "чоловічий",
       "жіночий",
       "середній",
+      "однина",
+      "множина",
+      "називний",
+      "родовий",
+      "давальний",
+      "знахідний",
+      "орудний",
+      "місцевий",
+      "кличний",
+      "відмінок",
+      "речення",
+      "дієслово",
+      "іменник",
+      "прикметник",
+      "займенник",
+      "числівник",
+      "теперішній",
+      "минулий",
+      "майбутній",
+      "вправа",
+      "завдання",
+      "наголос",
+      "таблиця",
+      "сторінка",
+      "мова",
+      "мови",
+      "питання",
+      "відповідь",
+      "частка",
     ].join("|") +
     ")(?![а-яё])",
   "i",
 );
 
-/** Строка ещё украинская? */
 function isUkrainian(text) {
   return UKRAINIAN.test(text) || UKRAINIAN_WORD.test(text);
 }
 
-/** Короткие украинские вставки внутри длинных HTML-строк. */
 const INLINE = [
   [/Наприклад/g, "Например"],
   [/Приклад/g, "Пример"],
@@ -189,12 +195,11 @@ export class Translator {
     this.glossary = readJSON(path.join(dir, "glossary.json"), {});
     this.titles = readJSON(path.join(dir, "ru", "titles.json"), {});
     this.blocks = readJSON(path.join(dir, "ru", "blocks.json"), {});
-    // Строки интерфейса H5P (кнопки, подсказки, aria): в русском слое тоже русские,
-    // хотя приложение рисует свои подписи из app/src/i18n.ts.
+
     this.content = {
       ...readJSON(path.join(dir, "ru", "ui.json"), {}),
       ...readJSON(path.join(dir, "ru", "content.json"), {}),
-      // Остатки украинского без «особых» букв: задания, заголовки, H5P-подписи.
+
       ...readJSON(path.join(dir, "ru", "fixes.json"), {}),
     };
     this.tables = readJSON(path.join(dir, "ru", "tables.json"), {});
@@ -207,14 +212,12 @@ export class Translator {
     };
   }
 
-  /** Заголовок главы: точное совпадение. */
   title(text) {
     const ru = this.titles[text];
     if (ru) this.stats.titles++;
     return ru ?? text;
   }
 
-  /** Заголовок блока: отдельный словарь, иначе обычный текст. */
   blockTitle(value) {
     const ru = this.blocks[value];
     if (ru) {
@@ -224,25 +227,23 @@ export class Translator {
     return this.text(value);
   }
 
-  /** Свободный текст: точное совпадение всей строки. */
   text(value) {
     const ru = this.content[value];
     if (ru) {
       this.stats.content++;
       return ru;
     }
-    // «Наприклад:» внутри длинного задания — переводим вставку.
+
     for (const [pattern, replacement] of INLINE) {
       if (pattern.test(value)) {
         this.stats.content++;
         return value.replace(pattern, replacement);
       }
     }
-    // «Lietuviškas žodis / Українське слово» — переводим хвост по глоссарию.
+
     return this.tail(value);
   }
 
-  /** Строка с украинским хвостом после латиницы: переводим только хвост. */
   tail(value) {
     const match = CYRILLIC.exec(value);
     if (!match || match.index === 0) return value;
@@ -259,12 +260,10 @@ export class Translator {
     this.stats.missing.set(text, (this.stats.missing.get(text) ?? 0) + 1);
   }
 
-  /** Ячейка таблицы без украинских букв (напр. «Добрий день») — тоже нужна. */
   missCell(text) {
     this.stats.missing.set(text, (this.stats.missing.get(text) ?? 0) + 1);
   }
 
-  /** Таблица: переводим текст ячеек, структура и разметка не меняются. */
   table(block) {
     const params = { ...block.params };
     if (typeof params.text === "string")

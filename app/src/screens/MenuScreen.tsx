@@ -32,9 +32,9 @@ export function MenuScreen() {
     if (!openMenu) return;
     const onPointerDown = (event: PointerEvent) => {
       const target = event.target as HTMLElement | null;
-      // Клик внутри выпадающего меню его не закрывает.
+
       if (target?.closest('.card__menu')) return;
-      // Своя кнопка «⋯» — переключатель: иначе она закроет меню и тут же откроет.
+
       const more = target?.closest('.card__more');
       if (more?.closest(`[data-lesson-menu="${openMenu}"]`)) return;
       setOpenMenu(null);

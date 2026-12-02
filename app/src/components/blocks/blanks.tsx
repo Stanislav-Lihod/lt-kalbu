@@ -29,7 +29,7 @@ export function BlanksView({ block }: { block: BlanksBlock }) {
     if (!container.current) return;
     container.current.innerHTML = html;
     setSlots([...container.current.querySelectorAll<HTMLElement>('[data-gap]')]);
-    // Восстановленные ответы не трогаем; чистим только при смене данных задания.
+
     if (previousHtml.current !== html) {
       previousHtml.current = html;
       setValues(gaps.map(() => ''));

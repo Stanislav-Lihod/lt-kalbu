@@ -27,7 +27,6 @@ export function DragImageView({ block }: { block: DragImageBlock }) {
   const zones = task.dropZones;
   const restored = useRestoredDraft<DragImageDraft>(block.id, elements.length);
 
-  /** zoneId -> elementId */
   const [placed, setPlaced] = useState<Record<string, string>>(restored?.placed ?? {});
   const [selected, setSelected] = useState<string | null>(null);
   const [checked, setChecked] = useState(restored?.checked ?? false);
@@ -83,9 +82,6 @@ export function DragImageView({ block }: { block: DragImageBlock }) {
 
   const background = settings.background?.path;
 
-  // Certaines images de fond n'occupent que la moitié gauche du canevas (le
-  // reste était réservé aux éléments à glisser). On recadre pour ne pas
-  // laisser un grand vide sur mobile, sans jamais couper une zone de dépôt.
   const zonesMaxX = Math.max(0, ...zones.map((z) => z.x + z.width));
 
   useEffect(() => {

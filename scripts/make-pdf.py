@@ -35,7 +35,7 @@ A4 = pymupdf.paper_rect("a4")
 W, H = A4.width, A4.height
 CYRILLIC = re.compile(r"[\u0400-\u04FF]")
 
-# Поля словарей: слева литовское слово, справа перевод.
+
 MARGIN = 57
 RIGHT = 28
 
@@ -230,7 +230,7 @@ def build_grammar():
                         raise SystemExit(f"gramatika: нет перевода для {text!r}")
                     if translated == text:
                         continue
-                    # Пробел в конце разделяет соседний курсивный фрагмент.
+
                     suffix = raw[len(raw.rstrip()) :]
                     next_x = (
                         line_spans[index + 1]["bbox"][0]
@@ -265,9 +265,9 @@ def build_grammar():
                 if next_x is not None:
                     max_width = min(max_width, next_x - x - 2)
             else:
-                # Держим подпись в границах исходной ячейки, а не наезжаем на
-                # рамку. Небольшой запас компенсирует то, что русский текст
-                # обычно длиннее украинского; минимум 64 pt — для падежей.
+
+
+
                 max_width = max(old_width * 1.15, 64)
             while font.text_length(fit_text, size) > max_width and size > 8:
                 size -= 0.5

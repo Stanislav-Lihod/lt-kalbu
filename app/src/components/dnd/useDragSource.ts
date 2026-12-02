@@ -1,9 +1,8 @@
 import { useCallback, useEffect, useRef } from 'react';
 
 interface Options {
-  /** Appelé au relâchement : `targetId` = valeur de `data-drop` sous le doigt, ou null. */
   onDrop: (payload: string, targetId: string | null) => void;
-  /** Appelé si l'appui n'a pas bougé (tap-to-place). */
+
   onTap: (payload: string) => void;
 }
 
@@ -16,11 +15,6 @@ interface Session {
   hover: HTMLElement | null;
 }
 
-/**
- * Glisser-déposer au doigt ou à la souris, sans HTML5 DnD (inutilisable au
- * tactile). Un simple appui déclenche aussi `onTap`, ce qui permet de placer
- * en deux taps — plus fiable que le glisser sur petit écran.
- */
 export function useDragSource({ onDrop, onTap }: Options) {
   const session = useRef<Session | null>(null);
   const opts = useRef({ onDrop, onTap });

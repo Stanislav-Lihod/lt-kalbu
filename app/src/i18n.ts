@@ -41,15 +41,13 @@ const ru: Dict = {
   openLesson: 'Открыть урок',
   moreActions: 'Ещё',
 
-  // навигация по разделам
   sectionNav: 'Разделы',
   sectionCourses: 'Курсы',
   sectionWords: 'Карточки',
 
-  // карточки слов
   wordsTitle: 'Карточки слов',
   wordsSub: 'Литовский ↔ русский: переверните карточку и свайпните вправо или влево.',
-  wordsLessonSub: 'Только слова урока {n}.',
+  wordsLessonTitle: 'Карточки урока {n}',
   wordsProgressLabel: 'Изучено слов: {done} из {total}',
   wordsLearnedLabel: 'Выучено: {n}',
   wordsCounter: '{index} из {total}',
@@ -66,7 +64,6 @@ const ru: Dict = {
   wordsResetConfirm: 'Сбросить прогресс карточек слов? Уроки и результаты теста останутся.',
   wordsEmpty: 'Для этого урока пока нет слов.',
 
-  // главная
   heroTitle: 'Литовский язык A1–A2',
   progressLabel: 'Пройдено уроков: {done} из {total}',
   dictionary: 'Словарь PDF',
@@ -78,7 +75,6 @@ const ru: Dict = {
   kindFlashcards: 'Флеш-карточки',
   kindFindWords: 'Найди слова',
 
-  // тест
   quizTitle: 'Итоговый тест: тренажёр',
   quizSub: '60 вопросов с правильными ответами. Тренировка, экзамен и повтор ошибок.',
   quizGo: 'Пройти тест',
@@ -114,7 +110,6 @@ const ru: Dict = {
   resetConfirmCourse:
     'Сбросить пройденные уроки, баллы заданий и прогресс карточек слов? Результаты теста останутся.',
   resetConfirmQuiz: 'Сбросить лучший результат теста, попытки и список ошибок?',
-  savedResult: 'Ваш результат: {score} из {total}',
   resetLesson: 'Сбросить урок',
   resetLessonConfirm:
     'Сбросить прогресс урока «{title}»? Отметка «Просмотрено» и баллы заданий этого урока исчезнут. Результаты теста останутся.',
@@ -122,7 +117,6 @@ const ru: Dict = {
 
 export type TKey = keyof typeof ru;
 
-/** Интерфейс полностью русский: другие языки не поддерживаются. */
 export function useT() {
   return useCallback((key: TKey, vars?: Record<string, string | number>): string => {
     let value = ru[key] ?? key;

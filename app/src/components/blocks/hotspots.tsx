@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { Hotspot, HotspotsBlock } from '../../data/types';
 import { useT } from '../../i18n';
+import { useModal } from '../../lib/useModal';
 
 function HotspotContent({ hotspot }: { hotspot: Hotspot }) {
   return (
@@ -35,6 +36,7 @@ function HotspotContent({ hotspot }: { hotspot: Hotspot }) {
 export function HotspotsView({ block }: { block: HotspotsBlock }) {
   const t = useT();
   const [open, setOpen] = useState<number | null>(null);
+  useModal(open !== null, () => setOpen(null));
   const image = block.params.image?.path;
   const question = block.params.question;
   const spots = block.params.hotspots;
@@ -57,7 +59,6 @@ export function HotspotsView({ block }: { block: HotspotsBlock }) {
     </>
   );
 
-  // Задание было вшито в картинку-полосу: показываем текстом, ответ — в кнопке.
   if (!image) {
     return (
       <div className="ex">

@@ -1,36 +1,17 @@
-/**
- * Optimisation des médias de l'archive H5P.
- *
- * Les fichiers extraits par `convert.mjs` sont des exports bruts : de l'audio
- * mono en MP3 320 kbps et des images jusqu'à 7000 px de large, affichées dans
- * une colonne de 760 px CSS. On les ré-encode une seule fois :
- *
- *   audio  -> AAC-LC 64 kbps mono (.m4a)      afconvert, fourni avec macOS
- *   images -> WebP, 1200 px sur le grand côté  cwebp, `brew install webp`
- *
- * Le résultat est mis en cache par hash de contenu dans `.cache-media/`, donc
- * relancer `convert.mjs` ne ré-encode rien. Un fichier dont la version
- * optimisée serait plus grosse que l'original est laissé tel quel.
- */
-
 import fs from "node:fs";
 import path from "node:path";
 import { execFileSync, spawnSync } from "node:child_process";
 
 export const SETTINGS = {
-  /** 64 kbps mono : transparent pour de la parole, 5x plus léger que la source. */
   audioBitrate: 65536,
-  /** 760 px de colonne CSS, ~1.6x sur un écran retina. */
+
   maxEdge: 1200,
-  /** Qualité WebP avec pertes (photos, illustrations). */
+
   quality: 82,
   alphaQuality: 90,
-  /** Au-delà de cette surface, un PNG est une photo : le lossless serait énorme. */
+
   losslessMaxPixels: 2_000_000,
-  /**
-   * Si le lossless reste sous ce multiple du lossy, on le préfère : c'est le
-   * signe d'une image de texte, où la netteté compte plus que quelques Ko.
-   */
+
   losslessMaxRatio: 2.5,
 };
 
@@ -56,7 +37,6 @@ export function getStats() {
 
 let tools = null;
 
-/** Vérifie une seule fois que les deux encodeurs sont là (code de sortie ignoré). */
 function available(command, args) {
   const result = spawnSync(command, args, { stdio: "ignore" });
   return !result.error || result.error.code !== "ENOENT";
@@ -77,13 +57,11 @@ function checkTools(warn) {
   return tools;
 }
 
-/** Dimensions lues dans le chunk IHDR d'un PNG, sans décoder l'image. */
 function pngSize(buf) {
   if (buf.length < 24 || buf.toString("ascii", 12, 16) !== "IHDR") return null;
   return { width: buf.readUInt32BE(16), height: buf.readUInt32BE(20) };
 }
 
-/** Dimensions d'un JPEG via sips (quelques dizaines de fichiers seulement). */
 function jpegSize(absPath) {
   try {
     const out = execFileSync(
@@ -106,16 +84,6 @@ function run(command, args) {
   execFileSync(command, args, { stdio: "ignore" });
 }
 
-/**
- * @param {object} options
- * @param {string} options.hash      sha1 du contenu source
- * @param {string} options.absPath   fichier source
- * @param {string} options.ext       extension d'origine ('.png', '.mp3', ...)
- * @param {string} options.cacheDir  dossier de cache partagé
- * @param {Buffer} [options.buf]     contenu déjà lu (évite une relecture)
- * @param {(msg: string) => void} [options.warn]
- * @returns {{ buf: Buffer, ext: string } | null}  null = garder l'original
- */
 export function optimizeMedia({ hash, absPath, ext, cacheDir, buf, warn }) {
   const kind = AUDIO_EXT.has(ext)
     ? "audio"
@@ -137,8 +105,6 @@ export function optimizeMedia({ hash, absPath, ext, cacheDir, buf, warn }) {
   if (fs.existsSync(cached)) {
     output = fs.readFileSync(cached);
   } else {
-    // Extension temporaire obligatoire : cwebp écrit le format qu'on lui demande
-    // quel que soit le nom, mais on garde des fichiers reconnaissables.
     const tmp = path.join(cacheDir, `${hash}.${process.pid}.tmp${outExt}`);
     try {
       if (kind === "audio") {

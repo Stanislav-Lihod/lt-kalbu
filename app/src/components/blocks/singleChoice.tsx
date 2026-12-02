@@ -19,9 +19,6 @@ export function SingleChoiceSetView({ block }: { block: SingleChoiceSetBlock }) 
   const total = choices.length;
   const restored = useRestoredDraft<SingleDraft>(block.id, total);
 
-  // La première réponse est toujours la bonne (règle du type SingleChoiceSet).
-  // Порядок стабилен (seed от id задания), иначе после перезагрузки
-  // сохранённый индекс указывал бы на другой вариант.
   const decks = useMemo(
     () =>
       choices.map((c, i) =>

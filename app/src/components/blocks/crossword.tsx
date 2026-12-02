@@ -9,7 +9,6 @@ interface CrosswordDraft {
   checked: boolean;
 }
 
-/** Comparaison tolérante : casse et diacritiques ignorés (clavier sans ą/ė/ų). */
 const fold = (value: string) =>
   value
     .normalize('NFD')

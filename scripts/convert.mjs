@@ -1,14 +1,4 @@
 #!/usr/bin/env node
-/**
- * Convertit l'archive H5P figée (reference/extracted) en données pour la SPA.
- *
- *   reference/extracted/<slug>/content/content.json  ->  data/course/<id>.json
- *   tous les médias référencés                       ->  data/media/<sha1>.<ext>
- *
- * Les médias sont dédupliqués par hash de contenu : le même fichier présent
- * dans plusieurs paquets (bibliothèques, polices, sons partagés) n'est copié
- * qu'une seule fois.
- */
 
 import fs from "node:fs";
 import path from "node:path";
@@ -27,20 +17,16 @@ const EXTRACTED = path.join(ROOT, "reference", "extracted");
 const DATA = path.join(ROOT, "data");
 const COURSE_DIR = path.join(DATA, "course");
 const MEDIA_DIR = path.join(DATA, "media");
-/**
- * Cache des médias ré-encodés. Volontairement hors de data/ : data/ est le
- * publicDir de Vite, tout ce qui y traîne finit dans dist/.
- */
+
 const MEDIA_CACHE = path.join(ROOT, ".cache-media");
 const OPTIMIZE = process.env.LT_NO_OPTIMIZE !== "1";
 
-/** Переводы: глоссарий, заголовки глав, свободный текст. */
 const translator = new Translator(path.join(ROOT, "scripts", "i18n"));
-/** Картинки-заголовки, которые заменяются на HTML-баннеры. */
+
 const HEADINGS = JSON.parse(
   fs.readFileSync(path.join(ROOT, "scripts", "i18n", "headings.json"), "utf8"),
 );
-/** Переводы названий словарных разделов (литовский заголовок -> русский). */
+
 const VOCAB_TITLES = JSON.parse(
   fs.readFileSync(
     path.join(ROOT, "scripts", "i18n", "ru", "vocab-titles.json"),
@@ -48,7 +34,6 @@ const VOCAB_TITLES = JSON.parse(
   ),
 );
 
-/** Ручные словарные карточки там, где в данных нет перевода. */
 const VOCAB_EXTRA = JSON.parse(
   fs.readFileSync(
     path.join(ROOT, "scripts", "i18n", "ru", "vocab-extra.json"),
@@ -71,7 +56,6 @@ const ENTITIES = {
   "&raquo;": "»",
 };
 
-/** Заголовки H5P иногда содержат HTML-сущности: «Сім&#039;я». */
 function decodeEntities(text) {
   return (text ?? "").replace(
     /&(?:amp|quot|apos|lt|gt|nbsp|laquo|raquo|#0?39|#x27);/g,
@@ -79,7 +63,6 @@ function decodeEntities(text) {
   );
 }
 
-/** "lietuviškai перевод" -> { lt, tr }; литовская часть остаётся байт в байт. */
 function splitPair(text) {
   const value = decodeEntities(text);
   const match = CYRILLIC.exec(value);
@@ -90,7 +73,6 @@ function splitPair(text) {
   };
 }
 
-/** Словарная карточка: hotspots, в заголовках которых есть перевод. */
 function isVocab(block) {
   if (block.kind !== "hotspots") return false;
   const spots = block.params?.hotspots ?? [];
@@ -108,10 +90,6 @@ function hotspotAudio(spot) {
   return null;
 }
 
-/**
- * Картинки-таблицы «Я учу словарь» -> блок `vocab`.
- * Литовский текст берётся из UK-файла (sourceFile), перевод — русский.
- */
 function applyVocab(file, sourceFile) {
   const srcChapters = sourceFile?.chapters ?? file.chapters ?? [];
   return {
@@ -181,7 +159,6 @@ function applyVocab(file, sourceFile) {
   };
 }
 
-/** Страховка: литовская колонка в русском слое обязана совпадать с источником. */
 function assertLithuanian(ru, uk) {
   (ru.chapters ?? []).forEach((chapter, ci) => {
     chapter.blocks.forEach((block, bi) => {
@@ -501,6 +478,100 @@ const DND_LABELS = JSON.parse(
   ),
 );
 
+/**
+ * Грамматические таблицы на украинском приходят картинками. Каждая описана
+ * в `scripts/i18n/grammar-tables.json` (ключ — путь медиа) и заменяется на
+ * живой HTML с русскими подписями; литовское содержимое сохраняется.
+ */
+const GRAMMAR_TABLES_PATH = path.join(
+  ROOT,
+  "scripts",
+  "i18n",
+  "grammar-tables.json",
+);
+const GRAMMAR_TABLES = fs.existsSync(GRAMMAR_TABLES_PATH)
+  ? JSON.parse(fs.readFileSync(GRAMMAR_TABLES_PATH, "utf8"))
+  : {};
+
+function tableCell(cell, tag) {
+  if (typeof cell === "string") return `<${tag}>${cell}</${tag}>`;
+  const attrs = [];
+  if (cell.colspan > 1) attrs.push(` colspan="${cell.colspan}"`);
+  if (cell.rowspan > 1) attrs.push(` rowspan="${cell.rowspan}"`);
+  if (cell.cls) attrs.push(` class="${cell.cls}"`);
+  return `<${tag}${attrs.join("")}>${cell.text ?? ""}</${tag}>`;
+}
+
+function renderGrammarTable(spec) {
+  const wide = spec.wide ? " grammar-table--wide" : "";
+  const caption = spec.caption ? `<caption>${spec.caption}</caption>` : "";
+  const head = spec.head?.length
+    ? `<thead>${spec.head
+        .map((row) => `<tr>${row.map((c) => tableCell(c, "th")).join("")}</tr>`)
+        .join("")}</thead>`
+    : "";
+  const body = `<tbody>${spec.rows
+    .map((row) => `<tr>${row.map((c) => tableCell(c, "td")).join("")}</tr>`)
+    .join("")}</tbody>`;
+  const note = spec.note ? `<p class="grammar-note">${spec.note}</p>` : "";
+  return `<div class="table-scroll"><table class="Table grammar-table${wide}">${caption}${head}${body}</table></div>${note}`;
+}
+
+function applyGrammarTables(file) {
+  if (!file.chapters) return file;
+  return {
+    ...file,
+    chapters: file.chapters.map((chapter) => ({
+      ...chapter,
+      blocks: chapter.blocks.map((block) => {
+        if (block.kind !== "image") return block;
+        const src = block.params?.file?.path;
+        const spec = src ? GRAMMAR_TABLES[src] : undefined;
+        if (!spec) return block;
+        if (spec.text) {
+          return { ...block, kind: "text", params: { text: spec.text } };
+        }
+        return {
+          ...block,
+          kind: "table",
+          library: "course.table",
+          params: { text: renderGrammarTable(spec) },
+          title: spec.caption ?? block.title,
+        };
+      }),
+    })),
+  };
+}
+
+/** Неиспользуемые украинские подписи зон drag&drop: чистим данные. */
+function stripDropLabels(file) {
+  if (!file.chapters) return file;
+  return {
+    ...file,
+    chapters: file.chapters.map((chapter) => ({
+      ...chapter,
+      blocks: chapter.blocks.map((block) => {
+        if (block.kind !== "dragImage") return block;
+        const task = block.params?.question?.task;
+        if (!Array.isArray(task?.dropZones)) return block;
+        return {
+          ...block,
+          params: {
+            ...block.params,
+            question: {
+              ...block.params.question,
+              task: {
+                ...task,
+                dropZones: task.dropZones.map(({ label, ...rest }) => rest),
+              },
+            },
+          },
+        };
+      }),
+    })),
+  };
+}
+
 /** Задания, вшитые в картинку-полосу: картинку убираем, текст рендерим HTML. */
 const IMAGE_TASKS = JSON.parse(
   fs.readFileSync(
@@ -781,7 +852,8 @@ function buildWords() {
           const key = `${lt}\u0000${tr}`;
           const existing = byKey.get(key);
           if (existing) {
-            if (!existing.lessons.includes(lesson)) existing.lessons.push(lesson);
+            if (!existing.lessons.includes(lesson))
+              existing.lessons.push(lesson);
             if (!existing.audio && row.audio) existing.audio = row.audio;
             continue;
           }
@@ -842,11 +914,15 @@ function main() {
       const { file, stats } = convertBook(slug, h5p, content);
       const ruBase = translator.lesson(file);
       const ru = ruLabels(
-        applyDndLabels(applyHeadings(applyVocab(ruBase, file), file)),
+        applyGrammarTables(
+          stripDropLabels(
+            applyDndLabels(applyHeadings(applyVocab(ruBase, file), file)),
+          ),
+        ),
       );
       // Слой без перевода: нужен только для сверки литовского текста.
-      const source = applyDndLabels(
-        applyHeadings(applyVocab(file, file), file),
+      const source = stripDropLabels(
+        applyDndLabels(applyHeadings(applyVocab(file, file), file)),
       );
       assertLithuanian(ru, source);
       fs.writeFileSync(

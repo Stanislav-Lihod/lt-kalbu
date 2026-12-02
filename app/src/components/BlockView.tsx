@@ -1,6 +1,4 @@
 import type { Block } from '../data/types';
-import { useT } from '../i18n';
-import { useProgress } from '../store/progress';
 import { AudioView, ImageView, LinkView, TableView, TextView } from './blocks/basic';
 import { BannerView } from './blocks/banner';
 import { VocabView } from './blocks/vocab';
@@ -16,33 +14,8 @@ import { MarkWordsView } from './blocks/markWords';
 import { PlaceholderView } from './blocks/placeholder';
 import { SingleChoiceSetView } from './blocks/singleChoice';
 
-/** Задания, которые сохраняют балл в `progress.results`. */
-const GRADED = new Set<Block['kind']>([
-  'blanks',
-  'choice',
-  'singleChoiceSet',
-  'dragText',
-  'dragImage',
-  'markWords',
-  'crossword',
-  'flashcards',
-  'findWords',
-]);
-
 export function BlockView({ block }: { block: Block }) {
-  const t = useT();
-  const saved = useProgress((s) => s.results[block.id]);
-
-  return (
-    <>
-      {renderBlock(block)}
-      {GRADED.has(block.kind) && saved && (
-        <p className="block__saved">
-          {t('savedResult', { score: saved.score, total: saved.total })}
-        </p>
-      )}
-    </>
-  );
+  return renderBlock(block);
 }
 
 function renderBlock(block: Block) {

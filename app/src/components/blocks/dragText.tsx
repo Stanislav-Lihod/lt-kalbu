@@ -20,7 +20,7 @@ export function DragTextView({ block }: { block: DragTextBlock }) {
 
   const gapCount = parsed.answers.length;
   const restored = useRestoredDraft<DragTextDraft>(block.id, gapCount);
-  const [placed, setPlaced] = useState<Record<number, number>>(restored?.placed ?? {}); // trou -> puce
+  const [placed, setPlaced] = useState<Record<number, number>>(restored?.placed ?? {});
   const [selected, setSelected] = useState<number | null>(null);
   const [checked, setChecked] = useState(restored?.checked ?? false);
   useDraftSaver(block.id, gapCount, { placed, checked });

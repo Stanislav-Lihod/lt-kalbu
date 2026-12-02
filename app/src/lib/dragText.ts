@@ -1,10 +1,8 @@
-/** Analyse et correction des exercices « glisser un mot dans le texte » (H5P.DragText). */
-
 export type DragToken = { type: 'text'; value: string } | { type: 'gap'; index: number };
 
 export interface ParsedDragText {
   tokens: DragToken[];
-  /** Alternatives acceptées pour chaque trou. */
+
   answers: string[][];
 }
 

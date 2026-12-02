@@ -1,4 +1,3 @@
-/** Детерминированное перемешивание: порядок зависит от seed, а не от Math.random. */
 export function seededShuffle<T>(list: T[], seed: string): T[] {
   let h = 2166136261;
   for (let i = 0; i < seed.length; i++) {

@@ -1,6 +1,3 @@
-/** Types des données générées par scripts/convert.mjs (data/course/*.json). */
-
-/** Référence de fichier H5P, réécrite par le convertisseur vers /media/<hash>.<ext>. */
 export interface MediaRef {
   path: string;
   mime: string;
@@ -84,10 +81,9 @@ export interface VocabBlock extends BlockBase {
   };
 }
 
-/** Слово для карточек: пара литовский ↔ русский из блоков `vocab`. */
 export interface WordEntry {
   id: string;
-  /** Уроки, в которых встречается пара (может быть несколько). */
+
   lessons: string[];
   lt: string;
   tr: string;
@@ -177,9 +173,9 @@ export interface DragImageBlock extends BlockBase {
       settings: {
         size: { width: number; height: number };
         background?: MediaRef;
-        /** Цвет пустого поля, если фон-картинка убрана. */
+
         canvasColor?: string;
-        /** Подписи колонок вместо украинских, вшитых в фон. */
+
         labelColor?: string;
         labels?: { x: number; y: number; text: string; bold?: boolean }[];
       };
@@ -213,7 +209,7 @@ export interface HotspotsBlock extends BlockBase {
     icon?: string;
     color?: string;
     iconType?: string;
-    /** Задание, которое было вшито в картинку-полосу. */
+
     question?: string;
   };
 }
@@ -358,7 +354,6 @@ export interface CourseIndex {
   };
 }
 
-/** Bloc autonome (data/course/extra-*.json). */
 export interface ExtraContent {
   slug: string;
   title: string;
