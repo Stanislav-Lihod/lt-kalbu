@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import type { ExtraSummary, LessonSummary } from '../data/types';
 import { useT } from '../i18n';
+import { ProgressRing } from './ProgressRing';
 
 const KIND_KEY = {
   crossword: 'kindCrossword',
@@ -11,7 +12,7 @@ const KIND_KEY = {
 interface LessonCardProps {
   lesson: LessonSummary;
   extrasBySlug: Map<string, ExtraSummary>;
-  done: boolean;
+  seen: number;
   hasProgress: boolean;
   open: boolean;
   onToggle: () => void;
@@ -22,7 +23,7 @@ interface LessonCardProps {
 export function LessonCard({
   lesson,
   extrasBySlug,
-  done,
+  seen,
   hasProgress,
   open,
   onToggle,
@@ -30,11 +31,20 @@ export function LessonCard({
   onResetLesson,
 }: LessonCardProps) {
   const t = useT();
+  const total = lesson.chapters.length;
+  const complete = total > 0 && seen >= total;
 
   return (
-    <article className="card" data-lesson-menu={lesson.id}>
+    <article className={`card${complete ? ' is-complete' : ''}`} data-lesson-menu={lesson.id}>
       <div className="card__head">
-        <span className="card__num">{lesson.id}</span>
+        <ProgressRing
+          value={seen}
+          total={total}
+          label={t('lessonProgress', { done: seen, total })}
+          className="card__badge"
+        >
+          <span className="card__num">{lesson.id}</span>
+        </ProgressRing>
         <div>
           <h2 className="card__title">{lesson.title}</h2>
           {lesson.subtitle && <p className="card__sub">{lesson.subtitle}</p>}
@@ -96,8 +106,6 @@ export function LessonCard({
           </div>
         )}
       </div>
-
-      {done && <span className="card__done">✓ {t('done')}</span>}
     </article>
   );
 }

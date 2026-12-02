@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { LessonCard } from '../components/LessonCard';
+import { ProgressRing } from '../components/ProgressRing';
 import { SectionNav } from '../components/SectionNav';
 import { loadIndex } from '../data/load';
 import type { CourseIndex } from '../data/types';
@@ -15,6 +16,7 @@ export function MenuScreen() {
   const [openMenu, setOpenMenu] = useState<string | null>(null);
   const visited = useProgress((s) => s.visited);
   const results = useProgress((s) => s.results);
+  const last = useProgress((s) => s.last);
   const init = useProgress((s) => s.init);
   const reset = useProgress((s) => s.reset);
   const resetLesson = useProgress((s) => s.resetLesson);
@@ -64,11 +66,31 @@ export function MenuScreen() {
   if (!index) return <div className="center">{t('loading')}</div>;
 
   const total = index.lessons.length;
-  const done = index.lessons.filter((lesson) => visited[lesson.id] !== undefined).length;
+  const isComplete = (lesson: CourseIndex['lessons'][number]) =>
+    (visited[lesson.id]?.length ?? 0) >= lesson.chapters.length;
+  const done = index.lessons.filter(isComplete).length;
+  const hasAny = Object.keys(visited).length > 0 || Object.keys(results).length > 0;
 
   const hasLessonProgress = (lesson: CourseIndex['lessons'][number]) =>
-    visited[lesson.id] !== undefined ||
+    (visited[lesson.id]?.length ?? 0) > 0 ||
     Object.keys(results).some((key) => isLessonKey(key, lesson.id, lesson.extras));
+
+  const lastLesson = last ? index.lessons.find((lesson) => lesson.id === last.lessonId) : undefined;
+  const incomplete = index.lessons.filter((lesson) => !isComplete(lesson));
+  const lastIndex = lastLesson ? index.lessons.indexOf(lastLesson) : -1;
+  const continueLesson =
+    (lastLesson && !isComplete(lastLesson) ? lastLesson : undefined) ??
+    incomplete.find((lesson) => index.lessons.indexOf(lesson) > lastIndex) ??
+    incomplete[0] ??
+    index.lessons[0] ??
+    null;
+  const seenChapters = continueLesson ? (visited[continueLesson.id] ?? []) : [];
+  const continueChapter = continueLesson
+    ? Math.max(
+        0,
+        continueLesson.chapters.findIndex((_, chapter) => !seenChapters.includes(chapter)),
+      )
+    : 0;
 
   const resetLessonProgress = (lesson: CourseIndex['lessons'][number]) => {
     const ok = window.confirm(t('resetLessonConfirm', { title: lesson.title }));
@@ -81,38 +103,60 @@ export function MenuScreen() {
 
   return (
     <div className="menu">
-      <div className="flag-stripe" aria-hidden="true" />
-
       <header className="hero">
         <div className="wrap">
           <div className="hero__top">
-            <div>
-              <h1 className="hero__title">{t('heroTitle')}</h1>
+            <h1 className="hero__title">{t('heroTitle')}</h1>
+            <div className="hero__stats">
+              <ProgressRing
+                value={done}
+                total={total}
+                size={76}
+                stroke={4}
+                label={t('progressLabel', { done, total })}
+              />
+              <div className="hero__stats-copy">
+                <span className="hero__count">{t('progressCount', { done, total })}</span>
+                <span className="hero__caption">{t('lessonsDone')}</span>
+                {hasAny && (
+                  <button
+                    type="button"
+                    className="hero__reset"
+                    onClick={() => {
+                      if (window.confirm(t('resetConfirmCourse'))) {
+                        reset();
+                        resetWords();
+                      }
+                    }}
+                  >
+                    {t('resetProgress')}
+                  </button>
+                )}
+              </div>
             </div>
           </div>
 
           <SectionNav />
 
-          <div className="hero__progress">
-            <span>{t('progressLabel', { done, total })}</span>
-            <div className="bar">
-              <i style={{ width: `${(done / total) * 100}%` }} />
-            </div>
-            {(Object.keys(visited).length > 0 || Object.keys(results).length > 0) && (
-              <button
-                type="button"
-                className="hero__reset"
-                onClick={() => {
-                  if (window.confirm(t('resetConfirmCourse'))) {
-                    reset();
-                    resetWords();
-                  }
-                }}
+          {continueLesson && (
+            <section className="continue">
+              <div className="continue__body">
+                <p className="continue__eyebrow">
+                  {t('continueLesson', { n: Number(continueLesson.id) })}
+                </p>
+                <h2 className="continue__title">{continueLesson.title}</h2>
+                {continueLesson.subtitle && (
+                  <p className="continue__sub">{continueLesson.subtitle}</p>
+                )}
+              </div>
+              <Link
+                className="btn btn--primary continue__btn"
+                to={`/lesson/${continueLesson.id}/${continueChapter}`}
               >
-                {t('resetProgress')}
-              </button>
-            )}
-          </div>
+                {t('openLesson')}
+              </Link>
+            </section>
+          )}
         </div>
       </header>
 
@@ -123,7 +167,7 @@ export function MenuScreen() {
               key={lesson.id}
               lesson={lesson}
               extrasBySlug={extrasBySlug}
-              done={visited[lesson.id] !== undefined}
+              seen={visited[lesson.id]?.length ?? 0}
               hasProgress={hasLessonProgress(lesson)}
               open={openMenu === lesson.id}
               onToggle={() => setOpenMenu(openMenu === lesson.id ? null : lesson.id)}

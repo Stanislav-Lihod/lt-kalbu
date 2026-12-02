@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { BlockView } from '../components/BlockView';
 import { loadLesson } from '../data/load';
@@ -15,6 +15,8 @@ export function LessonScreen() {
   const markChapter = useProgress((s) => s.markChapter);
   const init = useProgress((s) => s.init);
   const ready = useProgress((s) => s.ready);
+  const navRef = useRef<HTMLElement | null>(null);
+  const activeRef = useRef<HTMLButtonElement | null>(null);
 
   const chapterIndex = Math.max(0, Number(chapterParam ?? 0) || 0);
 
@@ -41,6 +43,22 @@ export function LessonScreen() {
     window.scrollTo(0, 0);
   }, [lesson, chapterIndex, markChapter]);
 
+  useEffect(() => {
+    if (!lesson) return;
+    const frame = requestAnimationFrame(() => {
+      const nav = navRef.current;
+      const active = activeRef.current;
+      if (!nav || !active) return;
+      const navRect = nav.getBoundingClientRect();
+      const activeRect = active.getBoundingClientRect();
+      const left =
+        nav.scrollLeft + activeRect.left - navRect.left - (nav.clientWidth - activeRect.width) / 2;
+      const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      nav.scrollTo({ left, behavior: smooth ? 'smooth' : 'auto' });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [lesson, chapterIndex]);
+
   const chapter = useMemo(() => lesson?.chapters[chapterIndex], [lesson, chapterIndex]);
 
   if (error)
@@ -60,12 +78,16 @@ export function LessonScreen() {
     <>
       <h1 className="chapter__title">{lesson.title}</h1>
 
-      <nav className="chapter-nav">
+      <nav className="chapter-nav" aria-label={lesson.title} ref={navRef}>
         {lesson.chapters.map((item, i) => (
           <button
             key={i}
             type="button"
-            className={`chapter-nav__item ${i === chapterIndex ? 'is-active' : ''}`}
+            ref={i === chapterIndex ? activeRef : null}
+            className={`chapter-nav__item ${
+              i === chapterIndex ? 'is-active' : i < chapterIndex ? 'is-done' : ''
+            }`}
+            aria-current={i === chapterIndex ? 'step' : undefined}
             onClick={() => go(i)}
           >
             {i + 1}. {item.title}

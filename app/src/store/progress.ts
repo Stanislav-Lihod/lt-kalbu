@@ -13,13 +13,26 @@ export interface BlockDraft {
   value: unknown;
 }
 
-interface ProgressData {
-  visited: Record<string, number>;
-  results: Record<string, BlockResult>;
-  drafts: Record<string, BlockDraft>;
+export interface LastVisit {
+  lessonId: string;
+  chapter: number;
 }
 
-const EMPTY: ProgressData = { visited: {}, results: {}, drafts: {} };
+interface ProgressData {
+  visited: Record<string, number[]>;
+  results: Record<string, BlockResult>;
+  drafts: Record<string, BlockDraft>;
+  last: LastVisit | null;
+}
+
+interface SavedProgress {
+  visited?: Record<string, number | number[]>;
+  results?: Record<string, BlockResult>;
+  drafts?: Record<string, BlockDraft>;
+  last?: LastVisit | null;
+}
+
+const EMPTY: ProgressData = { visited: {}, results: {}, drafts: {}, last: null };
 
 interface ProgressState extends ProgressData {
   ready: boolean;
@@ -44,7 +57,6 @@ function persist(data: ProgressData) {
 
 let timer: ReturnType<typeof setTimeout> | null = null;
 
-/** Немедленная запись текущего состояния (отменяет отложенную). */
 function persistNow() {
   if (timer) {
     clearTimeout(timer);
@@ -52,31 +64,47 @@ function persistNow() {
   }
   const state = useProgress.getState();
   if (!state.ready) return;
-  persist({ visited: state.visited, results: state.results, drafts: state.drafts });
+  persist({
+    visited: state.visited,
+    results: state.results,
+    drafts: state.drafts,
+    last: state.last,
+  });
 }
 
-/** Запись с задержкой: черновики обновляются на каждый ввод. */
 function persistLater() {
   if (timer) clearTimeout(timer);
   timer = setTimeout(() => {
     timer = null;
     const state = useProgress.getState();
     if (!state.ready) return;
-    persist({ visited: state.visited, results: state.results, drafts: state.drafts });
+    persist({
+      visited: state.visited,
+      results: state.results,
+      drafts: state.drafts,
+      last: state.last,
+    });
   }, 250);
 }
 
-/** Слияние сохранённого с тем, что успели отметить до загрузки базы. */
-function merge(saved: ProgressData | undefined): ProgressData {
+function chapters(value: number | number[] | undefined): number[] {
+  if (Array.isArray(value)) return [...new Set(value)].sort((a, b) => a - b);
+  if (typeof value !== 'number') return [];
+  return Array.from({ length: value + 1 }, (_, index) => index);
+}
+
+function merge(saved: SavedProgress | undefined): ProgressData {
   const current = useProgress.getState();
-  const visited = { ...(saved?.visited ?? {}) };
-  for (const [id, chapter] of Object.entries(current.visited)) {
-    visited[id] = Math.max(visited[id] ?? -1, chapter);
+  const visited: Record<string, number[]> = {};
+  for (const [id, value] of Object.entries(saved?.visited ?? {})) visited[id] = chapters(value);
+  for (const [id, list] of Object.entries(current.visited)) {
+    visited[id] = chapters([...(visited[id] ?? []), ...list]);
   }
   return {
     visited,
     results: { ...(saved?.results ?? {}), ...current.results },
     drafts: { ...(saved?.drafts ?? {}), ...current.drafts },
+    last: current.last ?? saved?.last ?? null,
   };
 }
 
@@ -88,10 +116,10 @@ export const useProgress = create<ProgressState>((set, get) => ({
   init: () => {
     if (get().ready) return Promise.resolve();
     initPromise ??= (async () => {
-      let saved: ProgressData | undefined;
+      let saved: SavedProgress | undefined;
       try {
         const database = await db();
-        saved = (await database.get('progress', 'state')) as ProgressData | undefined;
+        saved = (await database.get('progress', 'state')) as SavedProgress | undefined;
       } catch {
         saved = undefined;
       }
@@ -102,12 +130,15 @@ export const useProgress = create<ProgressState>((set, get) => ({
     return initPromise;
   },
   markChapter: (lessonId, chapterIndex) => {
-    const visited = { ...get().visited };
-    if ((visited[lessonId] ?? -1) < chapterIndex) {
-      visited[lessonId] = chapterIndex;
-      set({ visited });
-      if (get().ready) persistNow();
-    }
+    const list = get().visited[lessonId] ?? [];
+    const seen = list.includes(chapterIndex);
+    const last = get().last;
+    if (seen && last?.lessonId === lessonId && last.chapter === chapterIndex) return;
+    const visited = seen
+      ? get().visited
+      : { ...get().visited, [lessonId]: [...list, chapterIndex].sort((a, b) => a - b) };
+    set({ visited, last: { lessonId, chapter: chapterIndex } });
+    if (get().ready) persistNow();
   },
   setResult: (blockId, score, total) => {
     const results = { ...get().results, [blockId]: { score, total, at: Date.now() } };
@@ -140,7 +171,8 @@ export const useProgress = create<ProgressState>((set, get) => ({
       if (!isLessonKey(key, lessonId, extraSlugs)) drafts[key] = value;
     }
     delete visited[lessonId];
-    set({ visited, results, drafts });
+    const last = get().last?.lessonId === lessonId ? null : get().last;
+    set({ visited, results, drafts, last });
     if (get().ready) persistNow();
   },
   reset: () => {

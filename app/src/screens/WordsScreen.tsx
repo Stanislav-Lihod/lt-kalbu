@@ -1,6 +1,7 @@
 import { Volume2 } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
+import { ProgressRing } from '../components/ProgressRing';
 import { SectionNav } from '../components/SectionNav';
 import { loadWords } from '../data/load';
 import type { WordEntry } from '../data/types';
@@ -336,14 +337,13 @@ export function WordsScreen() {
   const started = words ? countStarted(words, states) : 0;
   const learned = words ? countLearned(words, states) : 0;
   const total = words?.length ?? 0;
-  const percent = total ? Math.round((started / total) * 100) : 0;
 
   const changeDirection = (value: Direction) => {
     setDirection(value);
     try {
       localStorage.setItem(DIRECTION_KEY, value);
     } catch {
-      // приватный режим — просто не запоминаем
+      void 0;
     }
   };
 
@@ -356,8 +356,6 @@ export function WordsScreen() {
 
   return (
     <div className="menu words">
-      <div className="flag-stripe" aria-hidden="true" />
-
       <header className="hero">
         <div className="wrap">
           <div className="hero__top">
@@ -367,32 +365,38 @@ export function WordsScreen() {
               </h1>
               <p className="words__sub">{t('wordsSub')}</p>
             </div>
+            <div className="hero__stats">
+              <ProgressRing
+                value={started}
+                total={total}
+                size={76}
+                stroke={4}
+                label={t('wordsProgressLabel', { done: started, total })}
+              />
+              <div className="hero__stats-copy">
+                <span className="hero__count">{t('progressCount', { done: started, total })}</span>
+                <span className="hero__caption">{t('wordsDoneCaption')}</span>
+                {learned > 0 && (
+                  <span className="hero__note">{t('wordsLearnedLabel', { n: learned })}</span>
+                )}
+                {started > 0 && (
+                  <button
+                    type="button"
+                    className="hero__reset"
+                    onClick={() => {
+                      if (!window.confirm(t('wordsResetConfirm'))) return;
+                      resetAll();
+                      setRound((value) => value + 1);
+                    }}
+                  >
+                    {t('wordsReset')}
+                  </button>
+                )}
+              </div>
+            </div>
           </div>
 
           <SectionNav />
-
-          <div className="hero__progress">
-            <span>{t('wordsProgressLabel', { done: started, total })}</span>
-            <div className="bar">
-              <i style={{ width: `${percent}%` }} />
-            </div>
-            {learned > 0 && (
-              <span className="words__learned">{t('wordsLearnedLabel', { n: learned })}</span>
-            )}
-            {started > 0 && (
-              <button
-                type="button"
-                className="hero__reset"
-                onClick={() => {
-                  if (!window.confirm(t('wordsResetConfirm'))) return;
-                  resetAll();
-                  setRound((value) => value + 1);
-                }}
-              >
-                {t('wordsReset')}
-              </button>
-            )}
-          </div>
         </div>
       </header>
 
