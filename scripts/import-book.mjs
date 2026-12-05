@@ -39,20 +39,41 @@ function checkBlanks(where, params) {
   }
 }
 
+const acceptedOptions = (right) => (Array.isArray(right) ? right : [right]);
+
 function checkMatch(where, params) {
   const pairs = params.pairs ?? [];
-  const options = params.options ?? pairs.map((pair) => pair.right);
+  const options = params.options ?? pairs.flatMap((pair) => acceptedOptions(pair.right));
   if (!pairs.length) problems.push(`${where}: нет пар`);
   if (new Set(options).size !== options.length) {
     problems.push(`${where}: повторяющиеся варианты справа`);
   }
   for (const pair of pairs) {
-    if (!pair.left?.trim() || !pair.right?.trim()) {
+    const accepted = acceptedOptions(pair.right);
+    if (!pair.left?.trim() || !accepted.length || accepted.some((item) => !item?.trim())) {
       problems.push(`${where}: пустая часть пары`);
     }
-    if (!options.includes(pair.right)) {
-      problems.push(`${where}: нет варианта «${pair.right}»`);
+    for (const right of accepted) {
+      if (!options.includes(right)) {
+        problems.push(`${where}: нет варианта «${right}»`);
+      }
     }
+  }
+}
+
+function checkOrdering(where, params) {
+  const items = params.items ?? [];
+  if (items.length < 2) problems.push(`${where}: меньше двух пунктов`);
+  if (items.some((item) => !String(item).trim())) {
+    problems.push(`${where}: пустой пункт`);
+  }
+  const start = params.start;
+  if (start) {
+    const valid =
+      start.length === items.length &&
+      new Set(start).size === items.length &&
+      start.every((value) => Number.isInteger(value) && value >= 0 && value < items.length);
+    if (!valid) problems.push(`${where}: некорректный порядок start`);
   }
 }
 
@@ -239,6 +260,7 @@ function prepare(entry) {
       }
       if (block.kind === "blanks") checkBlanks(id, block.params);
       if (block.kind === "match") checkMatch(id, block.params);
+      if (block.kind === "ordering") checkOrdering(id, block.params);
       if (block.kind === "fillTable") checkFillTable(id, block.params);
       if (block.kind === "trueFalse") checkTrueFalse(id, block.params);
       if (block.kind === "openTask") checkOpenTask(id, block.params);

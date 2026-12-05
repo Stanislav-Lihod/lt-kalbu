@@ -18,6 +18,8 @@ const ru: Dict = {
   showSolution: 'Показать ответ',
   showSample: 'Показать образец',
   hideSample: 'Скрыть образец',
+  moveUp: 'Выше',
+  moveDown: 'Ниже',
   reset: 'Сбросить',
   correct: 'Верно',
   wrong: 'Неверно',
@@ -292,7 +294,7 @@ const ru: Dict = {
 
   bookEyebrow: 'Учебник · A1–A2',
   bookSub:
-    'Интерактивная версия учебника «Nė dienos be lietuvių kalbos». Главы 1–4 открыты: диалоги, словарь, грамматика, упражнения, аудирование и чтение с проверкой.',
+    'Интерактивная версия учебника «Nė dienos be lietuvių kalbos». Главы 1–6 открыты: диалоги, словарь, грамматика, упражнения, аудирование и чтение с проверкой.',
   bookOpenChapter: 'Открыть главу {n}',
   bookProgress: 'Пройдено разделов: {done} из {total}',
   bookChapters: 'Главы',
@@ -312,7 +314,7 @@ const ru: Dict = {
   bookRuTitle: 'Показывать русский слой',
   bookDialogue: 'Диалог',
   bookMenuTitle: 'Учебник «Nė dienos be lietuvių kalbos»',
-  bookMenuSub: 'Главы 1–4: диалоги, словарь, грамматика, упражнения, аудирование и чтение.',
+  bookMenuSub: 'Главы 1–6: диалоги, словарь, грамматика, упражнения, аудирование и чтение.',
   bookMenuOpen: 'Открыть учебник',
 };
 

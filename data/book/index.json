@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:23:10.555Z",
+  "generatedAt": "2026-12-05T21:37:14.563Z",
   "source": {
     "title": "Nė dienos be lietuvių kalbos",
     "authors": "Virginija Stumbrienė, Aurelija Kaškelevičienė",
@@ -201,27 +201,101 @@
     },
     {
       "id": "nd-05",
-      "slug": "nd-05",
+      "slug": "nd-05-prasom-paragauti",
       "number": 5,
       "title": "Prašom paragauti!",
       "subtitle": "Попробуйте!",
       "support": "onDemand",
-      "status": "soon",
-      "chapterCount": 0,
-      "blockCount": 0,
-      "chapters": []
+      "cover": "/book/media/05-cover.webp",
+      "status": "ready",
+      "chapterCount": 7,
+      "blockCount": 83,
+      "chapters": [
+        {
+          "title": "Prašom paragauti!",
+          "titleRu": "Попробуйте!",
+          "blockCount": 3
+        },
+        {
+          "title": "Pokalbiai",
+          "titleRu": "Диалоги",
+          "blockCount": 12
+        },
+        {
+          "title": "Žodynas",
+          "titleRu": "Словарь",
+          "blockCount": 10
+        },
+        {
+          "title": "Gramatika",
+          "titleRu": "Грамматика",
+          "blockCount": 8
+        },
+        {
+          "title": "Užduotys",
+          "titleRu": "Упражнения",
+          "blockCount": 32
+        },
+        {
+          "title": "Klausymas",
+          "titleRu": "Аудирование",
+          "blockCount": 10
+        },
+        {
+          "title": "Skaitymas",
+          "titleRu": "Чтение",
+          "blockCount": 8
+        }
+      ]
     },
     {
       "id": "nd-06",
-      "slug": "nd-06",
+      "slug": "nd-06-eikite-tiesiai",
       "number": 6,
       "title": "Eikite tiesiai!",
       "subtitle": "Идите прямо!",
       "support": "onDemand",
-      "status": "soon",
-      "chapterCount": 0,
-      "blockCount": 0,
-      "chapters": []
+      "cover": "/book/media/06-cover.webp",
+      "status": "ready",
+      "chapterCount": 7,
+      "blockCount": 88,
+      "chapters": [
+        {
+          "title": "Eikite tiesiai!",
+          "titleRu": "Идите прямо!",
+          "blockCount": 3
+        },
+        {
+          "title": "Pokalbiai",
+          "titleRu": "Диалоги",
+          "blockCount": 13
+        },
+        {
+          "title": "Žodynas",
+          "titleRu": "Словарь",
+          "blockCount": 12
+        },
+        {
+          "title": "Gramatika",
+          "titleRu": "Грамматика",
+          "blockCount": 10
+        },
+        {
+          "title": "Užduotys",
+          "titleRu": "Упражнения",
+          "blockCount": 28
+        },
+        {
+          "title": "Klausymas",
+          "titleRu": "Аудирование",
+          "blockCount": 14
+        },
+        {
+          "title": "Skaitymas",
+          "titleRu": "Чтение",
+          "blockCount": 8
+        }
+      ]
     },
     {
       "id": "nd-07",

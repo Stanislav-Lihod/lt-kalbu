@@ -11,13 +11,16 @@ interface MatchDraft {
 
 const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
 
+const acceptedOptions = (right: string | string[]): string[] =>
+  Array.isArray(right) ? right : [right];
+
 export function MatchView({ block }: { block: MatchBlock }) {
   const t = useT();
   const setResult = useProgress((s) => s.setResult);
   const clearResult = useProgress((s) => s.clearResult);
   const pairs = block.params.pairs;
   const options = useMemo(
-    () => block.params.options ?? pairs.map((pair) => pair.right),
+    () => block.params.options ?? pairs.flatMap((pair) => acceptedOptions(pair.right)),
     [block, pairs],
   );
   const restored = useRestoredDraft<MatchDraft>(block.id, pairs.length);
@@ -28,14 +31,18 @@ export function MatchView({ block }: { block: MatchBlock }) {
   const [checked, setChecked] = useState(restored?.checked ?? false);
   useDraftSaver(block.id, pairs.length, { values, checked });
 
+  const reusable = pairs.some((pair) => Array.isArray(pair.right));
+
   const score = pairs.reduce((sum, pair, index) => {
     const value = values[index];
     const option = value === null || value === undefined ? null : options[value];
-    return sum + (option === pair.right ? 1 : 0);
+    return sum + (option != null && acceptedOptions(pair.right).includes(option) ? 1 : 0);
   }, 0);
 
   const take = (optionIndex: number) => {
-    setValues((current) => current.map((value) => (value === optionIndex ? null : value)));
+    if (!reusable) {
+      setValues((current) => current.map((value) => (value === optionIndex ? null : value)));
+    }
     if (selected === null) return;
     setValues((current) => {
       const next = [...current];
@@ -60,8 +67,10 @@ export function MatchView({ block }: { block: MatchBlock }) {
             const optionIndex = values[index];
             const option =
               optionIndex === null || optionIndex === undefined ? null : options[optionIndex];
-            const correct = checked && option === pair.right;
-            const wrong = checked && option !== null && option !== pair.right;
+            const correct =
+              checked && option != null && acceptedOptions(pair.right).includes(option);
+            const wrong =
+              checked && option != null && !acceptedOptions(pair.right).includes(option);
             return (
               <button
                 key={`${pair.left}-${index}`}
@@ -119,7 +128,7 @@ export function MatchView({ block }: { block: MatchBlock }) {
           onClick={() => {
             setValues(
               pairs.map((pair) => {
-                const index = options.indexOf(pair.right);
+                const index = options.indexOf(acceptedOptions(pair.right)[0] ?? '');
                 return index >= 0 ? index : null;
               }),
             );

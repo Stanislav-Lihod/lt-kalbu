@@ -1,0 +1,2486 @@
+{
+  "id": "nd-06",
+  "title": "Eikite tiesiai!",
+  "subtitle": "Идите прямо!",
+  "support": "onDemand",
+  "chapters": [
+    {
+      "title": "Eikite tiesiai!",
+      "titleRu": "Идите прямо!",
+      "blocks": [
+        {
+          "kind": "banner",
+          "title": "Eikite tiesiai!",
+          "params": {
+            "variant": "cover",
+            "text": "Eikite tiesiai!",
+            "color": "#006a44",
+            "number": 6
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Обложка главы",
+          "params": {
+            "file": {
+              "path": "/book/media/06-cover.webp",
+              "mime": "image/webp",
+              "width": 1400,
+              "height": 1223
+            },
+            "alt": "Обложка шестой главы «Eikite tiesiai!»"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "Mokysimės",
+          "params": {
+            "text": "<p class=\"book-eyebrow\">Šeštas skyrius</p><h2 class=\"book-lead\">Mokysimės</h2><ul class=\"book-goals\"><li>paklausti kelio ir nusakyti jį;</li><li>paklausti laiko ir pasakyti laiką;</li><li>susitarti susitikti konkrečiu laiku;</li><li>užsisakyti ir nusipirkti bilietus, iškviesti taksi;</li><li>patarti, kaip važiuoti;</li><li>papasakoti apie savo dieną ir paklausti kito.</li></ul><p class=\"book-source\">© V. Stumbrienė, A. Kaškelevičienė, VU leidykla, 2020 · только для личного использования</p>",
+            "ru": "<p><strong>Чему научимся</strong></p><ul><li>спрашивать дорогу и объяснять её;</li><li>спрашивать время и называть его;</li><li>договариваться о встрече в конкретное время;</li><li>заказывать и покупать билеты, вызывать такси;</li><li>советовать, как ехать;</li><li>рассказывать о своём дне и спрашивать другого.</li></ul>"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Pokalbiai",
+      "titleRu": "Диалоги",
+      "blocks": [
+        {
+          "kind": "banner",
+          "title": "Pokalbiai",
+          "params": {
+            "variant": "chapter",
+            "text": "Pokalbiai",
+            "color": "#006a44",
+            "icon": "messages-square"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "Pokalbiai",
+          "params": {
+            "text": "<p class=\"book-note\">Paklausykite pokalbių ir skaitykite tekstą. Vertimą įjunkite mygtuku <strong>RU</strong>.</p>",
+            "ru": "<p>Прослушайте диалоги и читайте текст. Перевод включается кнопкой <strong>RU</strong>.</p>"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 1",
+          "params": {
+            "number": 1,
+            "lines": [
+              {
+                "speaker": "Praeivis",
+                "lt": "Atsiprašau, kur yra universitetas?",
+                "ru": "Извините, где находится университет?"
+              },
+              {
+                "speaker": "Praeivė",
+                "lt": "Eikite tiesiai Trakų gatve, o po to taip pat tiesiai Dominikonų gatve. Už kirpyklos pasukite į kairę. Tada vėl eikite tiesiai Universiteto gatve. Kairėje pamatysite gražų baltą pastatą. Tai – Prezidentūra. Dešinėje – universitetas.",
+                "ru": "Идите прямо по улице Траку, а потом так же прямо по улице Доминикону. За парикмахерской поверните налево. Затем снова идите прямо по улице Университето. Слева увидите красивое белое здание. Это президентура. Справа — университет."
+              },
+              {
+                "speaker": "Praeivis",
+                "lt": "Ar toli?",
+                "ru": "Далеко?"
+              },
+              {
+                "speaker": "Praeivė",
+                "lt": "Ne, netoli.",
+                "ru": "Нет, недалеко."
+              },
+              {
+                "speaker": "Praeivis",
+                "lt": "Labai ačiū.",
+                "ru": "Большое спасибо."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 2",
+          "params": {
+            "number": 2,
+            "lines": [
+              {
+                "speaker": "Praeivis",
+                "lt": "Atsiprašau, kur yra Švedijos ambasada?",
+                "ru": "Извините, где посольство Швеции?"
+              },
+              {
+                "speaker": "Praeivė",
+                "lt": "Pereikite gatvę ir pasukite į dešinę. Po to visą laiką eikite tiesiai iki Rotušės aikštės. Ten ir bus Švedijos ambasada.",
+                "ru": "Перейдите улицу и поверните направо. Потом всё время идите прямо до Ратушной площади. Там и будет посольство Швеции."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 3",
+          "params": {
+            "number": 3,
+            "lines": [
+              {
+                "speaker": "Praeivis",
+                "lt": "Atsiprašau, kur yra Pavasario gatvė?",
+                "ru": "Извините, где улица Павасарё?"
+              },
+              {
+                "speaker": "Praeivė",
+                "lt": "Iš „Gedimino“ stotelės jums reikia važiuoti ketvirtu arba dvyliktu troleibusu iki „Mokyklos“ stotelės.",
+                "ru": "От остановки «Гедимино» вам нужно ехать четвёртым или двенадцатым троллейбусом до остановки «Мокyklos»."
+              },
+              {
+                "speaker": "Praeivis",
+                "lt": "Gal galėčiau nueiti pėsčiomis?",
+                "ru": "Может, я мог бы дойти пешком?"
+              },
+              {
+                "speaker": "Praeivė",
+                "lt": "Geriau važiuokite. Išlipkite penktoje stotelėje.",
+                "ru": "Лучше поезжайте. Выйдите на пятой остановке."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 4",
+          "params": {
+            "number": 4,
+            "lines": [
+              {
+                "speaker": "Praeivis",
+                "lt": "Prašom pasakyti, kur yra „Gedimino“ stotelė?",
+                "ru": "Скажите, пожалуйста, где остановка «Гедимино»?"
+              },
+              {
+                "speaker": "Praeivė",
+                "lt": "Pereikite gatvę ir paeikite tiesiai apie šimtą metrų. Stotelė yra šalia poliklinikos, prieš bažnyčią.",
+                "ru": "Перейдите улицу и пройдите прямо около ста метров. Остановка рядом с поликлиникой, напротив церкви."
+              },
+              {
+                "speaker": "Praeivis",
+                "lt": "Dėkui.",
+                "ru": "Спасибо."
+              },
+              {
+                "speaker": "Praeivė",
+                "lt": "Prašom.",
+                "ru": "Пожалуйста."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 5",
+          "params": {
+            "number": 5,
+            "lines": [
+              {
+                "speaker": "Keleivis",
+                "lt": "Atsiprašau, ar jūs išlipsite kitoje stotelėje?",
+                "ru": "Извините, вы выходите на следующей остановке?"
+              },
+              {
+                "speaker": "Keleivė",
+                "lt": "Ne.",
+                "ru": "Нет."
+              },
+              {
+                "speaker": "Keleivis",
+                "lt": "Gal galėtumėte praleisti?",
+                "ru": "Могли бы вы пропустить?"
+              },
+              {
+                "speaker": "Keleivė",
+                "lt": "Prašom.",
+                "ru": "Пожалуйста."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 6",
+          "params": {
+            "number": 6,
+            "lines": [
+              {
+                "speaker": "Praeivis",
+                "lt": "Gal galėtumėte pasakyti, kiek dabar valandų?",
+                "ru": "Не могли бы вы сказать, сколько сейчас времени?"
+              },
+              {
+                "speaker": "Praeivė",
+                "lt": "Lygiai pirma.",
+                "ru": "Ровно час."
+              },
+              {
+                "speaker": "Praeivis",
+                "lt": "Ačiū.",
+                "ru": "Спасибо."
+              },
+              {
+                "speaker": "Praeivė",
+                "lt": "Nėra už ką.",
+                "ru": "Не за что."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 7",
+          "params": {
+            "number": 7,
+            "lines": [
+              {
+                "speaker": "Praeivė",
+                "lt": "Gal galite pažiūrėti, kada atvažiuos penkioliktas autobusas?",
+                "ru": "Можете посмотреть, когда придёт пятнадцатый автобус?"
+              },
+              {
+                "speaker": "Praeivis",
+                "lt": "Gerai. Dabar pusė dešimtos. Penkioliktas autobusas atvažiuos be dešimt dešimtą. Po dvidešimt minučių.",
+                "ru": "Хорошо. Сейчас половина десятого. Пятнадцатый автобус придёт без десяти десять. Через двадцать минут."
+              },
+              {
+                "speaker": "Praeivė",
+                "lt": "Taip ilgai laukti...",
+                "ru": "Так долго ждать..."
+              },
+              {
+                "speaker": "Praeivis",
+                "lt": "Galite pavažiuoti tris stoteles vienuoliktu autobusu ir persėsti į šeštą troleibusą. Bus greičiau.",
+                "ru": "Можете проехать три остановки одиннадцатым автобусом и пересесть на шестой троллейбус. Будет быстрее."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 8",
+          "params": {
+            "number": 8,
+            "lines": [
+              {
+                "speaker": "Keleivis",
+                "lt": "Gal galėtumėte pasakyti, kada rytą išvyksta autobusas į Alytų?",
+                "ru": "Не могли бы вы сказать, когда утром отправляется автобус в Алитус?"
+              },
+              {
+                "speaker": "Darbuotoja",
+                "lt": "Pirmas autobusas šeštą, po to septintą valandą trisdešimt minučių ir aštuntą valandą keturiasdešimt penkios minutės.",
+                "ru": "Первый автобус в шесть, потом в семь тридцать и в восемь сорок пять."
+              },
+              {
+                "speaker": "Keleivis",
+                "lt": "Kiek laiko važiuoja į Alytų?",
+                "ru": "Сколько ехать до Алитуса?"
+              },
+              {
+                "speaker": "Darbuotoja",
+                "lt": "Dvi valandas.",
+                "ru": "Два часа."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 9",
+          "params": {
+            "number": 9,
+            "lines": [
+              {
+                "speaker": "Agnė",
+                "lt": "Tomai, gal gali padėti nusipirkti bilietą internetu?",
+                "ru": "Томас, можешь помочь купить билет через интернет?"
+              },
+              {
+                "speaker": "Tomas",
+                "lt": "Taip, Agne, žinoma! Čia reikia parašyti, iš kur važiuosi ir kur važiuosi. Dabar pasirink išvykimo datą. Ar nori ir bilieto atgal?",
+                "ru": "Да, Агне, конечно! Здесь нужно написать, откуда и куда поедешь. Теперь выбери дату отправления. Хочешь и обратный билет?"
+              },
+              {
+                "speaker": "Agnė",
+                "lt": "Taip.",
+                "ru": "Да."
+              },
+              {
+                "speaker": "Tomas",
+                "lt": "Tada pažymėk čia ir pasirink grįžimo dieną.",
+                "ru": "Тогда отметь здесь и выбери день возвращения."
+              },
+              {
+                "speaker": "Agnė",
+                "lt": "Gerai. Tada jau reikia paspausti Ieškoti kelionės?",
+                "ru": "Хорошо. Потом нужно нажать «Искать поездку»?"
+              },
+              {
+                "speaker": "Tomas",
+                "lt": "Taip. Pasirink laiką.",
+                "ru": "Да. Выбери время."
+              },
+              {
+                "speaker": "Agnė",
+                "lt": "Nemėgstu važiuoti naktį. Kaip gerai, Tomai, kad yra dieninis reisas.",
+                "ru": "Не люблю ездить ночью. Как хорошо, Томас, что есть дневной рейс."
+              },
+              {
+                "speaker": "Tomas",
+                "lt": "Dabar, Agne, reikia pasirinkti kelionės atgal laiką.",
+                "ru": "Теперь, Агне, нужно выбрать время обратной поездки."
+              },
+              {
+                "speaker": "Agnė",
+                "lt": "Tuojau pažiūrėsiu: išvažiuoju pirmadienį rytą, grįžtu šeštadienį rytą. Viskas gerai! Galima pirkti.",
+                "ru": "Сейчас посмотрю: выезжаю в понедельник утром, возвращаюсь в субботу утром. Всё в порядке! Можно покупать."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 10",
+          "params": {
+            "number": 10,
+            "lines": [
+              {
+                "speaker": "Klientas",
+                "lt": "Norėčiau išsikviesti taksi.",
+                "ru": "Я хотел бы вызвать такси."
+              },
+              {
+                "speaker": "Dispečerė",
+                "lt": "Prašom. Koks adresas?",
+                "ru": "Пожалуйста. Какой адрес?"
+              },
+              {
+                "speaker": "Klientas",
+                "lt": "Tilto gatvė aštuoni, penkioliktas butas.",
+                "ru": "Улица Тильто, восемь, квартира пятнадцать."
+              },
+              {
+                "speaker": "Dispečerė",
+                "lt": "Kur važiuosite?",
+                "ru": "Куда поедете?"
+              },
+              {
+                "speaker": "Klientas",
+                "lt": "Į oro uostą.",
+                "ru": "В аэропорт."
+              },
+              {
+                "speaker": "Dispečerė",
+                "lt": "Taksi bus po dešimt minučių. Mes paskambinsime.",
+                "ru": "Такси будет через десять минут. Мы позвоним."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 11",
+          "params": {
+            "number": 11,
+            "lines": [
+              {
+                "speaker": "Keleivis",
+                "lt": "Prašom sustoti už sankryžos.",
+                "ru": "Остановите, пожалуйста, за перекрёстком."
+              },
+              {
+                "speaker": "Vairuotojas",
+                "lt": "Atsiprašau, bet už sankryžos sustoti negaliu. Sustoti draudžiama.",
+                "ru": "Извините, но за перекрёстком я останавливаться не могу. Останавливаться запрещено."
+              },
+              {
+                "speaker": "Keleivis",
+                "lt": "Ar galite sustoti truputį toliau, prie parduotuvės?",
+                "ru": "Можете остановиться чуть дальше, у магазина?"
+              },
+              {
+                "speaker": "Vairuotojas",
+                "lt": "Taip, prašom.",
+                "ru": "Да, пожалуйста."
+              },
+              {
+                "speaker": "Aušra",
+                "lt": "Laurynai, atvažiuokite pas mus šeštadienį.",
+                "ru": "Лауринас, приезжайте к нам в субботу."
+              },
+              {
+                "speaker": "Laurynas",
+                "lt": "Mielai, Aušra! Niekada dar nematėme jūsų naujo namo. Kaip nuvažiuoti pas jus?",
+                "ru": "С удовольствием, Аушра! Мы ещё никогда не видели ваш новый дом. Как до вас доехать?"
+              },
+              {
+                "speaker": "Aušra",
+                "lt": "Važiuokite iki ligoninės. Už ligoninės yra Pušyno gatvė. Pušyno gatve važiuokite tiesiai iki miško. Tada sukite į kairę ir važiuokite mišku du kilometrus. Kai išvažiuosite iš miško, dešinėje pamatysite mūsų namą. Mūsų adresas Pušyno 3.",
+                "ru": "Езжайте до больницы. За больницей есть улица Пушино. По улице Пушино езжайте прямо до леса. Потом поверните налево и проедьте через лес два километра. Когда выедете из леса, справа увидите наш дом. Наш адрес — Пушино 3."
+              },
+              {
+                "speaker": "Laurynas",
+                "lt": "Atrodo, kad bus nesunku rasti.",
+                "ru": "Кажется, будет нетрудно найти."
+              },
+              {
+                "speaker": "Aušra",
+                "lt": "Tikrai nesunku, Laurynai!",
+                "ru": "Действительно нетрудно, Лауринас!"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Žodynas",
+      "titleRu": "Словарь",
+      "blocks": [
+        {
+          "kind": "banner",
+          "title": "Žodynas",
+          "params": {
+            "variant": "chapter",
+            "text": "Žodynas",
+            "color": "#006a44",
+            "icon": "book-a"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "Žodynas",
+          "params": {
+            "text": "<p class=\"book-note\">Transporto, krypties, laiko ir datos žodžiai. Paspaudę ant žodžio, išgirsite tarimą.</p>",
+            "ru": "<p>Лексика о транспорте, направлении, времени и датах. Нажмите на слово, чтобы услышать произношение.</p>"
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Transportas",
+          "params": {
+            "file": {
+              "path": "/book/media/06-transport.webp",
+              "mime": "image/webp",
+              "width": 1095,
+              "height": 737
+            },
+            "alt": "Иллюстрация: виды транспорта"
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Transporto veiksmažodžiai",
+          "params": {
+            "title": "Transporto veiksmažodžiai",
+            "titleTr": "Глаголы движения",
+            "rows": [
+              {
+                "lt": "važiuoti, važiuoja, važiavo",
+                "tr": "ехать"
+              },
+              {
+                "lt": "vykti, vyksta, vyko",
+                "tr": "отправляться, ехать"
+              },
+              {
+                "lt": "grįžti, grįžta, grįžo",
+                "tr": "возвращаться"
+              },
+              {
+                "lt": "keliauti, keliauja, keliavo",
+                "tr": "путешествовать"
+              },
+              {
+                "lt": "skristi, skrenda, skrido",
+                "tr": "летать"
+              },
+              {
+                "lt": "plaukti, plaukia, plaukė",
+                "tr": "плыть"
+              },
+              {
+                "lt": "vairuoti, vairuoja, vairavo (ką?)",
+                "tr": "водить"
+              },
+              {
+                "lt": "sukti, suka, suko",
+                "tr": "поворачивать"
+              },
+              {
+                "lt": "sustoti, sustoja, sustojo",
+                "tr": "останавливаться"
+              },
+              {
+                "lt": "vaikščioti, vaikščioja, vaikščiojo",
+                "tr": "ходить"
+              },
+              {
+                "lt": "eiti pasivaikščioti",
+                "tr": "идти гулять"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Transportas",
+          "params": {
+            "title": "Transportas",
+            "titleTr": "Транспорт",
+            "rows": [
+              {
+                "lt": "autobusas",
+                "tr": "автобус"
+              },
+              {
+                "lt": "automobilis, -io",
+                "tr": "автомобиль"
+              },
+              {
+                "lt": "keltas",
+                "tr": "паром"
+              },
+              {
+                "lt": "metro",
+                "tr": "метро"
+              },
+              {
+                "lt": "taksi",
+                "tr": "такси"
+              },
+              {
+                "lt": "tramvajus",
+                "tr": "трамвай"
+              },
+              {
+                "lt": "laivas",
+                "tr": "корабль"
+              },
+              {
+                "lt": "motociklas",
+                "tr": "мотоцикл"
+              },
+              {
+                "lt": "traukinys",
+                "tr": "поезд"
+              },
+              {
+                "lt": "troleibusas",
+                "tr": "троллейбус"
+              },
+              {
+                "lt": "lėktuvas",
+                "tr": "самолёт"
+              },
+              {
+                "lt": "dviratis, -io",
+                "tr": "велосипед"
+              },
+              {
+                "lt": "keleivis, -io",
+                "tr": "пассажир"
+              },
+              {
+                "lt": "kelionė",
+                "tr": "поездка, путешествие"
+              },
+              {
+                "lt": "kelias",
+                "tr": "дорога"
+              },
+              {
+                "lt": "greitkelis, -io",
+                "tr": "шоссе"
+              },
+              {
+                "lt": "takas",
+                "tr": "тропинка"
+              },
+              {
+                "lt": "dviračių takas",
+                "tr": "велодорожка"
+              },
+              {
+                "lt": "bilietas",
+                "tr": "билет"
+              },
+              {
+                "lt": "elektroninis bilietas",
+                "tr": "электронный билет"
+              },
+              {
+                "lt": "bilietas pirmyn ir atgal",
+                "tr": "билет туда и обратно"
+              },
+              {
+                "lt": "nuolaida",
+                "tr": "скидка"
+              },
+              {
+                "lt": "vieta",
+                "tr": "место"
+              },
+              {
+                "lt": "bauda",
+                "tr": "штраф"
+              },
+              {
+                "lt": "transportas",
+                "tr": "транспорт"
+              },
+              {
+                "lt": "greitis, -io",
+                "tr": "скорость"
+              },
+              {
+                "lt": "km/h kilometrai per valandą",
+                "tr": "км/ч"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Vieta ir kryptis",
+          "params": {
+            "file": {
+              "path": "/book/media/06-place.webp",
+              "mime": "image/webp",
+              "width": 840,
+              "height": 748
+            },
+            "alt": "Иллюстрация: город и предлоги места"
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Kryptis ir vieta",
+          "params": {
+            "title": "Kryptis ir vieta",
+            "titleTr": "Направление и место",
+            "rows": [
+              {
+                "lt": "arti",
+                "tr": "близко"
+              },
+              {
+                "lt": "toli",
+                "tr": "далеко"
+              },
+              {
+                "lt": "dešinė",
+                "tr": "правая сторона"
+              },
+              {
+                "lt": "kairė",
+                "tr": "левая сторона"
+              },
+              {
+                "lt": "dešinėn / į dešinę",
+                "tr": "направо"
+              },
+              {
+                "lt": "kairėn / į kairę",
+                "tr": "налево"
+              },
+              {
+                "lt": "aukštas",
+                "tr": "высокий"
+              },
+              {
+                "lt": "laiptai",
+                "tr": "лестница"
+              },
+              {
+                "lt": "liftas",
+                "tr": "лифт"
+              },
+              {
+                "lt": "kalnas",
+                "tr": "гора"
+              },
+              {
+                "lt": "lipti, lipa, lipo (kuo?)",
+                "tr": "подниматься"
+              },
+              {
+                "lt": "pakilti, pakyla, pakilo (kuo?)",
+                "tr": "подняться"
+              },
+              {
+                "lt": "nusileisti, nusileidžia, nusileido (nuo ko?)",
+                "tr": "спускаться"
+              },
+              {
+                "lt": "platus, -i",
+                "tr": "широкий"
+              },
+              {
+                "lt": "siauras, -a",
+                "tr": "узкий"
+              },
+              {
+                "lt": "ilgas, -a",
+                "tr": "длинный"
+              },
+              {
+                "lt": "trumpas, -a",
+                "tr": "короткий"
+              },
+              {
+                "lt": "patogus, -i",
+                "tr": "удобный"
+              },
+              {
+                "lt": "nepatogus, -i",
+                "tr": "неудобный"
+              },
+              {
+                "lt": "lėtas, -a",
+                "tr": "медленный"
+              },
+              {
+                "lt": "greitas, -a",
+                "tr": "быстрый"
+              },
+              {
+                "lt": "atsargus, -i",
+                "tr": "осторожный"
+              },
+              {
+                "lt": "neatsargus, -i",
+                "tr": "неосторожный"
+              },
+              {
+                "lt": "saugus, -i",
+                "tr": "безопасный"
+              },
+              {
+                "lt": "pavojingas, -a",
+                "tr": "опасный"
+              },
+              {
+                "lt": "aukštyn",
+                "tr": "вверх"
+              },
+              {
+                "lt": "žemyn",
+                "tr": "вниз"
+              },
+              {
+                "lt": "pirmyn",
+                "tr": "вперёд"
+              },
+              {
+                "lt": "atgal",
+                "tr": "назад"
+              },
+              {
+                "lt": "tiesiai",
+                "tr": "прямо"
+              },
+              {
+                "lt": "draudžiama",
+                "tr": "запрещено"
+              },
+              {
+                "lt": "galima",
+                "tr": "можно"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Laikas",
+          "params": {
+            "title": "Laikas",
+            "titleTr": "Время",
+            "rows": [
+              {
+                "lt": "laikas",
+                "tr": "время"
+              },
+              {
+                "lt": "laikrodis, -io",
+                "tr": "часы"
+              },
+              {
+                "lt": "vėlus",
+                "tr": "поздний"
+              },
+              {
+                "lt": "ankstus",
+                "tr": "ранний"
+              },
+              {
+                "lt": "lygiai",
+                "tr": "ровно"
+              },
+              {
+                "lt": "anksti",
+                "tr": "рано"
+              },
+              {
+                "lt": "vėlai",
+                "tr": "поздно"
+              },
+              {
+                "lt": "seniai",
+                "tr": "давно"
+              },
+              {
+                "lt": "para",
+                "tr": "сутки"
+              },
+              {
+                "lt": "savaitė",
+                "tr": "неделя"
+              },
+              {
+                "lt": "mėnuo",
+                "tr": "месяц"
+              },
+              {
+                "lt": "metai",
+                "tr": "год"
+              },
+              {
+                "lt": "pietūs",
+                "tr": "обед"
+              },
+              {
+                "lt": "vidurdienis, -io",
+                "tr": "полдень"
+              },
+              {
+                "lt": "vidurnaktis, -io",
+                "tr": "полночь"
+              },
+              {
+                "lt": "pradžia",
+                "tr": "начало"
+              },
+              {
+                "lt": "pabaiga",
+                "tr": "конец"
+              },
+              {
+                "lt": "vidurys",
+                "tr": "середина"
+              },
+              {
+                "lt": "minutė",
+                "tr": "минута"
+              },
+              {
+                "lt": "sekundė",
+                "tr": "секунда"
+              },
+              {
+                "lt": "valanda",
+                "tr": "час"
+              },
+              {
+                "lt": "ilgai",
+                "tr": "долго"
+              },
+              {
+                "lt": "trumpai",
+                "tr": "коротко"
+              },
+              {
+                "lt": "po to",
+                "tr": "потом"
+              },
+              {
+                "lt": "tada",
+                "tr": "тогда"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Laiko veiksmažodžiai",
+          "params": {
+            "title": "Laiko veiksmažodžiai",
+            "titleTr": "Глаголы времени и движения",
+            "rows": [
+              {
+                "lt": "pradėti, pradeda, pradėjo (ką?)",
+                "tr": "начинать"
+              },
+              {
+                "lt": "prasidėti, prasideda, prasidėjo",
+                "tr": "начинаться"
+              },
+              {
+                "lt": "baigti, baigia, baigė (ką?)",
+                "tr": "заканчивать"
+              },
+              {
+                "lt": "pasibaigti, pasibaigia, pasibaigė",
+                "tr": "заканчиваться"
+              },
+              {
+                "lt": "aplankyti, aplanko, aplankė (ką?)",
+                "tr": "посещать"
+              },
+              {
+                "lt": "grąžinti, grąžina, grąžino (ką?)",
+                "tr": "возвращать"
+              },
+              {
+                "lt": "ieškoti, ieško, ieškojo (ko?)",
+                "tr": "искать"
+              },
+              {
+                "lt": "išsikviesti, išsikviečia, išsikvietė (ką?)",
+                "tr": "вызывать"
+              },
+              {
+                "lt": "nešti, neša, nešė (ką?)",
+                "tr": "нести"
+              },
+              {
+                "lt": "pakeisti, pakeičia, pakeitė (ką?)",
+                "tr": "менять"
+              },
+              {
+                "lt": "palydėti, palydi, palydėjo (ką?)",
+                "tr": "провожать"
+              },
+              {
+                "lt": "papildyti, papildo, papildė (ką?)",
+                "tr": "пополнять"
+              },
+              {
+                "lt": "pasitikti, pasitinka, pasitiko (ką?)",
+                "tr": "встречать"
+              },
+              {
+                "lt": "patikrinti, patikrina, patikrino (ką?)",
+                "tr": "проверять"
+              },
+              {
+                "lt": "rasti, randa, rado (ką?)",
+                "tr": "находить"
+              },
+              {
+                "lt": "sumokėti, sumoka, sumokėjo (ką?)",
+                "tr": "оплачивать"
+              },
+              {
+                "lt": "užsakyti, užsako, užsakė (ką?)",
+                "tr": "заказывать"
+              },
+              {
+                "lt": "vežti, veža, vežė (ką?)",
+                "tr": "везти"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Kelintiniai skaitvardžiai",
+          "params": {
+            "title": "Kelintiniai skaitvardžiai",
+            "titleTr": "Порядковые числительные",
+            "rows": [
+              {
+                "lt": "1 – pirmas / pirma",
+                "tr": "первый / первая"
+              },
+              {
+                "lt": "2 – antras / antra",
+                "tr": "второй / вторая"
+              },
+              {
+                "lt": "3 – trečias / trečia",
+                "tr": "третий / третья"
+              },
+              {
+                "lt": "4 – ketvirtas / ketvirta",
+                "tr": "четвёртый / четвёртая"
+              },
+              {
+                "lt": "5 – penktas / penkta",
+                "tr": "пятый / пятая"
+              },
+              {
+                "lt": "6 – šeštas / šešta",
+                "tr": "шестой / шестая"
+              },
+              {
+                "lt": "7 – septintas / septinta",
+                "tr": "седьмой / седьмая"
+              },
+              {
+                "lt": "8 – aštuntas / aštunta",
+                "tr": "восьмой / восьмая"
+              },
+              {
+                "lt": "9 – devintas / devinta",
+                "tr": "девятый / девятая"
+              },
+              {
+                "lt": "10 – dešimtas / dešimta",
+                "tr": "десятый / десятая"
+              },
+              {
+                "lt": "11 – vienuoliktas / vienuolikta",
+                "tr": "одиннадцатый / одиннадцатая"
+              },
+              {
+                "lt": "12 – dvyliktas / dvylikta",
+                "tr": "двенадцатый / двенадцатая"
+              },
+              {
+                "lt": "20 – dvidešimtas / dvidešimta",
+                "tr": "двадцатый / двадцатая"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Mėnesiai",
+          "params": {
+            "title": "Mėnesiai",
+            "titleTr": "Месяцы",
+            "rows": [
+              {
+                "lt": "sausis, -io",
+                "tr": "январь"
+              },
+              {
+                "lt": "vasaris, -io",
+                "tr": "февраль"
+              },
+              {
+                "lt": "kovas",
+                "tr": "март"
+              },
+              {
+                "lt": "balandis, -io",
+                "tr": "апрель"
+              },
+              {
+                "lt": "gegužė",
+                "tr": "май"
+              },
+              {
+                "lt": "birželis, -io",
+                "tr": "июнь"
+              },
+              {
+                "lt": "liepa",
+                "tr": "июль"
+              },
+              {
+                "lt": "rugpjūtis, -io",
+                "tr": "август"
+              },
+              {
+                "lt": "rugsėjis, -o",
+                "tr": "сентябрь"
+              },
+              {
+                "lt": "spalis, -io",
+                "tr": "октябрь"
+              },
+              {
+                "lt": "lapkritis, -io",
+                "tr": "ноябрь"
+              },
+              {
+                "lt": "gruodis, -io",
+                "tr": "декабрь"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Zodiako ženklai",
+          "params": {
+            "title": "Zodiako ženklai",
+            "titleTr": "Знаки зодиака",
+            "rows": [
+              {
+                "lt": "Ožiaragis, -io",
+                "tr": "Козерог"
+              },
+              {
+                "lt": "Vandenis, -io",
+                "tr": "Водолей"
+              },
+              {
+                "lt": "Žuvys",
+                "tr": "Рыбы"
+              },
+              {
+                "lt": "Avinas",
+                "tr": "Овен"
+              },
+              {
+                "lt": "Jautis, -io",
+                "tr": "Телец"
+              },
+              {
+                "lt": "Dvyniai",
+                "tr": "Близнецы"
+              },
+              {
+                "lt": "Vėžys",
+                "tr": "Рак"
+              },
+              {
+                "lt": "Liūtas",
+                "tr": "Лев"
+              },
+              {
+                "lt": "Mergelė",
+                "tr": "Дева"
+              },
+              {
+                "lt": "Svarstyklės",
+                "tr": "Весы"
+              },
+              {
+                "lt": "Skorpionas",
+                "tr": "Скорпион"
+              },
+              {
+                "lt": "Šaulys",
+                "tr": "Стрелец"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Gramatika",
+      "titleRu": "Грамматика",
+      "blocks": [
+        {
+          "kind": "banner",
+          "title": "Gramatika",
+          "params": {
+            "variant": "chapter",
+            "text": "Gramatika",
+            "color": "#006a44",
+            "icon": "graduation-cap"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "1. Laiko raiška. Valandos",
+          "params": {
+            "text": "<p class=\"book-note\">Laiką galima pasakyti dviem būdais: oficialiai (16.00 – šešiolika valandų) ir šnekamąja kalba (ketvirta valanda).</p><table class=\"book-table\"><thead><tr><th>Laikas</th><th>Kiek dabar valandų?</th><th>Kelintą valandą?</th></tr></thead><tbody><tr><td>16.00</td><td>šešiolika valandų / ketvirta valanda</td><td>ketvirtą valandą</td></tr><tr><td>16.30</td><td>pusė penktos</td><td>pusę penktos</td></tr><tr><td>16.10</td><td>dešimt po ketvirtos</td><td>dešimt po ketvirtos</td></tr><tr><td>16.50</td><td>be dešimt penkta</td><td>be dešimt penktą</td></tr></tbody></table><ul class=\"book-examples\"><li>– Atsiprašau, kiek dabar valandų? – Dabar yra <strong>ketvirta valanda</strong>.</li><li>– Kelintą valandą susitinkame? – <strong>Pusę penktos</strong>.</li><li>Be penkių minučių trečia. Be dvidešimt minučių trečia. Penkiolika minučių po septintos.</li></ul><p class=\"book-note\">Konstrukcijos: <strong>be ko?</strong> (be dešimt penkta) ir <strong>kas? po ko?</strong> (dešimt po ketvirtos).</p>",
+            "ru": "<p><strong>Время</strong></p><p>Официально: <em>16.00 – šešiolika valandų</em>. В разговоре: <em>ketvirta valanda</em> (4 часа), <em>pusė penktos</em> (половина пятого), <em>dešimt po ketvirtos</em> (10 минут пятого), <em>be dešimt penkta</em> (без десяти пять).</p><p>Вопрос «который час?» — <em>Kiek dabar valandų?</em>, «во сколько?» — <em>Kelintą valandą?</em></p>"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "2. Laiko prielinksniai",
+          "params": {
+            "text": "<p class=\"book-note\">Laiko prielinksniai valdo du linksnius: <strong>nuo, iki, po, tarp + kilmininkas</strong>; <strong>prieš, per, apie + galininkas</strong>.</p><table class=\"book-table\"><thead><tr><th>Prielinksnis</th><th>Linksnis</th><th>Pavyzdys</th></tr></thead><tbody><tr><td>nuo … iki</td><td>K. (Gen.)</td><td>Nuo aštuntos iki dešimtos.</td></tr><tr><td>po</td><td>K. (Gen.)</td><td>Po savaitės. Po pietų.</td></tr><tr><td>tarp</td><td>K. (Gen.)</td><td>Ateisiu tarp pirmos ir antros.</td></tr><tr><td>prieš</td><td>G. (Acc.)</td><td>Prieš mėnesį. Prieš kelionę.</td></tr><tr><td>per</td><td>G. (Acc.)</td><td>Per dvidešimt minučių. Du kartus per mėnesį.</td></tr><tr><td>apie</td><td>G. (Acc.)</td><td>Apie dvi savaites.</td></tr></tbody></table><ul class=\"book-examples\"><li>– Kada dirba parduotuvė? – <strong>Nuo aštuntos iki dešimtos</strong>.</li><li>– Kada važiuosite į Klaipėdą? – <strong>Po savaitės</strong>.</li><li>– Kada atvažiavote į Lietuvą? – <strong>Prieš mėnesį</strong>.</li><li>– Per kiek laiko atvažiuojate į darbą? – <strong>Per dvidešimt minučių</strong>.</li></ul>",
+            "ru": "<p><strong>Предлоги времени</strong></p><p><em>nuo… iki</em> — с… до (род.), <em>po</em> — через (род.), <em>tarp</em> — между (род.), <em>prieš</em> — назад/до (вин.), <em>per</em> — за/через (вин.), <em>apie</em> — около (вин.).</p>"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "3. Vietos prielinksniai",
+          "params": {
+            "text": "<p class=\"book-note\">Vietos prielinksniai: <strong>ant, prie, už, tarp, vidury + kilmininkas</strong>; <strong>aplink, prieš + galininkas</strong>.</p><table class=\"book-table\"><thead><tr><th>Prielinksnis</th><th>Linksnis</th><th>Pavyzdys</th></tr></thead><tbody><tr><td>ant</td><td>K. (Gen.)</td><td>Pilis yra ant kalno.</td></tr><tr><td>prie</td><td>K. (Gen.)</td><td>Kavinė yra prie pašto.</td></tr><tr><td>už</td><td>K. (Gen.)</td><td>Ligoninė yra už kino teatro.</td></tr><tr><td>tarp</td><td>K. (Gen.)</td><td>Kino teatras yra tarp pašto ir kavinės.</td></tr><tr><td>vidury</td><td>K. (Gen.)</td><td>Vidury aikštės yra bokštas.</td></tr><tr><td>aplink</td><td>G. (Acc.)</td><td>Aplink kavinę yra daug medžių.</td></tr><tr><td>prieš</td><td>G. (Acc.)</td><td>Fontanas yra prieš muziejų.</td></tr></tbody></table>",
+            "ru": "<p><strong>Предлоги места</strong></p><p><em>ant</em> — на, <em>prie</em> — у, <em>už</em> — за, <em>tarp</em> — между, <em>vidury</em> — в середине (+ род.); <em>aplink</em> — вокруг, <em>prieš</em> — напротив (+ вин.).</p>"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "4. Krypties raiška",
+          "params": {
+            "text": "<p class=\"book-note\">Judėjimo kryptį rodo veiksmažodžio priešdėlis ir prielinksnis. Svarbu, kur link judama, o ne kur esama.</p><table class=\"book-table\"><thead><tr><th>Veiksmažodis</th><th>Klausimas</th><th>Pavyzdys</th></tr></thead><tbody><tr><td>išeina</td><td>iš ko?</td><td>Lina išeina iš namų.</td></tr><tr><td>pereina</td><td>per ką?</td><td>Lina pereina per gatvę.</td></tr><tr><td>įlipa</td><td>į ką?</td><td>Lina įlipa į autobusą.</td></tr><tr><td>pravažiuoja</td><td>pro ką?</td><td>Autobusas pravažiuoja pro paštą, banką, kavinę.</td></tr><tr><td>privažiuoja</td><td>prie ko?</td><td>Autobusas privažiuoja prie universiteto.</td></tr><tr><td>išlipa</td><td>iš ko?</td><td>Lina išlipa iš autobuso.</td></tr><tr><td>užlipa</td><td>į ką?</td><td>Lina užlipa į trečią aukštą.</td></tr><tr><td>nuvažiuoja</td><td>nuo ko?</td><td>Mašina nuvažiuoja nuo kalno.</td></tr><tr><td>užvažiavo</td><td>už ko? ant ko?</td><td>Mašina užvažiavo už namo / ant kalno.</td></tr><tr><td>vaikščioja</td><td>po ką?</td><td>Jie vaikščioja po parką.</td></tr><tr><td>apvažiuoja</td><td>aplink ką?</td><td>Berniukas apvažiuoja aplink namą.</td></tr><tr><td>užeisiu</td><td>pas ką?</td><td>Užeisiu pas Gintarą rytoj.</td></tr></tbody></table><ul class=\"book-examples\"><li>Jis įėjo <strong>pro vartus</strong>. Ji išėjo <strong>pro duris</strong>.</li><li>Lina <strong>nueina į kavinę</strong> ir vėl <strong>ateina į darbą</strong>.</li><li>Lina <strong>pareina namo</strong>.</li></ul>",
+            "ru": "<p><strong>Выражение направления</strong></p><p>Приставка глагола и предлог показывают направление: <em>iš</em> + род. (из), <em>į</em> + вин. (в), <em>per</em> + вин. (через), <em>pro</em> + вин. (мимо), <em>prie</em> + род. (к), <em>nuo</em> + род. (от), <em>po</em> + вин. (по), <em>aplink</em> + вин. (вокруг), <em>pas</em> + вин. (к кому-то).</p>"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "5. Vietos ir krypties raiška",
+          "params": {
+            "text": "<p class=\"book-note\">Skiriasi vieta (<strong>kur?</strong>) ir kryptis (<strong>kur?</strong> su judėjimu).</p><table class=\"book-table\"><thead><tr><th>Vieta (kur?)</th><th>Kryptis (kur?)</th></tr></thead><tbody><tr><td>kairėje</td><td>į kairę / kairėn</td></tr><tr><td>dešinėje</td><td>į dešinę / dešinėn</td></tr><tr><td>žemai</td><td>žemyn</td></tr><tr><td>aukštai / viršuje</td><td>aukštyn / viršun</td></tr></tbody></table><ul class=\"book-examples\"><li>Paštas yra <strong>kairėje</strong>. Sukite <strong>į kairę</strong>.</li><li>Liftas yra <strong>dešinėje</strong>. Eikite <strong>į dešinę</strong>.</li></ul>",
+            "ru": "<p><strong>Место и направление</strong></p><p><em>kairėje</em> — слева, <em>į kairę</em> — налево; <em>dešinėje</em> — справа, <em>į dešinę</em> — направо; <em>aukštai</em> — наверху, <em>aukštyn</em> — вверх.</p>"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "6. Kelio įnagininkas",
+          "params": {
+            "text": "<p class=\"book-note\">Kai sakome, kuriuo keliu eiti ar važiuoti, vartojame įnagininką: <strong>eiti, važiuoti, keliauti + kuo?</strong></p><ul class=\"book-examples\"><li>– Kaip nueiti iki pašto? – Eikite tiesiai <strong>Gedimino prospektu</strong>.</li><li>Važiuokite <strong>Pušyno gatve</strong> tiesiai iki miško.</li><li>Ėjome <strong>miško taku</strong>.</li></ul>",
+            "ru": "<p><strong>Творительный пути</strong></p><p>«Идти/ехать какой дорогой» — творительный падеж: <em>Gedimino prospektu</em>, <em>Pušyno gatve</em>.</p>"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "7. Priemonės įnagininkas",
+          "params": {
+            "text": "<p class=\"book-note\">Transporto priemonė taip pat vartojama įnagininku: <strong>kuo?</strong></p><ul class=\"book-examples\"><li>– Kaip / kuo atvažiavote į Lietuvą? – Aš atvažiavau <strong>autobusu</strong>, o mano draugas – <strong>traukiniu</strong>.</li><li>Į centrą važiuokite <strong>troleibusu</strong>.</li><li>Iš Klaipėdos į Stokholmą galima plaukti <strong>keltu</strong>.</li></ul>",
+            "ru": "<p><strong>Творительный средства</strong></p><p>«На чём?» — творительный: <em>autobusu</em>, <em>traukiniu</em>, <em>dviračiu</em>.</p>"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "8. Asmeninių įvardžių galininkas",
+          "params": {
+            "text": "<p class=\"book-note\">Galininkas atsako į klausimą <strong>ką?</strong></p><table class=\"book-table\"><thead><tr><th>V. (Nom.)</th><th>G. (Acc.)</th></tr></thead><tbody><tr><td>aš</td><td>mane</td></tr><tr><td>tu</td><td>tave</td></tr><tr><td>jis</td><td>jį</td></tr><tr><td>ji</td><td>ją</td></tr><tr><td>mes</td><td>mus</td></tr><tr><td>jūs</td><td>jus</td></tr><tr><td>jie</td><td>juos</td></tr><tr><td>jos</td><td>jas</td></tr></tbody></table><ul class=\"book-examples\"><li>– Ar tu palydėsi <strong>mane</strong>? – Taip, aš būtinai palydėsiu <strong>tave</strong>.</li><li>Ar tu matei <strong>mane</strong>? Ar eisi su <strong>mumis</strong>?</li></ul>",
+            "ru": "<p><strong>Винительный падеж местоимений</strong></p><p><em>aš → mane, tu → tave, jis → jį, ji → ją, mes → mus, jūs → jus, jie → juos, jos → jas</em>.</p>"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "9. Datos ir kelintiniai skaitvardžiai",
+          "params": {
+            "text": "<p class=\"book-note\">Data: <strong>Kokia šiandien data?</strong> – Sausio pirmoji. <strong>Kada?</strong> – Sausio pirmą.</p><table class=\"book-table\"><thead><tr><th>Mėnuo</th><th>Data (Kokia?)</th><th>Kada?</th></tr></thead><tbody><tr><td>sausis</td><td>sausio pirmoji</td><td>sausio pirmą</td></tr><tr><td>vasaris</td><td>vasario keturioliktoji</td><td>vasario keturioliktą</td></tr><tr><td>kovas</td><td>kovo dvidešimt trečioji</td><td>kovo dvidešimt trečią</td></tr><tr><td>gegužė</td><td>gegužės penktoji</td><td>gegužės penktą</td></tr><tr><td>gruodis</td><td>gruodžio dvidešimt šeštoji</td><td>gruodžio dvidešimt šeštą</td></tr></tbody></table><p class=\"book-note\">Mėnesių pavadinimai datoje vartojami kilmininku: <em>sausio, vasario, kovo, balandžio, gegužės, birželio, liepos, rugpjūčio, rugsėjo, spalio, lapkričio, gruodžio</em>.</p>",
+            "ru": "<p><strong>Даты и порядковые числительные</strong></p><p>«Какая дата?» — <em>sausio pirmoji</em> (им.), «когда?» — <em>sausio pirmą</em> (вин. жен. рода). Месяц всегда в родительном падеже.</p>"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Užduotys",
+      "titleRu": "Упражнения",
+      "blocks": [
+        {
+          "kind": "banner",
+          "title": "Užduotys",
+          "params": {
+            "variant": "chapter",
+            "text": "Užduotys",
+            "color": "#006a44",
+            "icon": "pencil"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "Užduotys",
+          "params": {
+            "text": "<p class=\"book-note\">Užduotys iš vadovėlio. Uždaras užduotis tikrina programa, o kūrybines galite palyginti su pavyzdžiu. Atsakymai – pagal oficialų VU raktą.</p>",
+            "ru": "<p>Задания из учебника. Закрытые проверяются автоматически, творческие можно сравнить с образцом. Ответы — по официальному ключу VU.</p>"
+          }
+        },
+        {
+          "kind": "findWords",
+          "title": "1. Raskite kuo daugiau žodžių",
+          "ru": {
+            "title": "1. Найдите как можно больше слов",
+            "hint": "Сетка и слова — как в учебнике. Слова ищутся по горизонтали и вертикали."
+          },
+          "params": {
+            "wordList": "keleivis, kainuoja, nuo, o, atvyko, traukinys, per, eiti, pereiti, tu, toli, po, iki, laivai, lipa, pas, kas, kasa, ta, gal, trauk, traukti, arti, kelias, ir, para, stotis, bauda, ieško, ko",
+            "taskDescription": "Suraskite kuo daugiau žodžių."
+          },
+          "generated": {
+            "size": 10,
+            "cols": 10,
+            "grid": [
+              ["K", "E", "L", "E", "I", "V", "I", "S", "P", "B"],
+              ["A", "K", "A", "I", "N", "U", "O", "J", "A", "A"],
+              ["S", "T", "I", "E", "S", "I", "A", "I", "R", "U"],
+              ["A", "T", "V", "Y", "K", "O", "U", "Ž", "A", "D"],
+              ["T", "R", "A", "U", "K", "I", "N", "Y", "S", "A"],
+              ["A", "A", "R", "P", "E", "R", "E", "I", "T", "I"],
+              ["T", "U", "T", "O", "L", "I", "P", "O", "O", "E"],
+              ["G", "K", "I", "K", "I", "N", "U", "O", "T", "Š"],
+              ["A", "T", "K", "L", "A", "I", "V", "A", "I", "K"],
+              ["L", "I", "P", "A", "S", "A", "K", "O", "S", "O"]
+            ],
+            "words": [
+              "keleivis",
+              "kainuoja",
+              "nuo",
+              "o",
+              "atvyko",
+              "traukinys",
+              "per",
+              "eiti",
+              "pereiti",
+              "tu",
+              "toli",
+              "po",
+              "iki",
+              "laivai",
+              "lipa",
+              "pas",
+              "kas",
+              "kasa",
+              "ta",
+              "gal",
+              "trauk",
+              "traukti",
+              "arti",
+              "kelias",
+              "ir",
+              "para",
+              "stotis",
+              "bauda",
+              "ieško",
+              "ko"
+            ],
+            "wordList": [
+              "keleivis",
+              "kainuoja",
+              "nuo",
+              "o",
+              "atvyko",
+              "traukinys",
+              "per",
+              "eiti",
+              "pereiti",
+              "tu",
+              "toli",
+              "po",
+              "iki",
+              "laivai",
+              "lipa",
+              "pas",
+              "kas",
+              "kasa",
+              "ta",
+              "gal",
+              "trauk",
+              "traukti",
+              "arti",
+              "kelias",
+              "ir",
+              "para",
+              "stotis",
+              "bauda",
+              "ieško",
+              "ko"
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "2. Išbraukite netinkamą žodį",
+          "ru": {
+            "title": "2. Зачеркните лишнее слово",
+            "hint": "В ключе VU: 2. pavasaris; 3. laikrodis; 4. keleivis; 5. rasti; 6. sumokėti; 7. atsargiai."
+          },
+          "params": {
+            "questions": [
+              "<p>1. Rytas, vidurdienis, para, naktis. → *para*</p><p>2. Pavasaris, vasaris, liepa, gruodis. → *pavasaris*</p><p>3. Metai, mėnuo, savaitė, laikrodis. → *laikrodis*</p><p>4. Traukinys, keleivis, laivas, lėktuvas. → *keleivis*</p><p>5. Rasti, plaukti, skristi, važiuoti. → *rasti*</p><p>6. Pasitikti, palydėti, sumokėti, nuvežti. → *sumokėti*</p><p>7. Vėlai, anksti, seniai, atsargiai. → *atsargiai*</p>"
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "3. Kas tai yra?",
+          "ru": {
+            "title": "3. Что это?",
+            "hint": "В ключе VU: 2. lėktuvas; 3. kelias; 4. vieta; 5. bilietas; 6. dviratis; 7. keleivis; 8. atgal."
+          },
+          "params": {
+            "questions": [
+              "<p>1. *laivas* plaukia į Stokholmą.</p><p>2. *lėktuvas* skrenda į Kopenhagą.</p><p>3. *kelias* iš Vilniaus į Kauną yra geras.</p><p>4. Jūsų *vieta* yra prie lango.</p><p>5. Čia yra mano *bilietas* į Helsinkį.</p><p>6. *dviratis* važiuoja taku.</p><p>7. *keleivis* lipa į autobusą.</p><p>8. Bilietas pirmyn ir *atgal*.</p>"
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "4. Įrašykite veiksmažodžius",
+          "ru": {
+            "title": "4. Вставьте глаголы",
+            "hint": "В ключе VU: 2. sustoti; 3. suka; 4. veža; 5. pasitikome; 6. turiu; 7. vaikščioti; 8. keliaujame; 9. palydėk; 10. grįžtame."
+          },
+          "params": {
+            "questions": [
+              "<p>Žodžiai: grįžtame, keliaujame, palydėk, pasitikome, plaukia, suka, sustoti, turiu, vaikščioti, veža.</p><p>1. Keltas plaukia į Helsinkį.</p><p>2. Vairuotojau, prašom *sustoti* prie pašto.</p><p>3. Mašina *suka* į dešinę.</p><p>4. Tėtis *veža* vaikus į mokyklą.</p><p>5. Vakar mes *pasitikome* svečius oro uoste.</p><p>6. Jau *turiu* bilietą į Edinburgą.</p><p>7. Kristinai patinka *vaikščioti* po senamiestį.</p><p>8. Vasarą mes dažnai *keliaujame* po Lietuvą.</p><p>9. Pauliau, jau vėlu – *palydėk* mane namo.</p><p>10. Mes *grįžtame* namo vėlai.</p>"
+            ]
+          }
+        },
+        {
+          "kind": "match",
+          "title": "5. Sujunkite būdvardžius su daiktavardžiais",
+          "ru": {
+            "title": "5. Соедините прилагательные с существительными",
+            "hint": "В ключе VU: 1 – C (пример); 2 – D; 3 – A; 4 – F; 5 – B; 6 – E."
+          },
+          "params": {
+            "pairs": [
+              {
+                "left": "didelė",
+                "right": "nuolaida"
+              },
+              {
+                "left": "greitas",
+                "right": "traukinys"
+              },
+              {
+                "left": "platus",
+                "right": "kelias"
+              },
+              {
+                "left": "atsargi",
+                "right": "vairuotoja"
+              },
+              {
+                "left": "ilga",
+                "right": "kelionė"
+              },
+              {
+                "left": "brangus",
+                "right": "bilietas"
+              }
+            ],
+            "options": [
+              "kelias",
+              "kelionė",
+              "nuolaida",
+              "traukinys",
+              "bilietas",
+              "vairuotoja"
+            ],
+            "leftTitle": "Būdvardis",
+            "rightTitle": "Daiktavardis"
+          }
+        },
+        {
+          "kind": "match",
+          "title": "6. Sujunkite pagal pavyzdį",
+          "ru": {
+            "title": "6. Соедините по образцу",
+            "hint": "В ключе VU: 1 – E (пример); 2 – F; 3 – A; 4 – B; 5 – C; 6 – D."
+          },
+          "params": {
+            "pairs": [
+              {
+                "left": "ilgas",
+                "right": "trumpas"
+              },
+              {
+                "left": "lėtas",
+                "right": "greitas"
+              },
+              {
+                "left": "pigus",
+                "right": "brangus"
+              },
+              {
+                "left": "siauras",
+                "right": "platus"
+              },
+              {
+                "left": "pavojingas",
+                "right": "saugus"
+              },
+              {
+                "left": "aukštas",
+                "right": "žemas"
+              }
+            ],
+            "options": [
+              "brangus",
+              "platus",
+              "saugus",
+              "žemas",
+              "trumpas",
+              "greitas"
+            ],
+            "leftTitle": "Būdvardis",
+            "rightTitle": "Priešingos reikšmės būdvardis"
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "7. Parašykite, koks tai yra mėnuo",
+          "ru": {
+            "title": "7. Напишите, какой это месяц",
+            "hint": "В ключе VU: 2. Rugpjūtis; 3. Rugsėjis; 4. Birželis; 5. Rugpjūtis; 6. Sausis; 7. Balandis."
+          },
+          "params": {
+            "questions": [
+              "<p>1. Mėnuo po vasario mėnesio. Kovas.</p><p>2. Mėnuo po liepos mėnesio. *Rugpjūtis*.</p><p>3. Mėnuo prieš spalio mėnesį. *Rugsėjis*.</p><p>4. Mėnuo tarp gegužės ir liepos mėnesių. *Birželis*.</p><p>5. Mėnuo prieš rugsėjo mėnesį. *Rugpjūtis*.</p><p>6. Mėnuo po gruodžio mėnesio. *Sausis*.</p><p>7. Mėnuo tarp kovo ir gegužės mėnesių. *Balandis*.</p>"
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "8. Įrašykite tinkamą žodį",
+          "ru": {
+            "title": "8. Вставьте подходящее слово",
+            "hint": "В ключе VU: 2. greitai; greičiau; greičiausiai; 3. greiti; 4. greita; 5. greitos."
+          },
+          "params": {
+            "questions": [
+              "<p>Žodžiai: greita, greitas, greitai, greiti, greitos, greičiau, greičiausiai.</p><p>1. Šis automobilis yra labai greitas.</p><p>2. Mano draugas vaikščioja *greitai*, bet mano brolis vaikščioja *greičiau* negu mano draugas, o aš vaikščioju *greičiausiai* iš visų.</p><p>3. Ar troleibusai yra *greiti*?</p><p>4. Noriu pirkti šią mašiną. Ar ji yra *greita*?</p><p>5. Studentės yra labai *greitos* – jos ateina iš bendrabučio į universitetą per 10 minučių.</p>"
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "9. Parašykite tinkamą formą",
+          "ru": {
+            "title": "9. Вставьте нужную форму",
+            "hint": "В ключе VU: 2. troleibusu; 3. lėktuvu; traukiniu; 4. dviračiais; motociklais; 5. automobiliais; 6. keltu."
+          },
+          "params": {
+            "questions": [
+              "<p>1. Aš einu į darbą pėsčiomis, o mano brolis važiuoja autobusu (autobusas).</p><p>2. Į centrą važiuokite *troleibusu* (troleibusas).</p><p>3. Mano mama bijo skristi *lėktuvu* (lėktuvas). Jai labiausiai patinka važiuoti *traukiniu* (traukinys).</p><p>4. Nedaug žmonių važiuoja į darbą *dviračiais* (dviračiai) arba *motociklais* (motociklai).</p><p>5. Daug studentų važiuoja į paskaitas *automobiliais* (automobiliai).</p><p>6. Iš Klaipėdos į Stokholmą galima plaukti *keltu* (keltas).</p>"
+            ]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Kas kur yra?",
+          "params": {
+            "file": {
+              "path": "/book/media/06-map.webp",
+              "mime": "image/webp",
+              "width": 1012,
+              "height": 865
+            },
+            "alt": "Иллюстрация: карта города"
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "10. Parašykite, kas kur yra",
+          "ru": {
+            "title": "10. Напишите, что где находится",
+            "hint": "В ключе VU этого задания нет — это творческое задание. Используйте предлоги места из грамматики."
+          },
+          "params": {
+            "task": "<p>Pažiūrėkite į paveikslėlį. Parašykite, kas kur yra. Pavartokite prielinksnius: <strong>ant, prie, prieš, tarp, už, vidury</strong>.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": ["Jūsų sakiniai"],
+            "sample": [
+              "Parko viduryje yra fontanas. Prie parko yra bankas, o prieš banką – paštas. Už parko yra mokykla. Tarp mokyklos ir parko yra siaura gatvė. Ant kalno stovi pilis. Prie pilies yra senas bokštas."
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "11. Įrašykite tinkamą veiksmažodį",
+          "ru": {
+            "title": "11. Вставьте подходящий глагол",
+            "hint": "В ключе VU: 2. įlipkite; 3. išeinu; 4. pareisime; 5. Pereikite; 6. paeikite; 7. Išlipkite; 8. Ateikite; 9. nulipsite; 10. nueik."
+          },
+          "params": {
+            "questions": [
+              "<p>Žodžiai: ateikite, pereikite, pareisime, nulipsite, nueik, išlipkite, įlipkite, užlipkite, išeinu, paeikite.</p><p>1. Jeigu norite pamatyti Vilniaus panoramą, užlipkite ant Gedimino kalno.</p><p>2. *Įlipkite* į penktą troleibusą ir važiuokite iki turgaus.</p><p>3. Iš namų visada *išeinu* aštuntą valandą.</p><p>4. Namo *pareisime* ketvirtą valandą.</p><p>5. *Pereikite* per gatvę ir pasukite į kairę.</p><p>6. Truputį *paeikite* ir dešinėje pamatysite paštą.</p><p>7. *Išlipkite* iš autobuso ir eikite tiesiai.</p><p>8. *Ateikite* rytoj pas mane!</p><p>9. Kai *nulipsite* nuo kalno, pamatysite mano automobilį.</p><p>10. Reikia duonos. Andriau, *nueik* į parduotuvę!</p>"
+            ]
+          }
+        },
+        {
+          "kind": "match",
+          "title": "12. Sujunkite sakinių dalis",
+          "ru": {
+            "title": "12. Соедините части предложений",
+            "hint": "В ключе VU: 1 – B (пример); 2 – H; 3 – F; 4 – A; 5 – C; 6 – D; 7 – E; 8 – G."
+          },
+          "params": {
+            "pairs": [
+              {
+                "left": "Andriau, kada pareisi",
+                "right": "namo?"
+              },
+              {
+                "left": "Iš namų",
+                "right": "išeinu anksti."
+              },
+              {
+                "left": "Čia reikia pereiti",
+                "right": "per gatvę."
+              },
+              {
+                "left": "Mašina užvažiavo",
+                "right": "ant kalno."
+              },
+              {
+                "left": "Vyras įėjo",
+                "right": "į banką."
+              },
+              {
+                "left": "Mašina apvažiavo",
+                "right": "aplink namą."
+              },
+              {
+                "left": "Pravažiavome",
+                "right": "pro paštą."
+              },
+              {
+                "left": "Privažiavome",
+                "right": "prie tilto."
+              }
+            ],
+            "options": [
+              "ant kalno.",
+              "namo?",
+              "į banką.",
+              "aplink namą.",
+              "pro paštą.",
+              "per gatvę.",
+              "prie tilto.",
+              "išeinu anksti."
+            ],
+            "leftTitle": "Sakinio pradžia",
+            "rightTitle": "Sakinio pabaiga"
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "13. Įrašykite tinkamą veiksmažodžio su priešdėliu formą",
+          "ru": {
+            "title": "13. Вставьте форму глагола с приставкой",
+            "hint": "В ключе VU: 2. sueina / suėjo / sueis; 3. nueik; 4. paeikite; 5. prieisite; 6. išeinu; 7. Ateik; 8. apėjo; 1. užlipome; 2. išlipti; 3. Užlipome; 4. sulipo; 1. atvažiuojate; 2. išvažiuojate; 3. parvažiuosi; 4. užvažiuoti; 5. apvažiuoti; 6. užvažiuoti; 1. išvyksta / išvyks; 2. atvyko / išvyko; 3. atvyks / išvyks; 4. nuvykti / atvykti / išvykti."
+          },
+          "params": {
+            "questions": [
+              "<p><strong>eiti, eina, ėjo</strong></p><p>1. Aš pareinu namo septintą valandą. 2. Visi studentai *sueina* į auditoriją. 3. Būk geras, *nueik* į parduotuvę. 4. Truputį *paeikite* tiesiai, po to pasukite į kairę. 5. Kai *prieisite* prie parduotuvės, pamatysite mano namą. 6. Iš namų *išeinu* pusę aštuntos. 7. *Ateik* pas mane rytoj vakare, išgersime kavos, pakalbėsime. 8. Berniukas *apėjo* aplink dėdės mašiną tris kartus.</p><p><strong>lipti, lipa, lipo</strong></p><p>1. Mes *užlipome* į antrą aukštą. 2. Kitoje stotelėje mums reikia *išlipti*. 3. *Užlipome* ant kalno ir pamatėme ežerą. 4. Ar visi keleiviai jau *sulipo* į autobusą?</p><p><strong>važiuoti, važiuoja, važiavo</strong></p><p>1. Ar jūs *atvažiuojate* iš Rusijos? 2. Kada jūs *išvažiuojate* iš Lietuvos? 3. Kada tu *parvažiuosi* namo? 4. Čia nėra automobilių stovėjimo aikštelės, reikia *užvažiuoti* už namo. 5. Remontuoja tiltą, reikia *apvažiuoti* aplink. 6. Buvo labai slidu, troleibusai negalėjo *užvažiuoti* ant kalno.</p><p><strong>vykti, vyksta, vyko</strong></p><p>1. Dėmesio! Po penkių minučių *išvyksta* traukinys į Klaipėdą. 2. Traukinys iš Kauno į Klaipėdą *atvyko* prieš valandą. 3. Autobusas į Vilnių *atvyks* po valandos. 4. Ar tu nori *nuvykti* į Paryžių?</p>"
+            ]
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "14. Pabaikite sakinius",
+          "ru": {
+            "title": "14. Закончите предложения",
+            "hint": "В ключе VU этого задания нет — возможны разные варианты. Образец показывает типичные ответы."
+          },
+          "params": {
+            "task": "<p>Pabaikite sakinius.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": [
+              "2. Kada parvažiuosi … ?",
+              "3. Ar Monikos brolis išvažiavo … ?",
+              "4. Ateik … .",
+              "5. Mašina pervažiavo … .",
+              "6. Lygiai devintą jis privažiavo … .",
+              "7. Vakar turėjome laiko ir apėjome … .",
+              "8. Jei nori susitikti su Petru, užeik … .",
+              "9. Tėvas įėjo … ."
+            ],
+            "sample": [
+              "2. Kada parvažiuosi namo?",
+              "3. Ar Monikos brolis išvažiavo į Angliją?",
+              "4. Ateik pas mane vakare.",
+              "5. Mašina pervažiavo per tiltą.",
+              "6. Lygiai devintą jis privažiavo prie stoties.",
+              "7. Vakar turėjome laiko ir apėjome aplink ežerą.",
+              "8. Jei nori susitikti su Petru, užeik į kavinę.",
+              "9. Tėvas įėjo į kambarį."
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "15. Parašykite, kelintas",
+          "ru": {
+            "title": "15. Напишите порядковое числительное",
+            "hint": "В ключе VU: aštunta; penkioliktas; dvidešimt septintas; trečias; devintas; aštuoniasdešimt ketvirta; dvyliktas."
+          },
+          "params": {
+            "questions": [
+              "<p>dvidešimt pirma (21) diena</p><p>*aštunta* (8) savaitė</p><p>*penkioliktas* (15) namas</p><p>*dvidešimt septintas* (27) butas</p><p>*trečias* (3) aukštas</p><p>*devintas* (9) kabinetas</p><p>*aštuoniasdešimt ketvirta* (84) auditorija</p><p>*dvyliktas* (12) kambarys</p>"
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "16. Parašykite tinkamą formą",
+          "ru": {
+            "title": "16. Вставьте нужную форму",
+            "hint": "В ключе VU: 2. metų; 3. valandos; 4. savaitę; 5. dvi dienas; 6. mėnesį; dviejų mėnesių; 7. dieną; tris savaites; 8. koncertą; 9. pertrauką; 10. darbo; 11. pietų; 12. egzaminų."
+          },
+          "params": {
+            "questions": [
+              "<p>1. Per pietus (pietūs) linksmai kalbėjome.</p><p>2. Po *metų* (metai) studijuosime universitete.</p><p>3. Po *valandos* (valanda) būsiu namie.</p><p>4. Per *savaitę* (savaitė) viską padarysiu.</p><p>5. Per *dvi dienas* (dvi dienos) daug pamatėme.</p><p>6. Per *mėnesį* (mėnuo) išmokau truputį kalbėti lietuviškai, o po *dviejų mėnesių* (du mėnesiai) kalbėsiu daug geriau.</p><p>7. Per *dieną* (diena) viską padariau, o jis per *tris savaites* (trys savaitės) nieko nepadarė.</p><p>8. Prieš *koncertą* (koncertas) užeisiu pas tave.</p><p>9. Per *pertrauką* (pertrauka) neturėjau laiko pavalgyti.</p><p>10. Po *darbo* (darbas) buvau alkanas kaip vilkas.</p><p>11. Po *pietų* (pietūs) važiuosime į parką.</p><p>12. Po *egzaminų* (egzaminai) bus atostogos.</p>"
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "17. Įrašykite prielinksnius",
+          "ru": {
+            "title": "17. Вставьте предлоги",
+            "hint": "В ключе VU: 2. Nuo; 3. po; 4. Po; 5. per; per; 6. Nuo; iki; 7. po; 8. po; 9. iki / po; 10. Prieš; 11. Prieš; 12. nuo, iki."
+          },
+          "params": {
+            "questions": [
+              "<p>Prielinksniai: iki, nuo, per, po, prieš.</p><p>1. Po metų ji baigs universitetą.</p><p>2. *Nuo* mėnesio aš išvažiuoju.</p><p>3. Baigsiu darbą *po* pietus.</p><p>4. *Po* koncerto važiuoju pas draugus.</p><p>5. Knygą perskaičiau *per* mėnesį, o tu – *per* šešias dienas.</p><p>6. *Nuo* pirmadienio *iki* trečiadienio buvau Palangoje.</p><p>7. Nežinau, kur būsiu *po* dešimt metų.</p><p>8. Būsiu namie *po* savaitės.</p><p>9. Susitinkame *iki / po* pietų.</p><p>10. *Prieš* savaitę ji dar buvo Lietuvoje.</p><p>11. *Prieš* metus mes susipažinome Vilniuje.</p><p>12. Parduotuvė dirba *nuo* ryto *iki* vakaro.</p>"
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "18. Parašykite tinkamą formą",
+          "ru": {
+            "title": "18. Вставьте нужную форму",
+            "hint": "В ключе VU: 2. ketvirtadienio; 3. vasario; gegužės; 4. pusės valandos; 5. penkių minučių; 6. dvi valandas; 7. pusę valandos; 8. keturių paskaitų; 9. mėnesį; 10. dvi savaites; 11. dviejų valandų; 12. du mėnesius; mėnesių; 13. vakarienės; 14. pietus; pietų; 15. koncerto; 16. metų; 17. penkiolikos minučių; 18. vidurnakčio."
+          },
+          "params": {
+            "questions": [
+              "<p>1. Studentai atvyko į Vilnių prieš tris dienas (trys dienos).</p><p>2. Jie bus Vilniuje iki *ketvirtadienio* (ketvirtadienis).</p><p>3. Nuo *vasario* (vasaris) iki *gegužės* (gegužė) Tomas dirbs Kaune.</p><p>4. Paskaita prasideda po *pusės valandos* (pusė valandos).</p><p>5. Po *penkių minučių* (penkios minutės) aš laukiu tavęs prie mokyklos.</p><p>6. Prieš *dvi valandas* (dvi valandos) aš dar nieko nežinojau.</p><p>7. Prašom baigti pratimą per *pusę valandos* (pusė valandos).</p><p>8. Po *keturių paskaitų* (keturios paskaitos) aš esu labai pavargusi.</p><p>9. Ar prieš *mėnesį* (mėnuo) tu truputį kalbėjai lietuviškai?</p><p>10. Mes susipažinome prieš *dvi savaites* (dvi savaitės).</p><p>11. Susitiksime po *dviejų valandų* (dvi valandos). Prašom nevėluoti.</p><p>12. Per *du mėnesius* (du mėnesiai) aš perskaičiau knygą, per kiek *mėnesių* (mėnesiai) tu perskaitei knygą?</p><p>13. Po *vakarienės* (vakarienė) aš eisiu pasivaikščioti.</p><p>14. Vakar susitikome prieš *pietus* (pietūs), šiandien susitinkame po *pietų* (pietūs).</p><p>15. Po *koncerto* (koncertas) eisime vakarieniauti.</p><p>16. Po *metų* (metai) studentai laisvai kalbės lietuviškai.</p><p>17. Prašom paskambinti po *penkiolikos minučių* (penkiolika minučių).</p><p>18. Grįžome po *vidurnakčio* (vidurnaktis).</p>"
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "19. Parašykite tinkamą formą. Skaičius rašykite žodžiais",
+          "ru": {
+            "title": "19. Напишите время словами",
+            "hint": "В ключе VU: 1. pusę aštuntos; 2. pirmą valandą; 3. septintą; septintą; 4. pusę pirmos; 5. dvyliktos; pirmos; 6. pusės penktos; 7. trečią; 8. pusę septintos."
+          },
+          "params": {
+            "questions": [
+              "<p>1. Vakar parėjau namo pusę septintos (18.30 val.), o mano brolis parėjo vėliau, *pusę aštuntos* (19.30 val.).</p><p>2. Mes visada pietaujame *pirmą valandą* (13.00 val.).</p><p>3. Koncertas prasideda *septintą* (19.00 val.), mums reikia susitikti prieš *septintą* (19.00 val.).</p><p>4. Paskaita prasideda *pusę pirmos* (12.30 val.).</p><p>5. Pietų pertrauka nuo *dvyliktos* (12.00 val.) iki *pirmos* (13.00 val.).</p><p>6. Šiandien dirbame iki *pusės penktos* (16.30 val.).</p><p>7. Susitinkame apie *trečią* (15.00 val.).</p><p>8. Vakarieniausime *pusę septintos* (18.30 val.).</p>"
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "20. Įrašykite tinkamą žodį",
+          "ru": {
+            "title": "20. Вставьте подходящее слово",
+            "hint": "В ключе VU: 2. anksti; 3. arti; 4. seniai; 5. toli; 6. ilgai."
+          },
+          "params": {
+            "questions": [
+              "<p>Žodžiai: anksti, arti, ilgai, lygiai, seniai, toli.</p><p>1. Ateisiu lygiai pirmą.</p><p>2. Rytoj į darbą išvažiuoju labai *anksti* – septintą valandą.</p><p>3. Mokykla yra *arti* – nueinu per dešimt minučių.</p><p>4. Ar buvai Estijoje? – Buvau, bet labai *seniai*. Prieš dešimt metų.</p><p>5. Mano šeima gyvena labai *toli* – Australijoje.</p><p>6. Vakar *ilgai* dirbau – iki aštuntos.</p>"
+            ]
+          }
+        },
+        {
+          "kind": "fillTable",
+          "title": "21. Parašykite pagal pavyzdį",
+          "ru": {
+            "title": "21. Напишите даты по образцу",
+            "hint": "В ключе VU: 2. sausio dvylikta; sausio dvyliktą; 3. kovo dvidešimt trečia; kovo dvidešimt trečią; 4. gruodžio dvidešimt šešta; gruodžio dvidešimt šeštą; 5. balandžio devyniolikta; balandžio devynioliktą; 6. rugpjūčio dvidešimt devinta; rugpjūčio dvidešimt devintą; 7. rugsėjo aštuoniolikta; rugsėjo aštuonioliktą; 8. vasario keturiolikta; vasario keturioliktą; 9. lapkričio dešimta; lapkričio dešimtą; 10. spalio dvidešimta; spalio dvidešimtą; 11. liepos antra; liepos antrą."
+          },
+          "params": {
+            "columns": ["Data", "Šiandien yra …", "Išvažiuoju …"],
+            "rows": [
+              ["05 05", "gegužės penkta.", "gegužės penktą."],
+              [
+                "01 12",
+                {
+                  "answers": ["sausio dvylikta."]
+                },
+                {
+                  "answers": ["sausio dvyliktą."]
+                }
+              ],
+              [
+                "03 23",
+                {
+                  "answers": ["kovo dvidešimt trečia."]
+                },
+                {
+                  "answers": ["kovo dvidešimt trečią."]
+                }
+              ],
+              [
+                "12 26",
+                {
+                  "answers": ["gruodžio dvidešimt šešta."]
+                },
+                {
+                  "answers": ["gruodžio dvidešimt šeštą."]
+                }
+              ],
+              [
+                "04 19",
+                {
+                  "answers": ["balandžio devyniolikta."]
+                },
+                {
+                  "answers": ["balandžio devynioliktą."]
+                }
+              ],
+              [
+                "08 29",
+                {
+                  "answers": ["rugpjūčio dvidešimt devinta."]
+                },
+                {
+                  "answers": ["rugpjūčio dvidešimt devintą."]
+                }
+              ],
+              [
+                "09 18",
+                {
+                  "answers": ["rugsėjo aštuoniolikta."]
+                },
+                {
+                  "answers": ["rugsėjo aštuonioliktą."]
+                }
+              ],
+              [
+                "02 14",
+                {
+                  "answers": ["vasario keturiolikta."]
+                },
+                {
+                  "answers": ["vasario keturioliktą."]
+                }
+              ],
+              [
+                "11 10",
+                {
+                  "answers": ["lapkričio dešimta."]
+                },
+                {
+                  "answers": ["lapkričio dešimtą."]
+                }
+              ],
+              [
+                "10 20",
+                {
+                  "answers": ["spalio dvidešimta."]
+                },
+                {
+                  "answers": ["spalio dvidešimtą."]
+                }
+              ],
+              [
+                "07 02",
+                {
+                  "answers": ["liepos antra."]
+                },
+                {
+                  "answers": ["liepos antrą."]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "fillTable",
+          "title": "22. Parašykite, kiek valandų ir kada susitinkame",
+          "ru": {
+            "title": "22. Напишите время по образцу",
+            "hint": "В ключе VU: pusė ketvirtos; pusę ketvirtos; dešimta valanda; dešimtą valandą; devinta valanda; devintą valandą; pusė dvyliktos; pusę dvyliktos; šešta valanda; šeštą valandą; be dešimt dešimta; be dešimt dešimtą; penkiolika po aštuntos; penkiolika po aštuntos; be penkių trečia; be penkių trečią."
+          },
+          "params": {
+            "columns": ["Laikas", "Dabar yra …", "Susitinkame …"],
+            "rows": [
+              ["13.00", "pirma valanda.", "pirmą valandą."],
+              [
+                "15.30",
+                {
+                  "answers": ["pusė ketvirtos."]
+                },
+                {
+                  "answers": ["pusę ketvirtos."]
+                }
+              ],
+              [
+                "10.00",
+                {
+                  "answers": ["dešimta valanda."]
+                },
+                {
+                  "answers": ["dešimtą valandą."]
+                }
+              ],
+              [
+                "21.00",
+                {
+                  "answers": ["devinta valanda."]
+                },
+                {
+                  "answers": ["devintą valandą."]
+                }
+              ],
+              [
+                "11.30",
+                {
+                  "answers": ["pusė dvyliktos."]
+                },
+                {
+                  "answers": ["pusę dvyliktos."]
+                }
+              ],
+              [
+                "18.00",
+                {
+                  "answers": ["šešta valanda."]
+                },
+                {
+                  "answers": ["šeštą valandą."]
+                }
+              ],
+              [
+                "9.50",
+                {
+                  "answers": ["be dešimt dešimta."]
+                },
+                {
+                  "answers": ["be dešimt dešimtą."]
+                }
+              ],
+              [
+                "8.15",
+                {
+                  "answers": ["penkiolika po aštuntos."]
+                },
+                {
+                  "answers": ["penkiolika po aštuntos."]
+                }
+              ],
+              [
+                "14.55",
+                {
+                  "answers": ["be penkių trečia."]
+                },
+                {
+                  "answers": ["be penkių trečią."]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "23. Pabaikite sakinius",
+          "ru": {
+            "title": "23. Закончите предложения",
+            "hint": "В ключе VU этого задания нет — возможны разные варианты."
+          },
+          "params": {
+            "task": "<p>Pabaikite sakinius.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": [
+              "1. Aš nežinau, kada prasideda filmas.",
+              "2. Aš nežinau, ar … .",
+              "3. Ateisiu, kai … .",
+              "4. Mes važiuosime į Kauną, jeigu … .",
+              "5. Mes nebuvome nei …, nei …, nes … .",
+              "6. Šiandien mes nesusitiksime, nes … ."
+            ],
+            "sample": [
+              "1. Aš nežinau, kada prasideda filmas.",
+              "2. Aš nežinau, ar jis ateis.",
+              "3. Ateisiu, kai baigsiu darbą.",
+              "4. Mes važiuosime į Kauną, jeigu turėsime laiko.",
+              "5. Mes nebuvome nei teatre, nei kine, nes neturėjome laiko.",
+              "6. Šiandien mes nesusitiksime, nes aš dirbu iki vėlumos."
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "24. Įrašykite tinkamą formą",
+          "ru": {
+            "title": "24. Вставьте нужную форму местоимения",
+            "hint": "В ключе VU: 1. mane; 2. mumis; juo; 3. mus; jus; 4. mūsų; jūsų; jais; 5. tavęs; jos; ją."
+          },
+          "params": {
+            "questions": [
+              "<p>1. Vakar aš mačiau tave (tu) stotelėje. – Ar tu matei *mane* (aš)?</p><p>2. Ar eisi į koncertą su *mumis* (mes)? – Atvažiavo mano brolis, aš eisiu su *juo* (jis) į teatrą.</p><p>3. Ar jūs atsimenate *mus* (mes), mes buvome jūsų mokiniai. – Aš labai gerai atsimenu *jus* (jūs).</p><p>4. Prie *mūsų* (mes) apsigyveno *jūs* (jūs) geri draugai. – Ar dažnai susitinkate su *jais* (jie)?</p><p>5. Vakar ilgai laukiau *tavęs* (tu), o tu neatėjai. – Labai atsiprašau. Ar tu atsimeni Rasą? Vakar buvo *jos* (ji) gimtadienis, su vyru ėjome pas *ją* (ji).</p>"
+            ]
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "25. Laiškas draugui",
+          "ru": {
+            "title": "25. Письмо другу",
+            "hint": "В ключе VU этого задания нет — это творческое задание."
+          },
+          "params": {
+            "task": "<p>Parašykite draugui laišką ir pakvieskite jį į gimtadienį. Parašykite, kaip iš stoties atvažiuoti į jūsų namus.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": ["Laiškas"],
+            "sample": [
+              "Sveikas, Jonai! Šeštadienį man gimtadienis, labai noriu tave pakviesti. Vakarėlis prasideda septintą valandą vakare. Kai atvažiuosi į stotį, įlipk į antrą troleibusą ir važiuok iki „Mokyklos“ stotelės. Išlipk ir eik tiesiai Gedimino gatve apie šimtą metrų. Už kavinės pasuk į kairę. Mano namas yra dešinėje, priešais parką. Iki pasimatymo! Tavo draugas Tomas."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Klausymas",
+      "titleRu": "Аудирование",
+      "blocks": [
+        {
+          "kind": "banner",
+          "title": "Klausymas",
+          "params": {
+            "variant": "chapter",
+            "text": "Klausymas",
+            "color": "#006a44",
+            "icon": "headphones"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "Klausymas",
+          "params": {
+            "text": "<p class=\"book-note\">Paklausykite oficialių VU įrašų ir atlikite užduotis. Galima sulėtinti įrašą iki 0,75×.</p>",
+            "ru": "<p>Прослушайте официальные записи VU и выполните задания. Запись можно замедлить до 0,75×.</p>"
+          }
+        },
+        {
+          "kind": "audio",
+          "title": "1. Klausymas",
+          "params": {
+            "files": [
+              {
+                "path": "/book/audio/06-klausymas-1.mp3",
+                "mime": "audio/mpeg"
+              }
+            ],
+            "playerMode": "minimal"
+          },
+          "ru": {
+            "title": "1. Прослушайте текст и отметьте на плане, что где находится.",
+            "hint": "Официальная запись VU."
+          }
+        },
+        {
+          "kind": "fillTable",
+          "title": "1. Paklausykite teksto ir pažymėkite plane, kas kur yra",
+          "ru": {
+            "title": "1. Прослушайте текст и отметьте, что где находится",
+            "hint": "В ключе VU: Jūros gatvėje: už parko – Italijos ambasada; prieš parką – bankas; prieš Italijos ambasadą – paštas. Aikštėje: bokštas; aplink bokštą – gėlynai. Teatro gatvėje: dešinėje – Istorijos muziejus; prie muziejaus – kino teatras; prieš kino teatrą – kavinė. Saulės gatvėje: kairėje – poliklinika; prie poliklinikos – vaistinė; prieš polikliniką – ligoninė; prie ligoninės – autobusų stotelė. Už bokšto: kairėje – mokykla; prie mokyklos dešinėje – maisto parduotuvė; prie parduotuvės dešinėje – turgas."
+          },
+          "params": {
+            "columns": ["Vieta", "Kas ten yra?"],
+            "rows": [
+              [
+                "Jūros gatvėje, už parko",
+                {
+                  "answers": ["Italijos ambasada"]
+                }
+              ],
+              [
+                "Jūros gatvėje, prieš parką",
+                {
+                  "answers": ["bankas"]
+                }
+              ],
+              [
+                "Prieš Italijos ambasadą",
+                {
+                  "answers": ["paštas"]
+                }
+              ],
+              [
+                "Aikštėje",
+                {
+                  "answers": ["bokštas"]
+                }
+              ],
+              [
+                "Aplink bokštą",
+                {
+                  "answers": ["gėlynai"]
+                }
+              ],
+              [
+                "Teatro gatvėje, dešinėje",
+                {
+                  "answers": ["Istorijos muziejus"]
+                }
+              ],
+              [
+                "Prie muziejaus",
+                {
+                  "answers": ["kino teatras"]
+                }
+              ],
+              [
+                "Prieš kino teatrą",
+                {
+                  "answers": ["kavinė"]
+                }
+              ],
+              [
+                "Saulės gatvėje, kairėje",
+                {
+                  "answers": ["poliklinika"]
+                }
+              ],
+              [
+                "Prie poliklinikos",
+                {
+                  "answers": ["vaistinė"]
+                }
+              ],
+              [
+                "Prieš polikliniką",
+                {
+                  "answers": ["ligoninė"]
+                }
+              ],
+              [
+                "Prie ligoninės",
+                {
+                  "answers": ["autobusų stotelė"]
+                }
+              ],
+              [
+                "Už bokšto, kairėje",
+                {
+                  "answers": ["mokykla"]
+                }
+              ],
+              [
+                "Prie mokyklos, dešinėje",
+                {
+                  "answers": ["maisto parduotuvė"]
+                }
+              ],
+              [
+                "Prie parduotuvės, dešinėje",
+                {
+                  "answers": ["turgas"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "audio",
+          "title": "2. Klausymas",
+          "params": {
+            "files": [
+              {
+                "path": "/book/audio/06-klausymas-2.mp3",
+                "mime": "audio/mpeg"
+              }
+            ],
+            "playerMode": "minimal"
+          },
+          "ru": {
+            "title": "2. Прослушайте информацию автовокзала и запишите время отправления.",
+            "hint": "Официальная запись VU."
+          }
+        },
+        {
+          "kind": "fillTable",
+          "title": "2. Paklausykite autobusų stoties informacijos ir parašykite, kada išvyksta autobusai",
+          "ru": {
+            "title": "2. Впишите время отправления автобусов",
+            "hint": "В ключе VU: 8.19 val.; 9.05 val.; 9.30 val.; 10.20 val.; 11.15 val."
+          },
+          "params": {
+            "columns": ["Autobusas", "Išvyksta"],
+            "rows": [
+              ["į Kauną", "7.50 val."],
+              [
+                "į Panevėžį",
+                {
+                  "answers": ["8.19 val."]
+                }
+              ],
+              [
+                "į Palangą",
+                {
+                  "answers": ["9.05 val."]
+                }
+              ],
+              [
+                "į Rokiškį",
+                {
+                  "answers": ["9.30 val."]
+                }
+              ],
+              [
+                "į Šiaulius",
+                {
+                  "answers": ["10.20 val."]
+                }
+              ],
+              [
+                "į Lazdijus",
+                {
+                  "answers": ["11.15 val."]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "audio",
+          "title": "3. Klausymas",
+          "params": {
+            "files": [
+              {
+                "path": "/book/audio/06-klausymas-3.mp3",
+                "mime": "audio/mpeg"
+              }
+            ],
+            "playerMode": "minimal"
+          },
+          "ru": {
+            "title": "3. Прослушайте и запишите, сколько времени.",
+            "hint": "Официальная запись VU."
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "3. Paklausykite, kiek valandų, ir parašykite",
+          "ru": {
+            "title": "3. Прослушайте и запишите время",
+            "hint": "В ключе VU: 2. 10.50; 3. 8.30; 4. 6.18; 5. 10.30; 6. 12.40. В учебнике нужно нарисовать стрелки часов."
+          },
+          "params": {
+            "task": "<p>Paklausykite įrašo ir parašykite, kiek valandų rodo laikrodis.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": ["2.", "3.", "4.", "5.", "6."],
+            "sample": ["2. 10.50", "3. 8.30", "4. 6.18", "5. 10.30", "6. 12.40"]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Kaip atvyko į darbą?",
+          "params": {
+            "file": {
+              "path": "/book/media/06-154-1.webp",
+              "mime": "image/webp",
+              "width": 1112,
+              "height": 234
+            },
+            "alt": "Иллюстрация: велосипед, машина, автобус"
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Kur gyvena Vytautas?",
+          "params": {
+            "file": {
+              "path": "/book/media/06-154-2.webp",
+              "mime": "image/webp",
+              "width": 1178,
+              "height": 303
+            },
+            "alt": "Иллюстрация: где живёт Витаутас"
+          }
+        },
+        {
+          "kind": "audio",
+          "title": "4. Klausymas",
+          "params": {
+            "files": [
+              {
+                "path": "/book/audio/06-klausymas-4.mp3",
+                "mime": "audio/mpeg"
+              }
+            ],
+            "playerMode": "minimal"
+          },
+          "ru": {
+            "title": "4. Прослушайте разговоры и выберите правильные ответы.",
+            "hint": "Официальная запись VU."
+          }
+        },
+        {
+          "kind": "match",
+          "title": "4. Pažiūrėkite į paveikslėlius ir paklausykite pokalbių",
+          "ru": {
+            "title": "4. Прослушайте разговоры и выберите правильные ответы",
+            "hint": "В ключе VU: 1 – A (dviračiu); 2 – B (prie stotelės); 3 – B (18.45)."
+          },
+          "params": {
+            "pairs": [
+              {
+                "left": "1. Kaip atvyko į darbą?",
+                "right": "dviračiu"
+              },
+              {
+                "left": "2. Kur gyvena Vytautas?",
+                "right": "prie stotelės"
+              },
+              {
+                "left": "3. Kelintą valandą susitiks draugai?",
+                "right": "18.45"
+              }
+            ],
+            "options": ["dviračiu", "prie stotelės", "18.45"],
+            "leftTitle": "Klausimas",
+            "rightTitle": "Atsakymas"
+          }
+        },
+        {
+          "kind": "audio",
+          "title": "5. Klausymas",
+          "params": {
+            "files": [
+              {
+                "path": "/book/audio/06-klausymas-5.mp3",
+                "mime": "audio/mpeg"
+              }
+            ],
+            "playerMode": "minimal"
+          },
+          "ru": {
+            "title": "5. Прослушайте песню и выучите её.",
+            "hint": "Официальная запись VU."
+          }
+        },
+        {
+          "kind": "text",
+          "title": "5. Atskrido paukšteliai",
+          "params": {
+            "text": "<div class=\"book-reading\"><p>Atskrido paukšteliai iš šiltų kraštų,<br>Čiulbėjo ulbėjo kaip mudu abu. / 2 k.</p><p>Kairėn, dešinėn,<br>Pirmyn, atgal,<br>Aukštyn, žemyn<br>Kaip mudu abu.</p><p>Sutūpė paukšteliai ant medžių šakų,<br>Čiulbėjo ulbėjo kaip mudu abu. / 2 k.</p><p>Susuko lizdelį iš šiltų pūkų,<br>Čiulbėjo ulbėjo kaip mudu abu. / 2 k.</p><p>Sudėjo kiaušelius tarp šiltų pūkų,<br>Čiulbėjo ulbėjo kaip mudu abu. / 2 k.</p></div>",
+            "ru": "<p>Песня «Прилетели птички»: прилетели птички из тёплых краёв, щебетали, как мы с тобой. Налево, направо, вперёд, назад, вверх, вниз — как мы с тобой.</p>"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Skaitymas",
+      "titleRu": "Чтение",
+      "blocks": [
+        {
+          "kind": "banner",
+          "title": "Skaitymas",
+          "params": {
+            "variant": "chapter",
+            "text": "Skaitymas",
+            "color": "#006a44",
+            "icon": "book-open"
+          }
+        },
+        {
+          "kind": "audio",
+          "title": "Skaitymas",
+          "params": {
+            "files": [
+              {
+                "path": "/book/audio/06-skaitymas-2.mp3",
+                "mime": "audio/mpeg"
+              }
+            ],
+            "playerMode": "minimal"
+          },
+          "ru": {
+            "title": "Официальная запись VU: прослушайте текст «Lietuvis Norvegijoje».",
+            "hint": "Чтение главы 6."
+          }
+        },
+        {
+          "kind": "text",
+          "title": "Mano diena",
+          "params": {
+            "text": "<p class=\"book-note\">Surašykite sakinių eilės tvarką. Pirmas sakinys – pavyzdys.</p>",
+            "ru": "<p>Расставьте предложения в правильном порядке. Первое — образец.</p>"
+          }
+        },
+        {
+          "kind": "ordering",
+          "title": "1. Surašykite sakinių eilės tvarką pagal pavyzdį",
+          "ru": {
+            "title": "1. Расставьте предложения по порядку",
+            "hint": "В ключе VU: 1 – G; 2 – L; 3 – D; 4 – O; 5 – B; 6 – H; 7 – M; 8 – C; 9 – F; 10 – P; 11 – A; 12 – E; 13 – K; 14 – J; 15 – N; 16 – R."
+          },
+          "params": {
+            "taskDescription": "<p>Mano diena. Surašykite sakinių eilės tvarką.</p>",
+            "items": [
+              "Mano diena prasideda šeštą valandą.",
+              "Pirmiausia verdu kavą: rytą turiu išgerti puoduką stiprios juodos kavos.",
+              "Ją visada geriu be cukraus.",
+              "Kai išgeriu kavos, verdu arbatos vyrui ir košės vaikams.",
+              "Košę vaikai valgo su uogiene.",
+              "Kai vyras išeina į darbą, o vaikai – į mokyklą, skubu į darbą ir aš.",
+              "Niekada nevėluoju, nes manęs laukia studentai.",
+              "Mano studentai taip pat niekada nevėluoja.",
+              "Nuo pirmos iki antros pietauju Senamiesčio kavinėje.",
+              "Po pietų sėdu prie kompiuterio ir dirbu iki vakaro.",
+              "Namo grįžtu septintą valandą.",
+              "Mano vyras grįžta vėliau negu aš.",
+              "Kai vaikai pareina iš kiemo, visi sėdame valgyti vakarienės.",
+              "Po vakarienės vyras mėgsta skaityti laikraščius, o aš kalbu su vaikais.",
+              "Vaikams reikia eiti miegoti pusę dešimtos, nes rytoj rytą anksti į mokyklą.",
+              "Vaikai jau miega, o aš dar ilgai neinu miegoti: žiūriu televizorių, rašau laiškus."
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "title": "Lietuvis Norvegijoje",
+          "params": {
+            "text": "<div class=\"book-reading\"><p>Per atostogas Jonas buvo Lietuvoje, bet paskutinę savaitę išvyko į Norvegiją. Suvenyrų parduotuvėje jis pirko dovanų draugams. Išėjo iš parduotuvės ir pasuko į kairę. Perėjo per siaurą senamiesčio gatvelę. Praėjo pro didelę raudoną bažnyčią.</p><p>Dar truputį paėjo ir suprato, kad tikrai nežino, kur yra jo viešbutis. Įėjo į mažą kavinę. Gestais ir žodžiais Jonas aiškino, ko nori, bet padavėjas nesuprato. Buvo labai malonus ir simpatiškas, labai norėjo padėti, bet negalėjo.</p><p>Jonui buvo labai liūdna. Jau buvo tamsu. Gatvės tuščios. Visi namai buvo panašūs vieni į kitus. Pamatė seną vyrą su šuniuku. Jonas priėjo prie jo ir tik kartojo viešbučio pavadinimą: „Admiral Hotel“, „Admiral Hotel“. Vyras suprato, ko Jonas ieško, ir parodė, kur eiti! Viešbutis buvo netoli.</p><p>Kai Jonas parvažiavo namo, papasakojo draugams, kaip negalėjo rasti viešbučio ir sakė: „Jeigu norite važiuoti į kitas šalis, mokykitės kalbų“.</p></div><p class=\"book-note\">Perskaitykite tekstą ir pažymėkite, kurie teiginiai teisingi, o kurie – neteisingi.</p>",
+            "ru": "<p>Йонас отдыхал в Литве, но последнюю неделю провёл в Норвегии. Он заблудился, не мог найти отель, зашёл в кафе, но официант его не понял. Поздно вечером старик с собачкой понял название отеля и показал дорогу. Дома Йонас сказал друзьям: «Если хотите ездить в другие страны, учите языки».</p>"
+          }
+        },
+        {
+          "kind": "trueFalse",
+          "title": "2. Perskaitykite ir pažymėkite, kurie teiginiai teisingi, o kurie – neteisingi",
+          "ru": {
+            "title": "2. Отметьте верные и неверные утверждения",
+            "hint": "В ключе VU верны 4 и 6; неверны 2, 3 и 5. Утверждение 1 — пример (верно)."
+          },
+          "params": {
+            "trueLabel": "Teisingas",
+            "falseLabel": "Neteisingas",
+            "statements": [
+              {
+                "text": "1. Jonas per atostogas buvo užsienyje.",
+                "correct": true
+              },
+              {
+                "text": "2. Jonas buvo bažnyčioje.",
+                "correct": false
+              },
+              {
+                "text": "3. Padavėjas neturėjo laiko kalbėti su Jonu.",
+                "correct": false
+              },
+              {
+                "text": "4. Jonui buvo nemalonu naktį vaikščioti po miestą.",
+                "correct": true
+              },
+              {
+                "text": "5. Senas vyras suprato lietuviškai.",
+                "correct": false
+              },
+              {
+                "text": "6. Iki viešbučio reikėjo truputį paeiti.",
+                "correct": true
+              }
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "title": "3. Skelbimas ir laiškas",
+          "params": {
+            "text": "<p class=\"book-note\">Perskaitykite skelbimą ir laišką. Įrašykite praleistus žodžius.</p><div class=\"book-reading\"><p><strong>DĖMESIO!</strong> Mieli studentai! Rytoj, spalio 7 dieną, kviečiame į ekskursiją. Važiuosime į Anykščius. Susitinkame 8 valandą prie bendrabučio arba 8.15 val. Teatro aikštėje prie universiteto.</p><p>Anykščiai – tai nedidelis Aukštaitijos miestas. Aplink Anykščius puikūs miškai. Galėsite nueiti į garsių lietuvių rašytojų muziejus, aplankyti originalų Arklio muziejų. Pasiimkite ko nors pavalgyti, nes pietausime tik apie 15 valandą kavinėje. Namo grįšime vakare, apie 19–20 val. Iki pasimatymo! Studentų klubas „Turistas“, Vilnius.</p></div>",
+            "ru": "<p>Прочитайте объявление об экскурсии в Аникщяй и письмо Артураса. В письме нужно вставить пропущенные слова.</p>"
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "3. Įrašykite praleistus žodžius",
+          "ru": {
+            "title": "3. Впишите пропущенные слова",
+            "hint": "В официальном ключе VU ответов к этому письму нет. Образец заполнен по тексту объявления."
+          },
+          "params": {
+            "task": "<div class=\"book-reading\"><p>Sveikas, Jonai,</p><p>Kaip Tau sekasi? Aš gyvenu gerai. Kavinėje, parduotuvėje jau kalbu lietuviškai. Kalbu, o pardavėjai ir padavėjai supranta. Valio! Aš laimingas.</p><p>Neseniai, ....................... mėnesį buvau ........................ . Išvažiavome anksti, apie ....................... valandą. Autobusas atvažiavo prie studentų ....................... . Važiavome į nedidelį Aukštaitijos ........................ . Jo pavadinimas – ........................ . Ar Tu buvai ten? Jeigu nebuvai, būtinai ....................... !</p><p>Prie Anykščių labai gražūs ........................ . Buvo puiki šilta rudens diena. Keletą valandų vaikščiojome po ....................... . Buvome rašytojų ....................... . Buvo įdomu, bet man ir mano draugams labiausiai patiko ....................... muziejus.</p><p>Ekskursijos organizatoriai siūlė pasiimti ................................ . Turėjau sumuštinių ir arbatos. Bet trečią valandą buvau alkanas kaip vilkas! ....................... ėjome į kavinę. Bulviniai blynai su grietine buvo labai skanūs. Namo grįžti planavome apie ....................... , bet grįžome tik devintą valandą.</p><p>Buvau pavargęs, bet patenkintas. Kita ekskursija bus tik pavasarį. Gal ir Tu norėsi važiuoti kartu? Kai atvažiuosi į Vilnių, kalbėsime tik lietuviškai. Laukiu laiško. Sudie! Artūras</p></div>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": ["Užpildytas laiškas"],
+            "sample": [
+              "Sveikas, Jonai,\n\nKaip Tau sekasi? Aš gyvenu gerai. Kavinėje, parduotuvėje jau kalbu lietuviškai. Kalbu, o pardavėjai ir padavėjai supranta. Valio! Aš laimingas.\n\nNeseniai, spalio mėnesį buvau Anykščiuose. Išvažiavome anksti, apie aštuntą valandą. Autobusas atvažiavo prie studentų bendrabučio. Važiavome į nedidelį Aukštaitijos miestą. Jo pavadinimas – Anykščiai. Ar Tu buvai ten? Jeigu nebuvai, būtinai nuvažiuok!\n\nPrie Anykščių labai gražūs miškai. Buvo puiki šilta rudens diena. Keletą valandų vaikščiojome po miestą. Buvome rašytojų muziejuose. Buvo įdomu, bet man ir mano draugams labiausiai patiko Arklio muziejus.\n\nEkskursijos organizatoriai siūlė pasiimti ko nors pavalgyti. Turėjau sumuštinių ir arbatos. Bet trečią valandą buvau alkanas kaip vilkas! Trečią valandą ėjome į kavinę. Bulviniai blynai su grietine buvo labai skanūs. Namo grįžti planavome apie septintą, bet grįžome tik devintą valandą.\n\nBuvau pavargęs, bet patenkintas. Kita ekskursija bus tik pavasarį. Gal ir Tu norėsi važiuoti kartu? Kai atvažiuosi į Vilnių, kalbėsime tik lietuviškai. Laukiu laiško. Sudie! Artūras"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

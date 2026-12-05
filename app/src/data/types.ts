@@ -307,10 +307,19 @@ export interface DialogueBlock extends BlockBase {
 export interface MatchBlock extends BlockBase {
   kind: 'match';
   params: {
-    pairs: { left: string; right: string }[];
+    pairs: { left: string; right: string | string[] }[];
     options?: string[];
     leftTitle?: string;
     rightTitle?: string;
+  };
+}
+
+export interface OrderingBlock extends BlockBase {
+  kind: 'ordering';
+  params: {
+    taskDescription?: string;
+    items: string[];
+    start?: number[];
   };
 }
 
@@ -377,6 +386,7 @@ export type Block =
   | FlashcardsBlock
   | DialogueBlock
   | MatchBlock
+  | OrderingBlock
   | FillTableBlock
   | TrueFalseBlock
   | OpenTaskBlock

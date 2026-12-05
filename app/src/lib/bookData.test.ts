@@ -11,6 +11,8 @@ const lesson = readData<BookLesson>('book/nd-01.json');
 const lesson2 = readData<BookLesson>('book/nd-02.json');
 const lesson3 = readData<BookLesson>('book/nd-03.json');
 const lesson4 = readData<BookLesson>('book/nd-04.json');
+const lesson5 = readData<BookLesson>('book/nd-05.json');
+const lesson6 = readData<BookLesson>('book/nd-06.json');
 
 function gapBodies(raw: string): string[] {
   return [...raw.matchAll(/\*([^*]+)\*/g)].map((match) => match[1] ?? '');
@@ -573,6 +575,185 @@ describe('data/book nd-03 and nd-04', () => {
       '04-26-row4.webp',
       '04-37.webp',
       '04-reading.webp',
+    ]) {
+      const file = new URL(`../../../data/book/media/${name}`, import.meta.url);
+      expect(existsSync(file)).toBe(true);
+      expect(statSync(file).size).toBeGreaterThan(0);
+    }
+  });
+});
+
+describe('data/book nd-05 and nd-06', () => {
+  const titles = [
+    'Prašom paragauti!',
+    'Pokalbiai',
+    'Žodynas',
+    'Gramatika',
+    'Užduotys',
+    'Klausymas',
+    'Skaitymas',
+  ];
+
+  it('в главе 5 десять диалогов, 27 упражнений и 99 слов', () => {
+    expect(lesson5.support).toBe('onDemand');
+    expect(lesson5.chapters.map((chapter) => chapter.title)).toEqual(titles);
+
+    const blocks = lesson5.chapters.flatMap((chapter) => chapter.blocks);
+    const dialogues = blocks.filter((block) => block.kind === 'dialogue');
+    expect(dialogues).toHaveLength(10);
+    for (const block of dialogues) {
+      if (block.kind !== 'dialogue') continue;
+      expect(block.params.lines.length).toBeGreaterThan(0);
+      for (const line of block.params.lines) expect(line.ru?.length ?? 0).toBeGreaterThan(0);
+      expect(block.params.audio?.path).toBe(`/book/audio/05-pokalbis-${block.params.number}.mp3`);
+      const file = new URL(`../../../data${block.params.audio?.path}`, import.meta.url);
+      expect(existsSync(file)).toBe(true);
+    }
+
+    const exercises = lesson5.chapters.find((chapter) => chapter.title === 'Užduotys');
+    const numbers = (exercises?.blocks ?? [])
+      .map((block) => Number(block.title.split('.')[0]))
+      .filter((number) => Number.isFinite(number) && number > 0);
+    expect(new Set(numbers).size).toBe(27);
+    expect((exercises?.blocks ?? []).filter((block) => block.kind === 'openTask')).toHaveLength(8);
+
+    const vocab = lesson5.chapters.find((chapter) => chapter.title === 'Žodynas');
+    const rows = (vocab?.blocks ?? [])
+      .filter((block) => block.kind === 'vocab')
+      .flatMap((block) => (block.kind === 'vocab' ? block.params.rows : []));
+    expect(rows).toHaveLength(99);
+    expect(rows.every((row) => row.lt.length > 0 && row.tr.length > 0)).toBe(true);
+
+    const findWords = blocks.find((block) => block.kind === 'findWords');
+    expect(findWords?.kind).toBe('findWords');
+    if (findWords?.kind === 'findWords') {
+      expect(findWords.generated?.size).toBe(10);
+      expect(findWords.generated?.grid).toHaveLength(10);
+      expect(findWords.generated?.words.length).toBeGreaterThan(20);
+    }
+
+    const multi = blocks.find(
+      (block) =>
+        block.kind === 'match' && block.params.pairs.some((pair) => Array.isArray(pair.right)),
+    );
+    expect(multi?.kind).toBe('match');
+
+    const listening = lesson5.chapters.find((chapter) => chapter.title === 'Klausymas');
+    const audio = (listening?.blocks ?? []).filter((block) => block.kind === 'audio');
+    expect(audio).toHaveLength(4);
+    for (const block of audio) {
+      if (block.kind !== 'audio') continue;
+      const file = block.params.files?.[0];
+      expect(file?.path).toMatch(/^\/book\/audio\/05-klausymas-\d+\.mp3$/);
+      expect(existsSync(new URL(`../../../data${file?.path}`, import.meta.url))).toBe(true);
+    }
+    const order = (listening?.blocks ?? []).find((block) => block.kind === 'ordering');
+    expect(order?.kind).toBe('ordering');
+    if (order?.kind === 'ordering') expect(order.params.items).toHaveLength(9);
+
+    for (const block of blocks) {
+      if (block.kind !== 'blanks') continue;
+      const raw = (block.params.questions ?? []).map(String).join('\n');
+      expect((raw.match(/\*/g) ?? []).length % 2).toBe(0);
+    }
+
+    const reading = lesson5.chapters.find((chapter) => chapter.title === 'Skaitymas');
+    expect((reading?.blocks ?? []).some((block) => block.kind === 'audio')).toBe(true);
+    const statements = (reading?.blocks ?? [])
+      .filter((block) => block.kind === 'trueFalse')
+      .flatMap((block) => (block.kind === 'trueFalse' ? block.params.statements : []));
+    expect(statements).toHaveLength(7);
+    expect(statements.filter((statement) => statement.correct)).toHaveLength(5);
+  });
+
+  it('в главе 6 одиннадцать диалогов, 25 упражнений и 150 слов', () => {
+    expect(lesson6.support).toBe('onDemand');
+    expect(lesson6.chapters.map((chapter) => chapter.title)).toEqual([
+      'Eikite tiesiai!',
+      ...titles.slice(1),
+    ]);
+
+    const blocks = lesson6.chapters.flatMap((chapter) => chapter.blocks);
+    const dialogues = blocks.filter((block) => block.kind === 'dialogue');
+    expect(dialogues).toHaveLength(11);
+    for (const block of dialogues) {
+      if (block.kind !== 'dialogue') continue;
+      expect(block.params.lines.length).toBeGreaterThan(0);
+      for (const line of block.params.lines) expect(line.ru?.length ?? 0).toBeGreaterThan(0);
+      expect(block.params.audio?.path).toBe(`/book/audio/06-pokalbis-${block.params.number}.mp3`);
+      expect(existsSync(new URL(`../../../data${block.params.audio?.path}`, import.meta.url))).toBe(
+        true,
+      );
+    }
+
+    const exercises = lesson6.chapters.find((chapter) => chapter.title === 'Užduotys');
+    const numbers = (exercises?.blocks ?? [])
+      .map((block) => Number(block.title.split('.')[0]))
+      .filter((number) => Number.isFinite(number) && number > 0);
+    expect(new Set(numbers).size).toBe(25);
+    expect((exercises?.blocks ?? []).filter((block) => block.kind === 'openTask')).toHaveLength(4);
+
+    const vocab = lesson6.chapters.find((chapter) => chapter.title === 'Žodynas');
+    const rows = (vocab?.blocks ?? [])
+      .filter((block) => block.kind === 'vocab')
+      .flatMap((block) => (block.kind === 'vocab' ? block.params.rows : []));
+    expect(rows).toHaveLength(150);
+    expect(rows.every((row) => row.lt.length > 0 && row.tr.length > 0)).toBe(true);
+
+    const findWords = blocks.find((block) => block.kind === 'findWords');
+    expect(findWords?.kind).toBe('findWords');
+    if (findWords?.kind === 'findWords') {
+      expect(findWords.generated?.size).toBe(10);
+      expect(findWords.generated?.words.length).toBeGreaterThan(20);
+    }
+
+    const listening = lesson6.chapters.find((chapter) => chapter.title === 'Klausymas');
+    const audio = (listening?.blocks ?? []).filter((block) => block.kind === 'audio');
+    expect(audio).toHaveLength(5);
+    for (const block of audio) {
+      if (block.kind !== 'audio') continue;
+      const file = block.params.files?.[0];
+      expect(file?.path).toMatch(/^\/book\/audio\/06-klausymas-\d+\.mp3$/);
+      expect(existsSync(new URL(`../../../data${file?.path}`, import.meta.url))).toBe(true);
+    }
+
+    const reading = lesson6.chapters.find((chapter) => chapter.title === 'Skaitymas');
+    const readingAudio = (reading?.blocks ?? []).find((block) => block.kind === 'audio');
+    expect(readingAudio?.kind).toBe('audio');
+    if (readingAudio?.kind === 'audio') {
+      expect(readingAudio.params.files?.[0]?.path).toBe('/book/audio/06-skaitymas-2.mp3');
+    }
+    const order = (reading?.blocks ?? []).find((block) => block.kind === 'ordering');
+    expect(order?.kind).toBe('ordering');
+    if (order?.kind === 'ordering') {
+      expect(order.params.items).toHaveLength(16);
+      expect(order.params.items[0]).toBe('Mano diena prasideda šeštą valandą.');
+    }
+    const statements = (reading?.blocks ?? [])
+      .filter((block) => block.kind === 'trueFalse')
+      .flatMap((block) => (block.kind === 'trueFalse' ? block.params.statements : []));
+    expect(statements).toHaveLength(6);
+    expect(statements.filter((statement) => statement.correct)).toHaveLength(3);
+
+    for (const block of blocks) {
+      if (block.kind !== 'blanks') continue;
+      const raw = (block.params.questions ?? []).map(String).join('\n');
+      expect((raw.match(/\*/g) ?? []).length % 2).toBe(0);
+    }
+
+    for (const name of [
+      '05-cover.webp',
+      '05-packaging.webp',
+      '05-colors.webp',
+      '05-26-fruit.webp',
+      '05-27-products.webp',
+      '05-sakotis.webp',
+      '06-cover.webp',
+      '06-transport.webp',
+      '06-place.webp',
+      '06-map.webp',
+      '06-154-1.webp',
+      '06-154-2.webp',
     ]) {
       const file = new URL(`../../../data/book/media/${name}`, import.meta.url);
       expect(existsSync(file)).toBe(true);

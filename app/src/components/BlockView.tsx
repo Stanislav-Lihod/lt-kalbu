@@ -11,6 +11,7 @@ import { DialogueView } from './blocks/dialogue';
 import { FillTableView } from './blocks/fillTable';
 import { MatchView } from './blocks/match';
 import { OpenTaskView } from './blocks/openTask';
+import { OrderingView } from './blocks/ordering';
 import { TrueFalseView } from './blocks/trueFalse';
 import { WordChainView } from './blocks/wordChain';
 import { FindWordsView } from './blocks/findWords';
@@ -72,6 +73,8 @@ function renderBlock(block: Block) {
       return <OpenTaskView block={block} />;
     case 'wordChain':
       return <WordChainView block={block} />;
+    case 'ordering':
+      return <OrderingView block={block} />;
     default:
       return <PlaceholderView block={block} />;
   }
