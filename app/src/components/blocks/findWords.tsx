@@ -145,7 +145,7 @@ export function FindWordsView({ block }: { block: FindWordsBlock }) {
     dragging.current = false;
     const current = selection;
     setSelection(null);
-    if (!current || current.cells.length < 2) return;
+    if (!current) return;
     const word = current.word;
     const reversed = [...word].reverse().join('');
     const match = words.find((w) => !found.includes(w) && (w === word || w === reversed));

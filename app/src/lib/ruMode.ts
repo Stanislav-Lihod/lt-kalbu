@@ -38,6 +38,7 @@ export function resolveRu(
   showRu: boolean;
   showTasks: boolean;
 } {
+  if (support === 'none') return { showRu: false, showTasks: false };
   const showRu = mode === 'always' ? true : mode === 'hide' ? false : support === 'full';
   const showTasks =
     showRu || (mode === 'auto' && (support === 'full' || support === 'instructions'));

@@ -997,7 +997,7 @@
           "title": "1. Kas suras daugiau žodžių?",
           "ru": {
             "title": "1. Найдите в сетке как можно больше слов.",
-            "hint": "В ключе VU — 28 слов."
+            "hint": "В ключе VU — 28 слов. Слово из одной буквы (o) отмечается нажатием на букву."
           },
           "params": {
             "wordList": "pirmadienis,ir,važiuoju,iš,diena,iki,ar,vakare,du,skubu,trys,ji,dabar,ne,dažnai,o,atostogauji,vėluoja,vėluojame,mes,kas,kasdien,rytoj,gerai,visada,rytas,šiandien,sekmadienis",

@@ -2112,10 +2112,11 @@ div.ex > * {
   width: 100%;
   max-width: 100%;
   margin-top: 22px;
-  padding: 3px;
+  padding: 3px 0;
   border: 1px solid var(--line);
   border-radius: 999px;
   background: var(--card);
+  overflow: hidden;
 }
 
 .section-nav__scroll {
@@ -2123,7 +2124,7 @@ div.ex > * {
   gap: 4px;
   min-width: 0;
   overflow-x: auto;
-  padding: 1px;
+  padding: 1px 8px;
   scrollbar-width: none;
 }
 

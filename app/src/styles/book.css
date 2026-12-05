@@ -593,13 +593,31 @@
   .book-card__act {
     margin-left: 60px;
   }
+}
 
+@media (max-width: 600px) {
   .book-promo {
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: 64px minmax(0, 1fr);
+    grid-template-areas:
+      'art copy'
+      'art open';
+    align-items: start;
+    gap: 10px 14px;
+  }
+
+  .book-promo__art {
+    grid-area: art;
+    width: 64px;
+    height: 64px;
+  }
+
+  .book-promo__copy {
+    grid-area: copy;
   }
 
   .book-promo__open {
-    margin-left: 82px;
+    grid-area: open;
   }
 }
 

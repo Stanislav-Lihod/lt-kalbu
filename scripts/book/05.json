@@ -1157,7 +1157,7 @@
           "title": "2. Kas suras daugiau žodžių?",
           "ru": {
             "title": "2. Кто найдёт больше слов?",
-            "hint": "Сетка и слова — как в учебнике. Слова ищутся по горизонтали и вертикали."
+            "hint": "Сетка и слова — как в учебнике. Слова ищутся по горизонтали и вертикали. Слово из одной буквы (o) отмечается нажатием на букву."
           },
           "params": {
             "wordList": "o, dėžutė, tau, taurė, ėmė, du, kas, aš, tu, ši, litas, ta, tas, pili, aliejus, gabalėlis, ko, kopūstas, liesa, liesas, su, pakelis, gaila, duona, gers, gersi, kakava, kava, aštru, aštrus, trys",

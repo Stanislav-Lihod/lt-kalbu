@@ -1,0 +1,1891 @@
+{
+  "id": "nd-08",
+  "title": "Šiandien saulėta",
+  "subtitle": "Сегодня солнечно",
+  "support": "none",
+  "chapters": [
+    {
+      "title": "Šiandien saulėta",
+      "blocks": [
+        {
+          "kind": "banner",
+          "title": "Šiandien saulėta",
+          "params": {
+            "variant": "cover",
+            "text": "Šiandien saulėta",
+            "color": "#006a44",
+            "number": 8
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Šiandien saulėta",
+          "params": {
+            "file": {
+              "path": "/book/media/08-cover.webp",
+              "mime": "image/webp",
+              "width": 1400,
+              "height": 818
+            },
+            "alt": "Viršelis: saulėta diena, vaikai ir močiutė pievoje"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "Mokysimės",
+          "params": {
+            "text": "<div class=\"book-reading\"><ul><li>pasakyti, koks oras;</li><li>nusipirkti drabužių ir avalynės;</li><li>patarti, kaip rengtis;</li><li>patarti, kas tinka;</li><li>paklausti kito nuomonės;</li><li>pasakyti komplimentą ir atsakyti.</li></ul></div>"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Pokalbiai",
+      "blocks": [
+        {
+          "kind": "banner",
+          "title": "Pokalbiai",
+          "params": {
+            "variant": "chapter",
+            "text": "Pokalbiai",
+            "color": "#006a44",
+            "icon": "messages-square"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "Pokalbiai",
+          "params": {
+            "text": "<p class=\"book-note\">Paklausykite aštuonių pokalbių ir skaitykite dialogus.</p>"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 1",
+          "params": {
+            "number": 1,
+            "lines": [
+              {
+                "speaker": "Giedrius",
+                "lt": "Ar šiandien šalta, Audra?"
+              },
+              {
+                "speaker": "Audra",
+                "lt": "Dabar ne, tik du laipsniai šalčio, nėra vėjo, sausa. Bet girdėjau orų prognozę: po pietų bus šalta, pūs stiprus šiaurės vėjas."
+              },
+              {
+                "speaker": "Giedrius",
+                "lt": "Gerai, kad paklausiau. Reikia apsirengti šilčiau."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 2",
+          "params": {
+            "number": 2,
+            "lines": [
+              {
+                "speaker": "Gintaras",
+                "lt": "Į darbą važiavau visą valandą. Slidu ir rūkas. Labai pavojinga."
+              },
+              {
+                "speaker": "Danguolė",
+                "lt": "Keista. Kaune šiandien rytą švietė saulė."
+              },
+              {
+                "speaker": "Gintaras",
+                "lt": "Tik šimtas kilometrų, o oras toks skirtingas!"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 3",
+          "params": {
+            "number": 3,
+            "lines": [
+              {
+                "speaker": "Pardavėja",
+                "lt": "Atsiprašau. Gal galiu jums padėti?"
+              },
+              {
+                "speaker": "Pirkėjas",
+                "lt": "Labai ačiū. Gal yra didesnė tokia pilka striukė?"
+              },
+              {
+                "speaker": "Pardavėja",
+                "lt": "Kokio dydžio reikėtų?"
+              },
+              {
+                "speaker": "Pirkėjas",
+                "lt": "Keturiasdešimt antro."
+              },
+              {
+                "speaker": "Pardavėja",
+                "lt": "Labai gaila, bet neturime keturiasdešimt antro dydžio pilkos striukės. Yra puiki tamsiai mėlyna lietuviška striukė. Prašom pažiūrėti."
+              },
+              {
+                "speaker": "Pirkėjas",
+                "lt": "Tikrai puiki! Kur galiu pasimatuoti?"
+              },
+              {
+                "speaker": "Pardavėja",
+                "lt": "Prašom čia."
+              },
+              {
+                "speaker": "Pardavėja",
+                "lt": "Ar tinka?"
+              },
+              {
+                "speaker": "Pirkėjas",
+                "lt": "Taip. Norėčiau pirkti. Kiek kainuoja?"
+              },
+              {
+                "speaker": "Pardavėja",
+                "lt": "150 eurų."
+              },
+              {
+                "speaker": "Pirkėjas",
+                "lt": "Kur mokėti?"
+              },
+              {
+                "speaker": "Pardavėja",
+                "lt": "Ten – kasoje."
+              },
+              {
+                "speaker": "Pardavėja",
+                "lt": "Ačiū, kad pirkote."
+              },
+              {
+                "speaker": "Pirkėjas",
+                "lt": "Ačiū jums."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 4",
+          "params": {
+            "number": 4,
+            "lines": [
+              {
+                "speaker": "Pirkėjas",
+                "lt": "Prašom parodyti šį laikrodį."
+              },
+              {
+                "speaker": "Pardavėja",
+                "lt": "Prašom. Puikus laikrodis!"
+              },
+              {
+                "speaker": "Pirkėjas",
+                "lt": "O gal turite su odine apyranke?"
+              },
+              {
+                "speaker": "Pardavėja",
+                "lt": "Turime. Prašom pažiūrėti."
+              },
+              {
+                "speaker": "Pardavėja",
+                "lt": "Pirksite?"
+              },
+              {
+                "speaker": "Pirkėjas",
+                "lt": "Dar pagalvosiu. Ačiū."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 5",
+          "params": {
+            "number": 5,
+            "lines": [
+              {
+                "speaker": "Milda",
+                "lt": "Pažiūrėk, Aušra, ar man tinka šis megztinis?"
+              },
+              {
+                "speaker": "Aušra",
+                "lt": "Ne, tau visiškai netinka geltona spalva. Geriau pasimatuok tą violetinį."
+              },
+              {
+                "speaker": "Milda",
+                "lt": "Aš manau, kad violetinė spalva man labiau netinka negu geltona. Geriau paduok man tą juodą megztinį su aukšta apykakle. Juoda spalva visiems tinka – storiems ir ploniems, jauniems ir seniems."
+              },
+              {
+                "speaker": "Aušra",
+                "lt": "Man atrodo, Milda, kad jis tau per mažas. Pažiūrėsiu, gal yra didesnis."
+              },
+              {
+                "speaker": "Milda",
+                "lt": "Nereikia, šis megztinis man geras. Prie jo labai tiks mano gintarinė segė."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 6",
+          "params": {
+            "number": 6,
+            "lines": [
+              {
+                "speaker": "Marius",
+                "lt": "Sauliau, jeigu važiuoji prie jūros, būtinai pasiimk šiltų drabužių: vilnonį megztinį ir striukę. Pajūryje dažnai vėjuota, drėgna."
+              },
+              {
+                "speaker": "Saulius",
+                "lt": "Birželio mėnuo buvo labai šiltas. Nė karto nelijo. Gal ir liepa bus karšta."
+              },
+              {
+                "speaker": "Marius",
+                "lt": "Liepa gali būti lietinga. Nepamiršk ir skėčio!"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 7",
+          "params": {
+            "number": 7,
+            "lines": [
+              {
+                "speaker": "Giedrė",
+                "lt": "Snieguole, kaip gražiai tu atrodai!"
+              },
+              {
+                "speaker": "Snieguolė",
+                "lt": "Ačiū."
+              },
+              {
+                "speaker": "Giedrė",
+                "lt": "Tau labai tinka šis kostiumėlis. Aš seniai tokio norėjau. Kur tu jį pirkai?"
+              },
+              {
+                "speaker": "Snieguolė",
+                "lt": "Medžiagą pirkau Vilniuje, o pasiuvo mama."
+              },
+              {
+                "speaker": "Giedrė",
+                "lt": "Tavo mama siuvėja?"
+              },
+              {
+                "speaker": "Snieguolė",
+                "lt": "Ne, bet ji labai mėgsta siūti. Dažnai pasiuva sijonų, kelnių man ir mano dukteriai."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 8",
+          "params": {
+            "number": 8,
+            "lines": [
+              {
+                "speaker": "Rasa",
+                "lt": "Susitinkame rytoj prie universiteto knygyno trečią valandą. Aš vilkėsiu tamsiai mėlynu ilgu paltu, dėvėsiu skrybėlaitę. O kaip aš jus pažinsiu, pone Dainiau?"
+              },
+              {
+                "speaker": "Dainius",
+                "lt": "Aš būsiu juoda striuke, ryškiu margu šaliku, su akiniais. Manau, kad pažinsite, ponia Rasa."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Žodynas",
+      "blocks": [
+        {
+          "kind": "banner",
+          "title": "Žodynas",
+          "params": {
+            "variant": "chapter",
+            "text": "Žodynas",
+            "color": "#006a44",
+            "icon": "book-a"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "Žodynas",
+          "params": {
+            "text": "<p class=\"book-note\">Oras, drabužiai, avalynė, medžiagos ir papuošalai. Visi žodžiai – kaip vadovėlyje.</p>"
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Oras",
+          "params": {
+            "title": "Oras",
+            "titleTr": "",
+            "rows": [
+              {
+                "lt": "oras",
+                "tr": ""
+              },
+              {
+                "lt": "lyti, lyja, lijo",
+                "tr": ""
+              },
+              {
+                "lt": "lietus",
+                "tr": ""
+              },
+              {
+                "lt": "bala",
+                "tr": ""
+              },
+              {
+                "lt": "snigti, sninga, snigo",
+                "tr": ""
+              },
+              {
+                "lt": "sniegas",
+                "tr": ""
+              },
+              {
+                "lt": "pūga",
+                "tr": ""
+              },
+              {
+                "lt": "ledas",
+                "tr": ""
+              },
+              {
+                "lt": "šlapdriba",
+                "tr": ""
+              },
+              {
+                "lt": "pūsti, pučia, pūtė",
+                "tr": ""
+              },
+              {
+                "lt": "vėjas",
+                "tr": ""
+              },
+              {
+                "lt": "audra",
+                "tr": ""
+              },
+              {
+                "lt": "temperatūra",
+                "tr": ""
+              },
+              {
+                "lt": "laipsnis, -io",
+                "tr": ""
+              },
+              {
+                "lt": "šiluma (plius)",
+                "tr": ""
+              },
+              {
+                "lt": "atšilti, atšyla, atšilo",
+                "tr": ""
+              },
+              {
+                "lt": "šaltis, -io (minus)",
+                "tr": ""
+              },
+              {
+                "lt": "atšalti, atšąla, atšalo",
+                "tr": ""
+              },
+              {
+                "lt": "krituliai",
+                "tr": ""
+              },
+              {
+                "lt": "perkūnija",
+                "tr": ""
+              },
+              {
+                "lt": "griaustinis, -io",
+                "tr": ""
+              },
+              {
+                "lt": "žaibas",
+                "tr": ""
+              },
+              {
+                "lt": "šviesti, šviečia, švietė",
+                "tr": ""
+              },
+              {
+                "lt": "saulė",
+                "tr": ""
+              },
+              {
+                "lt": "pragiedruliai",
+                "tr": ""
+              },
+              {
+                "lt": "dangus",
+                "tr": ""
+              },
+              {
+                "lt": "debesis, -ies; -ų",
+                "tr": ""
+              },
+              {
+                "lt": "vaivorykštė",
+                "tr": ""
+              },
+              {
+                "lt": "rūkas",
+                "tr": ""
+              }
+            ]
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Koks oras?",
+          "params": {
+            "title": "Koks oras?",
+            "titleTr": "",
+            "rows": [
+              {
+                "lt": "bjaurus, -i",
+                "tr": ""
+              },
+              {
+                "lt": "debesuotas, -a",
+                "tr": ""
+              },
+              {
+                "lt": "drėgnas, -a",
+                "tr": ""
+              },
+              {
+                "lt": "giedras, -a",
+                "tr": ""
+              },
+              {
+                "lt": "lietingas, -a",
+                "tr": ""
+              },
+              {
+                "lt": "saulėtas, -a",
+                "tr": ""
+              },
+              {
+                "lt": "sausas, -a",
+                "tr": ""
+              },
+              {
+                "lt": "slidus, -i",
+                "tr": ""
+              },
+              {
+                "lt": "šlapias, -ia",
+                "tr": ""
+              },
+              {
+                "lt": "tirštas, -a",
+                "tr": ""
+              },
+              {
+                "lt": "vėjuotas, -a",
+                "tr": ""
+              },
+              {
+                "lt": "šiaurė",
+                "tr": ""
+              },
+              {
+                "lt": "pietūs",
+                "tr": ""
+              },
+              {
+                "lt": "rytai",
+                "tr": ""
+              },
+              {
+                "lt": "vakarai",
+                "tr": ""
+              },
+              {
+                "lt": "visur",
+                "tr": ""
+              },
+              {
+                "lt": "kai kur",
+                "tr": ""
+              }
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "title": "Patarlės apie orą ir drabužius",
+          "params": {
+            "text": "<div class=\"book-reading\"><p>Savi marškiniai arčiau kūno.</p><p>Sutinka pagal drabužį, palydi pagal protą.</p><p>Auksas ir pelenuose žiba.</p></div>"
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Drabužiai. Veiksmažodžiai",
+          "params": {
+            "title": "Drabužiai. Veiksmažodžiai",
+            "titleTr": "",
+            "rows": [
+              {
+                "lt": "dėvėti, dėvi, dėvėjo (ką? / kuo?)",
+                "tr": ""
+              },
+              {
+                "lt": "vilkėti, vilki, vilkėjo (ką? / kuo?)",
+                "tr": ""
+              },
+              {
+                "lt": "apsirengti, apsirengia, apsirengė (ką? / kuo?)",
+                "tr": ""
+              },
+              {
+                "lt": "nusirengti, nusirengia, nusirengė (ką?)",
+                "tr": ""
+              },
+              {
+                "lt": "apsiauti, apsiauna, apsiavė (ką? / kuo?)",
+                "tr": ""
+              },
+              {
+                "lt": "nusiauti, nusiauna, nusiavė (ką?)",
+                "tr": ""
+              },
+              {
+                "lt": "yra apsirengęs / yra apsirengusi (ką? / kuo?)",
+                "tr": ""
+              },
+              {
+                "lt": "pasimatuoti, pasimatuoja, pasimatavo (ką?)",
+                "tr": ""
+              },
+              {
+                "lt": "parodyti, parodo, parodė (ką?)",
+                "tr": ""
+              },
+              {
+                "lt": "tikti, tinka, tiko (kam? kas?)",
+                "tr": ""
+              },
+              {
+                "lt": "patarti, pataria, patarė (kam?)",
+                "tr": ""
+              },
+              {
+                "lt": "megzti, mezga, mezgė (ką?)",
+                "tr": ""
+              },
+              {
+                "lt": "siūti, siuva, siuvo (ką?)",
+                "tr": ""
+              },
+              {
+                "lt": "dydis, -io",
+                "tr": ""
+              },
+              {
+                "lt": "madingas, -a",
+                "tr": ""
+              },
+              {
+                "lt": "senamadiškas (nemadingas), -a",
+                "tr": ""
+              }
+            ]
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Drabužiai ir avalynė",
+          "params": {
+            "title": "Drabužiai ir avalynė",
+            "titleTr": "",
+            "rows": [
+              {
+                "lt": "kepurė",
+                "tr": ""
+              },
+              {
+                "lt": "kostiumas",
+                "tr": ""
+              },
+              {
+                "lt": "kostiumėlis, -io",
+                "tr": ""
+              },
+              {
+                "lt": "megztinis, -io",
+                "tr": ""
+              },
+              {
+                "lt": "diržas",
+                "tr": ""
+              },
+              {
+                "lt": "kailiniai",
+                "tr": ""
+              },
+              {
+                "lt": "kelnės",
+                "tr": ""
+              },
+              {
+                "lt": "skrybėlė",
+                "tr": ""
+              },
+              {
+                "lt": "liemenė",
+                "tr": ""
+              },
+              {
+                "lt": "šalikas",
+                "tr": ""
+              },
+              {
+                "lt": "kaklaraištis, -io",
+                "tr": ""
+              },
+              {
+                "lt": "paltas",
+                "tr": ""
+              },
+              {
+                "lt": "švarkas",
+                "tr": ""
+              },
+              {
+                "lt": "striukė",
+                "tr": ""
+              },
+              {
+                "lt": "batai",
+                "tr": ""
+              },
+              {
+                "lt": "bateliai",
+                "tr": ""
+              },
+              {
+                "lt": "sportbačiai",
+                "tr": ""
+              },
+              {
+                "lt": "šalikėlis, -io",
+                "tr": ""
+              },
+              {
+                "lt": "palaidinė",
+                "tr": ""
+              },
+              {
+                "lt": "suknelė",
+                "tr": ""
+              },
+              {
+                "lt": "skara, skarelė",
+                "tr": ""
+              },
+              {
+                "lt": "guminiai batai",
+                "tr": ""
+              }
+            ]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Drabužiai",
+          "params": {
+            "file": {
+              "path": "/book/media/08-wardrobe.webp",
+              "mime": "image/webp",
+              "width": 1307,
+              "height": 1126
+            },
+            "alt": "Spinta su drabužiais: paltas, striukė, švarkas, kelnės, megztinis"
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Drabužių detalės ir aksesuarai",
+          "params": {
+            "title": "Drabužių detalės ir aksesuarai",
+            "titleTr": "",
+            "rows": [
+              {
+                "lt": "nosinė",
+                "tr": ""
+              },
+              {
+                "lt": "kojinės",
+                "tr": ""
+              },
+              {
+                "lt": "pirštinės",
+                "tr": ""
+              },
+              {
+                "lt": "sijonas",
+                "tr": ""
+              },
+              {
+                "lt": "marškinėliai",
+                "tr": ""
+              },
+              {
+                "lt": "marškiniai",
+                "tr": ""
+              },
+              {
+                "lt": "džinsai",
+                "tr": ""
+              },
+              {
+                "lt": "saga",
+                "tr": ""
+              },
+              {
+                "lt": "užtrauktukas",
+                "tr": ""
+              },
+              {
+                "lt": "kišenė",
+                "tr": ""
+              },
+              {
+                "lt": "krepšys",
+                "tr": ""
+              },
+              {
+                "lt": "kuprinė",
+                "tr": ""
+              },
+              {
+                "lt": "piniginė",
+                "tr": ""
+              },
+              {
+                "lt": "portfelis, -io",
+                "tr": ""
+              },
+              {
+                "lt": "rankinė",
+                "tr": ""
+              }
+            ]
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Raštai ir spalvos",
+          "params": {
+            "title": "Raštai ir spalvos",
+            "titleTr": "",
+            "rows": [
+              {
+                "lt": "gėlėtas, -a",
+                "tr": ""
+              },
+              {
+                "lt": "languotas, -a",
+                "tr": ""
+              },
+              {
+                "lt": "raštuotas, -a",
+                "tr": ""
+              },
+              {
+                "lt": "vienspalvis, -ė",
+                "tr": ""
+              },
+              {
+                "lt": "dryžuotas, -a",
+                "tr": ""
+              },
+              {
+                "lt": "taškuotas, -a",
+                "tr": ""
+              },
+              {
+                "lt": "margas, -a",
+                "tr": ""
+              },
+              {
+                "lt": "ryškus, -i",
+                "tr": ""
+              }
+            ]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Drabužiai ant virvės",
+          "params": {
+            "file": {
+              "path": "/book/media/08-clothes-line.webp",
+              "mime": "image/webp",
+              "width": 1293,
+              "height": 807
+            },
+            "alt": "Skalbinių virvė: marškinėliai, sijonas, kelnės, pirštinės, nosinė"
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Raštai",
+          "params": {
+            "file": {
+              "path": "/book/media/08-street.webp",
+              "mime": "image/webp",
+              "width": 1293,
+              "height": 807
+            },
+            "alt": "Gatvėje: gėlėtas, languotas, dryžuotas ir taškuotas sijonas"
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Apatiniai drabužiai",
+          "params": {
+            "title": "Apatiniai drabužiai",
+            "titleTr": "",
+            "rows": [
+              {
+                "lt": "naktiniai marškiniai",
+                "tr": ""
+              },
+              {
+                "lt": "pižama",
+                "tr": ""
+              },
+              {
+                "lt": "šlepetės",
+                "tr": ""
+              },
+              {
+                "lt": "pėdkelnės",
+                "tr": ""
+              },
+              {
+                "lt": "kelnaitės",
+                "tr": ""
+              },
+              {
+                "lt": "liemenėlė",
+                "tr": ""
+              },
+              {
+                "lt": "maudymosi kostiumėlis, -io",
+                "tr": ""
+              },
+              {
+                "lt": "apatiniai marškinėliai",
+                "tr": ""
+              }
+            ]
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Medžiagos",
+          "params": {
+            "title": "Medžiagos",
+            "titleTr": "",
+            "rows": [
+              {
+                "lt": "vilna – vilnonis, -ė",
+                "tr": ""
+              },
+              {
+                "lt": "medvilnė – medvilninis, -ė",
+                "tr": ""
+              },
+              {
+                "lt": "šilkas – šilkinis, -ė",
+                "tr": ""
+              },
+              {
+                "lt": "oda – odinis, -ė",
+                "tr": ""
+              },
+              {
+                "lt": "sintetika – sintetinis, -ė",
+                "tr": ""
+              },
+              {
+                "lt": "kailis – kailinis, -ė",
+                "tr": ""
+              },
+              {
+                "lt": "natūralus, -i",
+                "tr": ""
+              },
+              {
+                "lt": "dirbtinis, -ė",
+                "tr": ""
+              },
+              {
+                "lt": "švelnus, -i",
+                "tr": ""
+              },
+              {
+                "lt": "šiurkštus, -i",
+                "tr": ""
+              }
+            ]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Naktiniai drabužiai",
+          "params": {
+            "file": {
+              "path": "/book/media/08-nightwear.webp",
+              "mime": "image/webp",
+              "width": 959,
+              "height": 473
+            },
+            "alt": "Naktiniai marškiniai, pižama, šlepetės, megztinis"
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Apatiniai drabužiai",
+          "params": {
+            "file": {
+              "path": "/book/media/08-underwear.webp",
+              "mime": "image/webp",
+              "width": 959,
+              "height": 695
+            },
+            "alt": "Apatiniai drabužiai, pėdkelnės, maudymosi kostiumėlis, skėtis, basutės"
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Papuošalai ir smulkmenos",
+          "params": {
+            "title": "Papuošalai ir smulkmenos",
+            "titleTr": "",
+            "rows": [
+              {
+                "lt": "skėtis, -io",
+                "tr": ""
+              },
+              {
+                "lt": "basutės",
+                "tr": ""
+              },
+              {
+                "lt": "skrybėlaitė",
+                "tr": ""
+              },
+              {
+                "lt": "auskarai",
+                "tr": ""
+              },
+              {
+                "lt": "grandinėlė",
+                "tr": ""
+              },
+              {
+                "lt": "karoliai",
+                "tr": ""
+              },
+              {
+                "lt": "žiedas",
+                "tr": ""
+              },
+              {
+                "lt": "segė",
+                "tr": ""
+              },
+              {
+                "lt": "apyrankė",
+                "tr": ""
+              },
+              {
+                "lt": "sidabras – sidabrinis, -ė",
+                "tr": ""
+              },
+              {
+                "lt": "auksas – auksinis, -ė",
+                "tr": ""
+              },
+              {
+                "lt": "gintaras – gintarinis, -ė",
+                "tr": ""
+              }
+            ]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Papuošalai",
+          "params": {
+            "file": {
+              "path": "/book/media/08-jewelry.webp",
+              "mime": "image/webp",
+              "width": 807,
+              "height": 807
+            },
+            "alt": "Papuošalai: auskarai, grandinėlė, karoliai, žiedas, segė, apyrankė"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Užduotys",
+      "blocks": [
+        {
+          "kind": "banner",
+          "title": "Užduotys",
+          "params": {
+            "variant": "chapter",
+            "text": "Užduotys",
+            "color": "#006a44",
+            "icon": "pencil"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "Užduotys",
+          "params": {
+            "text": "<p class=\"book-note\">Žodyno, gramatikos, rašymo ir kalbėjimo užduotys. Užduočių numeriai – kaip vadovėlyje.</p>"
+          }
+        },
+        {
+          "kind": "image",
+          "title": "1. Kurie sakiniai tinka šiems paveikslėliams?",
+          "params": {
+            "file": {
+              "path": "/book/media/08-weather-ab.webp",
+              "mime": "image/webp",
+              "width": 1265,
+              "height": 460
+            },
+            "alt": "Paveikslėliai A ir B: pavasaris ir ziema"
+          }
+        },
+        {
+          "kind": "image",
+          "title": "1. Kurie sakiniai tinka šiems paveikslėliams?",
+          "params": {
+            "file": {
+              "path": "/book/media/08-weather-cd.webp",
+              "mime": "image/webp",
+              "width": 1265,
+              "height": 514
+            },
+            "alt": "Paveikslėliai C ir D: vasara ir lietingas ruduo"
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "1. Pažiūrėkite į paveikslėlius. Kurie sakiniai tinka šiems paveikslėliams?",
+          "params": {
+            "task": "<p>Pažiūrėkite į paveikslėlius A, B, C, D ir parašykite, kurie sakiniai tinka kiekvienam paveikslėliui.</p><p>1. Labai gera! 2. Šilta. 3. Medžiai jau be lapų. 4. Nėra vėjo. 5. Visur balta! 6. Daug gėlių. 7. Daug sniego. 8. Niekas nenori eiti į lauką. 9. Būtinai reikia skėčio. 10. Labai lyja. 11. Karšta. 12. Smagu! 13. Bjauru! 14. Medžiai dar be lapų. 15. Stiprus vėjas. 16. Drėgna. 17. Viskas žalia! 18. Yra daug balų.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": ["A", "B", "C", "D"]
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "2. Parašykite kitais žodžiais pagal pavyzdį",
+          "params": {
+            "task": "<p>1. Šiandien 30 laipsnių karščio. – Šiandien karšta.</p><p>2. Labai šalta. →</p><p>3. Lyja nuo ryto iki vakaro. →</p><p>4. Debesuota. →</p><p>5. Nuo ryto iki vakaro šviečia saulė. →</p><p>6. Labai vėjuota. →</p><p>7. Vairuotojai, būkite atsargūs! →</p><p>8. Kaip gražu! →</p><p>9. Snigo visą dieną ir naktį. →</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": ["2.", "3.", "4.", "5.", "6.", "7.", "8.", "9."]
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "3. Parašykite, kas yra koks",
+          "params": {
+            "task": "<p>Parašykite, kas yra koks.</p><p>1. baltas, minkštas – sniegas. 2. lietus – ? 3. temperatūra – ? 4. dangus – ? 5. saulė – ? 6. debesis – ? 7. vėjas – ? 8. vaivorykštė – ? 9. pūga – ?</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": ["2.", "3.", "4.", "5.", "6.", "7.", "8.", "9."]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "4. Įrašykite veiksmažodį",
+          "params": {
+            "questions": [
+              "<p>1. Saulė *šviečia*.</p><p>2. Lietus *lyja*.</p><p>3. Sniegas *sninga*.</p><p>4. Vėjas *pučia*.</p><p>5. Oras *atšyla/atšąla*.</p>"
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "5. Įrašykite tinkamą žodį",
+          "params": {
+            "questions": [
+              "<p>1. Vakar buvo audra. Pūtė stiprus vakarų vėjas.</p><p>2. Po lietaus ant kelio yra daug *balų*.</p><p>3. Lyja ir šviečia *saulė*. Tikriausiai bus *vaivorykštė*.</p><p>4. Vakar buvo dešimt *laipsnių* šilumos.</p><p>5. Dabar yra dvidešimt *laipsnių* šilumos.</p><p>6. Maži vaikai bijo griaustinio ir *žaibo*.</p><p>7. Naktį mieste buvo labai tirštas *rūkas*. Sunku buvo vairuoti mašiną.</p>"
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "6. Parašykite, kas tai yra",
+          "params": {
+            "questions": [
+              "<p>1. Labai šiltas drabužis, kurį dėvime žiemą. → *kailiniai*</p><p>2. Drabužis, kurį vyrai dėvi po švarku. → *marškiniai*</p><p>3. Drabužis, kurį mėgsta dėvėti visi žiemą ir vasarą. → *kelnės*</p><p>4. Drabužis, kurį dėvi moterys ir mergaitės. → *sijonas/suknelė*</p><p>5. Drabužis, kurį dėvi visi, kai šalta. → *striukė*</p><p>6. Drabužis, dažniausiai medvilninis, kurį visi mėgsta dėvėti, kai šilta. → *marškinėliai*</p><p>7. Drabužis, dažniausiai vilnonis, kurį visi mėgsta dėvėti, kai šalta. → *megztinis*</p>"
+            ]
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "7. Įrašykite tinkamą žodį",
+          "params": {
+            "task": "<p>1. Lina, kur pirkai šią gražią suknelę? 2. Namie mes avime ............................ . 3. Dabar vasara ir moterys gali avėti .................................. . 4. Man reikia ..................................... , nes mano akys nemėgsta stiprios šviesos. 5. Mama man mezga šiltą .......................... . 6. Kokios gražios raštuotos vilnonės ................................. ! 7. Man patinka ši šilta ................................ su bumbulu. 8. Man nepatinka striukė su užtrauktuku, pirksiu striukę su ................................ . 9. Tavo striukės ............................. pilnos riešutų.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": ["Jūsų atsakymai"]
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "8. Parašykite pagal pavyzdį",
+          "params": {
+            "task": "<p>Parašykite pagal pavyzdį: <strong>šilkinė gėlėta skarelė</strong>.</p><p>2. languoti medvilniniai ... 3. žalias vilnonis ... 4. ilgas margas ... 5. rudi odiniai ... 6. sidabrinė ... 7. gintariniai ... 8. raštuota vilnonė ... 9. pilkas angliškas ... 10. plona šilkinė ... 11. ryškūs ... 12. šiltos kailinės ... 13. auksinis ... 14. ilgos tamsiai mėlynos ...</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": ["Jūsų junginiai"]
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "9. Parašykite, kokie yra šie daiktai",
+          "params": {
+            "task": "<p>Parašykite, kokie yra šie daiktai.</p><p>1. auksinis žiedas. 2. šalikas – ? 3. auskarai – ? 4. skrybėlė – ? 5. diržas – ? 6. saga – ? 7. kišenės – ? 8. basutės – ? 9. batai – ? 10. sijonas – ? 11. kelnės – ? 12. rankinė – ? 13. marškinėliai – ? 14. striukė – ?</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": ["Jūsų atsakymai"]
+          }
+        },
+        {
+          "kind": "fillTable",
+          "title": "10. Parašykite, kas kiek kainuoja",
+          "params": {
+            "columns": ["Kaina", "Kaina žodžiais"],
+            "rows": [
+              ["15 Eur", "penkiolika eurų."],
+              [
+                "55 Eur",
+                {
+                  "answers": ["penkiasdešimt penkis eurus."]
+                }
+              ],
+              [
+                "28 Eur",
+                {
+                  "answers": ["dvidešimt aštuonis eurus."]
+                }
+              ],
+              [
+                "99 Eur",
+                {
+                  "answers": ["devyniasdešimt devynis eurus."]
+                }
+              ],
+              [
+                "130 Eur",
+                {
+                  "answers": ["šimtą trisdešimt eurų."]
+                }
+              ],
+              [
+                "500 Eur",
+                {
+                  "answers": ["penkis šimtus eurų."]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "11. „Paslėpkite“ žodžius",
+          "params": {
+            "task": "<p>„Paslėpkite“ žodžius. Duokite draugams surasti.</p><p>Pavyzdys: d ė v b a t a i</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": ["Jūsų paslėpti žodžiai"]
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "12. Įrašykite tinkamus žodžius",
+          "params": {
+            "task": "<p>1. Man patinka ši šilta striukė. 2. Žiemą reikia ...................... palto. 3. Šiandien jis dėvi ...................... kelnes, ...................... marškinius, ...................... megztinį, avi ...................... batus. 4. Ar tau reikia ...................... kelnių? 5. Šios kelnės tau netinka, jos per ....................... 6. Ar jums patinka ...................... spalva? 7. Rūta nori ...................... suknelės.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": ["Jūsų atsakymai"]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "13. Parašykite tinkamą formą",
+          "params": {
+            "questions": [
+              "<p>1. Ar man tinka *toks švarkas* (toks švarkas)?</p><p>2. Mano brolis turi *juodą paltą* (juodas paltas), o aš turiu *rudą odinę striukę* (ruda odinė striukė).</p><p>3. Mes nupirkome *baltus kailinius* (balti kailiniai) dukteriai.</p><p>4. Ar tu turi *šiltus žieminius batus* (šilti žieminiai batai)?</p><p>5. Prašom parodyti *tas pilkas kelnes* (tos pilkos kelnės).</p><p>6. Mano draugei reikia *tokios margos vasarinės suknelės* (tokia marga vasarinė suknelė).</p>"
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "14. Pažymėkite teisingą formą",
+          "params": {
+            "questions": [
+              "<p>1. Tau labai tinka (šią spalvą / ši spalva / šiai spalvai). → *ši spalva*</p><p>2. Noriu pirkti (tų batų / tie batai / tuos batus). → *tuos batus*</p><p>3. Kiek kainuoja (tie marškinėliai / tų marškinėlių / tuos marškinėlius)? → *tie marškinėliai*</p><p>4. Prašom pasimatuoti (baltas kelnes / baltos kelnės / baltomis kelnėmis). → *baltas kelnes*</p><p>5. Tas švarkas tinka prie (šviesius džinsus / šviesiais džinsais / šviesių džinsų). → *šviesių džinsų*</p><p>6. Žiemą reikia (šilti drabužiai / šiltais drabužiais / šiltų drabužių). → *šiltų drabužių*</p><p>7. Madingų batų yra (tos parduotuvės / toje parduotuvėje / tą parduotuvę). → *toje parduotuvėje*</p><p>8. Ji nemėgsta (ilgi sijonai / ilgų sijonų / ilgus sijonus). → *ilgų sijonų*</p><p>9. Ji neturi (šiltus batus / šiltų batų / šiltais batais). → *šiltų batų*</p><p>10. Nepamiršk (vilnoniu megztiniu / vilnonis megztinis / vilnonio megztinio). → *vilnonio megztinio*</p>"
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "15. Įrašykite klausiamuosius žodžius",
+          "params": {
+            "questions": [
+              "<p>1. *Kokia* spalva tau patinka? – Balta.</p><p>2. *Kokios* spalvos nemėgstate? – Violetinės.</p><p>3. *Kokius* drabužius mėgstate dėvėti kasdien? – Džinsus ir megztinį.</p><p>4. *Ką* dėvite, kai einate į Operos teatrą? – Kostiumą.</p><p>5. *Kokio* drabužio tau reikia? – Šilto megztinio.</p><p>6. *Kokį* drabužį pirkai vakar? – Marškinėlius.</p><p>7. *Ar* turite guminius batus? – Taip.</p><p>8. *Koks* šalikas tau patinka? – Vilnonis.</p><p>9. *Kokių* batų tau reikia? – Sportbačių.</p><p>10. *Ko* niekada nedėvite? – Ryškių drabužių.</p><p>11. *Kiek* kainuoja šilta striukė? – Šimtą eurų.</p>"
+            ]
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "16. Iš šių žodžių sudarykite sakinius",
+          "params": {
+            "task": "<p>1. Kas, tu, dėvėti, rytoj, per, vakarėlis? – Ką tu dėvėsi rytoj per vakarėlį?</p><p>2. Koks, dydis, batai, tu, reikėti?</p><p>3. Koks, spalva, tu, labiausiai, tikti?</p><p>4. Kur, jūs, pirkti, šios, puikios, šiltos, pirštinės?</p><p>5. Aš, reikėti, žieminė, striukė, šilti, batai, kepurė, ir, vilnonis, megztinis.</p><p>6. Jis, labai, netikti, šviesiai, žalia, spalva.</p><p>7. Ji, retai, dėvėti, ilgas, sijonas.</p><p>8. Paprastai, ji, dėvėti, trumpi, sijonai, arba, plačios, kelnės.</p><p>9. Vakar, mama, nupirkti, duktė, gėlėta, suknelė, ir, balti, bateliai.</p>",
+            "placeholder": "Parašykite sakinį…",
+            "items": ["1.", "2.", "3.", "4.", "5.", "6.", "7.", "8.", "9."]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "17. Parašykite tinkamą kuris, kuri formą",
+          "params": {
+            "questions": [
+              "<p>1. Spinta, *kurioje* kaba mūsų paltai, yra nauja.</p><p>2. Kelnės, *kurias* pirkome pernai broliui, dabar jam jau per mažos.</p><p>3. Paltas, *kurio* noriu, labai brangus.</p><p>4. Jai labai tinka suknelė, *kurią* pasiuvo mama.</p><p>5. Megztinis, *kurį* pirkau Pilies gatvėje, plonas, bet labai šiltas.</p><p>6. Pirštinės, *kurios* yra ant stalo, yra labai šiltos.</p><p>7. Batų, *kurių* norėjau, jau nėra parduotuvėje.</p><p>8. Basutės, *kurias* šiandien aviu, gražios, bet nepatogios.</p><p>9. Kailiniai, *kurie* man patinka, nėra labai brangūs.</p><p>10. Ar pirksi striukę, *kurią* pasimatavai?</p><p>11. Ar jums patinka marškinėliai, *kuriuos* dėvi tie vaikai?</p>"
+            ]
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "18. Sudarykite sakinius",
+          "params": {
+            "task": "<p>1. Suknelė, kurią pirkau vakar, yra labai madinga.</p><p>2. (Batai, kuriuos avi brolis) ...</p><p>3. (Spinta, kurioje dabar yra mūsų drabužiai) ...</p><p>4. (Draugė, kuriai dovanojau karolius) ...</p><p>5. (Pirštinės, kurios man patinka) ...</p><p>6. (Megztinis, kurį jis dėvi) ...</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": ["1.", "2.", "3.", "4.", "5.", "6."]
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "19. Parašykite, ką jūs dėvite",
+          "params": {
+            "task": "<p>Parašykite, ką jūs dėvite, kai einate į svečius, į darbą, į teatrą, kai važiuojate vasarą prie jūros.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": [
+              "Einate į svečius",
+              "Einate į darbą",
+              "Einate į teatrą",
+              "Važiuojate vasarą prie jūros"
+            ]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "20. Kas ką yra apsirengęs?",
+          "params": {
+            "file": {
+              "path": "/book/media/08-people.webp",
+              "mime": "image/webp",
+              "width": 787,
+              "height": 1051
+            },
+            "alt": "Žmonės su skirtingais drabužiais"
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "20. Parašykite, kas ką yra apsirengęs ar apsirengusi",
+          "params": {
+            "task": "<p>Pažiūrėkite į paveikslėlį ir parašykite, kas ką yra apsirengęs ar apsirengusi.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": ["Jūsų aprašymas"]
+          }
+        },
+        {
+          "kind": "match",
+          "title": "21. Sujunkite ir surašykite į lentelę",
+          "params": {
+            "pairs": [
+              {
+                "left": "1. Ką tu paprastai dėvi žiemą?",
+                "right": "G Dėviu šiltą striukę, paltą arba kailinius."
+              },
+              {
+                "left": "2. Ar tavo megztinis naujas?",
+                "right": "J Ne, senas. Aš jį dėviu tik namie."
+              },
+              {
+                "left": "3. Kokia spalva tau patinka?",
+                "right": "E Tamsiai mėlyna."
+              },
+              {
+                "left": "4. Ar tu pirksi šį megztinį?",
+                "right": "B Ne, jis man per mažas."
+              },
+              {
+                "left": "5. Kokio dydžio batus tu avi?",
+                "right": "K Keturiasdešimto."
+              },
+              {
+                "left": "6. Kur tavo šalikas ir pirštinės?",
+                "right": "M Pamiršau namie."
+              },
+              {
+                "left": "7. Ar jums tinka šie batai?",
+                "right": "A Nelabai, truputį siauri ir nepatogūs."
+              },
+              {
+                "left": "8. Ką pirkai seseriai?",
+                "right": "N Karolius."
+              },
+              {
+                "left": "9. Kokie marškiniai tau patinka?",
+                "right": "L Languoti."
+              },
+              {
+                "left": "10. Kiek kainuoja žieminiai paltai?",
+                "right": "F Apie du šimtus eurų."
+              },
+              {
+                "left": "11. Kokios spalvos tavo kelnės?",
+                "right": "H Tamsiai rudos."
+              }
+            ],
+            "options": [
+              "A Nelabai, truputį siauri ir nepatogūs.",
+              "B Ne, jis man per mažas.",
+              "C Dryžuotų, baltų ir mėlynų.",
+              "D Rytą ir kartais vakare.",
+              "E Tamsiai mėlyna.",
+              "F Apie du šimtus eurų.",
+              "G Dėviu šiltą striukę, paltą arba kailinius.",
+              "H Tamsiai rudos.",
+              "J Ne, senas. Aš jį dėviu tik namie.",
+              "K Keturiasdešimto.",
+              "L Languoti.",
+              "M Pamiršau namie.",
+              "N Karolius."
+            ],
+            "leftTitle": "Klausimas",
+            "rightTitle": "Atsakymas"
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "22. Įrašykite klausiamuosius žodžius ir atsakykite į klausimus",
+          "params": {
+            "task": "<p>1. Kaip aš atrodau? – Puikiai!</p><p>2. ..................... nepirkai to gėlėto sijono? ................................................................. .</p><p>3. ..................... parduotuvėje jūs pirkote paltą? ........................................................ .</p><p>4. ..................... papuošalus mėgstate? ....................................................................... .</p><p>5. ..................... yra ta juoda skrybėlė? . ..................................................................... .</p><p>6. ..................... batai tau patinka? ............................................................................. .</p><p>7. ..................... dydžio batus jūs avite? ...................................................................... .</p><p>8. ..................... kelnės dabar madingos? ................................................................... .</p><p>9. ..................... kostiumo jums reikėtų? .................................................................... .</p><p>10. ..................... tos kelnės senamadiškos? ................................................................. .</p><p>11. ..................... tinka raudona spalva? . ..................................................................... .</p><p>12. ..................... spalvos drabužiai tau patinka? ......................................................... .</p><p>13. ..................... megztinį tu nori pirkti? .................................................................... .</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": [
+              "2.",
+              "3.",
+              "4.",
+              "5.",
+              "6.",
+              "7.",
+              "8.",
+              "9.",
+              "10.",
+              "11.",
+              "12.",
+              "13."
+            ]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "23. Pasiūlykite nusipirkti drabužių",
+          "params": {
+            "file": {
+              "path": "/book/media/08-shop.webp",
+              "mime": "image/webp",
+              "width": 1284,
+              "height": 501
+            },
+            "alt": "Drabužių parduotuvė"
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "23. Pažiūrėkite į paveikslėlius. Pasiūlykite draugui ar draugei nusipirkti drabužių",
+          "params": {
+            "task": "<p>Pažiūrėkite į paveikslėlius ir pasiūlykite draugui ar draugei nusipirkti drabužių.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": ["Jūsų pasiūlymai"]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "24. Parašykite orų prognozę",
+          "params": {
+            "file": {
+              "path": "/book/media/08-weather-pic.webp",
+              "mime": "image/webp",
+              "width": 701,
+              "height": 571
+            },
+            "alt": "Orų prognozė pagal paveikslėlį"
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "24. Parašykite orų prognozę pagal paveikslėlį",
+          "params": {
+            "task": "<p>Pažiūrėkite į paveikslėlį ir parašykite orų prognozę.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": ["Jūsų prognozė"]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Klausymas",
+      "blocks": [
+        {
+          "kind": "banner",
+          "title": "Klausymas",
+          "params": {
+            "variant": "chapter",
+            "text": "Klausymas",
+            "color": "#006a44",
+            "icon": "headphones"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "Klausymas",
+          "params": {
+            "text": "<p class=\"book-note\">Paklausykite oficialių VU įrašų ir atlikite užduotis.</p>"
+          }
+        },
+        {
+          "kind": "audio",
+          "title": "1. Klausymas",
+          "params": {
+            "files": [
+              {
+                "path": "/book/audio/08-klausymas-1.mp3",
+                "mime": "audio/mpeg"
+              }
+            ],
+            "playerMode": "minimal"
+          }
+        },
+        {
+          "kind": "trueFalse",
+          "title": "1. Paklausykite skelbimo ir pažymėkite, kurie teiginiai teisingi, kurie – neteisingi",
+          "params": {
+            "statements": [
+              {
+                "text": "1. Sveiki atvykę į baldų parduotuvę.",
+                "correct": false
+              },
+              {
+                "text": "2. Drabužių vaikams galite pirkti pigiau.",
+                "correct": true
+              },
+              {
+                "text": "3. Po dviejų savaičių nuolaidos nebus.",
+                "correct": true
+              },
+              {
+                "text": "4. Antrajame aukšte vyrai gali nusipirkti madingos avalynės.",
+                "correct": false
+              },
+              {
+                "text": "5. Moterims siūlo užsienietiškų skrybėlaičių.",
+                "correct": true
+              }
+            ]
+          }
+        },
+        {
+          "kind": "audio",
+          "title": "2. Klausymas",
+          "params": {
+            "files": [
+              {
+                "path": "/book/audio/08-klausymas-2.mp3",
+                "mime": "audio/mpeg"
+              }
+            ],
+            "playerMode": "minimal"
+          }
+        },
+        {
+          "kind": "image",
+          "title": "2. Orų prognozė žemėlapyje",
+          "params": {
+            "file": {
+              "path": "/book/media/08-weather-map.webp",
+              "mime": "image/webp",
+              "width": 1090,
+              "height": 787
+            },
+            "alt": "Lietuvos žemėlapis orų prognozei"
+          }
+        },
+        {
+          "kind": "fillTable",
+          "title": "2. Paklausykite orų prognozės. Pažymėkite, koks oras ir kiek laipsnių",
+          "params": {
+            "columns": ["Miestas", "Oras ir temperatūra"],
+            "rows": [
+              [
+                "Vilnius",
+                {
+                  "answers": ["saulėta; +23"]
+                }
+              ],
+              [
+                "Kaunas",
+                {
+                  "answers": ["debesuota su pragiedruliais; +20"]
+                }
+              ],
+              [
+                "Klaipėda",
+                {
+                  "answers": ["lietus; +15 – +17"]
+                }
+              ],
+              [
+                "Baltijos jūra",
+                {
+                  "answers": ["+19"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "audio",
+          "title": "3. Klausymas",
+          "params": {
+            "files": [
+              {
+                "path": "/book/audio/08-klausymas-3.mp3",
+                "mime": "audio/mpeg"
+              }
+            ],
+            "playerMode": "minimal"
+          }
+        },
+        {
+          "kind": "match",
+          "title": "3. Paklausykite ir pažymėkite, kokių profesijų žmonės kalba apie drabužius",
+          "params": {
+            "pairs": [
+              {
+                "left": "A. darželio auklėtoja",
+                "right": "4"
+              },
+              {
+                "left": "B. gydytojas",
+                "right": "1"
+              },
+              {
+                "left": "C. mokytoja",
+                "right": "3"
+              },
+              {
+                "left": "F. studentas",
+                "right": "5"
+              },
+              {
+                "left": "G. verslininkas",
+                "right": "2"
+              }
+            ],
+            "options": ["1", "2", "3", "4", "5"],
+            "leftTitle": "Klausimas",
+            "rightTitle": "Atsakymas"
+          }
+        },
+        {
+          "kind": "audio",
+          "title": "4. Klausymas",
+          "params": {
+            "files": [
+              {
+                "path": "/book/audio/08-klausymas-4.mp3",
+                "mime": "audio/mpeg"
+              }
+            ],
+            "playerMode": "minimal"
+          }
+        },
+        {
+          "kind": "fillTable",
+          "title": "4. Paklausykite ir parašykite, kas kiek kainuoja",
+          "params": {
+            "columns": ["Drabužis", "Kaina"],
+            "rows": [
+              ["Paltai", "apie 150 Eur"],
+              [
+                "Striukės",
+                {
+                  "answers": ["75 Eur"]
+                }
+              ],
+              [
+                "Sijonai",
+                {
+                  "answers": ["nuo 48 iki 66 Eur"]
+                }
+              ],
+              [
+                "Kelnės",
+                {
+                  "answers": ["70 Eur"]
+                }
+              ],
+              [
+                "Švarkai",
+                {
+                  "answers": ["iki 89 Eur"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "audio",
+          "title": "5. Klausymas",
+          "params": {
+            "files": [
+              {
+                "path": "/book/audio/08-klausymas-5.mp3",
+                "mime": "audio/mpeg"
+              }
+            ],
+            "playerMode": "minimal"
+          }
+        },
+        {
+          "kind": "match",
+          "title": "5. Paklausykite, ką moteris pirko drabužių parduotuvėje",
+          "params": {
+            "pairs": [
+              {
+                "left": "1. broliui",
+                "right": "D marškinius"
+              },
+              {
+                "left": "2. sūnui",
+                "right": "C marškinėlius"
+              },
+              {
+                "left": "3. dukteriai",
+                "right": "H suknelę"
+              },
+              {
+                "left": "4. seseriai",
+                "right": "F skarelę"
+              },
+              {
+                "left": "5. mamai",
+                "right": "E sijoną"
+              },
+              {
+                "left": "6. tėvui",
+                "right": "B liemenę"
+              }
+            ],
+            "options": [
+              "A kostiumą",
+              "B liemenę",
+              "C marškinėlius",
+              "D marškinius",
+              "E sijoną",
+              "F skarelę",
+              "G sportinį kostiumą",
+              "H suknelę"
+            ],
+            "leftTitle": "Klausimas",
+            "rightTitle": "Atsakymas"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Skaitymas",
+      "blocks": [
+        {
+          "kind": "banner",
+          "title": "Skaitymas",
+          "params": {
+            "variant": "chapter",
+            "text": "Skaitymas",
+            "color": "#006a44",
+            "icon": "book-open"
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Jūratė ir Kastytis",
+          "params": {
+            "file": {
+              "path": "/book/media/08-jurate.webp",
+              "mime": "image/webp",
+              "width": 1112,
+              "height": 404
+            },
+            "alt": "Jūratė ir Kastytis: jūros dievaitė ir žvejys"
+          }
+        },
+        {
+          "kind": "ordering",
+          "title": "1. Perskaitykite ir sužymėkite pastraipas eilės tvarka",
+          "params": {
+            "taskDescription": "<p>Perskaitykite ir lentelėje sužymėkite pastraipas eilės tvarka. Pirmas sakinys – pavyzdys.</p>",
+            "items": [
+              "A. Seniai, labai seniai jūros pakrantėje gyveno jaunas gražus žvejys. Jo vardas buvo Kastytis. Jis žvejojo nuo ankstaus ryto iki vėlaus vakaro. Kastyčio motina nekantriai jo laukė. Žiūrėjo ir žiūrėjo į jūrą.",
+              "B. Kartą žvejys nuplaukė labai toli ir tarp jūros bangų pamatė labai gražią merginą. Tai buvo ne paprasta mergina, o vandenų dievaitė Jūratė.",
+              "E. Kastytis žiūrėjo į Jūratę. O ji žiūrėjo į jį. Jie tikriausiai pamilo vienas kitą iš pirmo žvilgsnio.",
+              "I. Jūratė pasikvietė Kastytį į savo pilį. Kastytis pamiršo, kad ant kranto jo laukia motina. Nebereikėjo jam nei laivo, nei žuvies. Nėrė jis į jūros dugną paskui Jūratę.",
+              "G. Ir ką jis ten pamatė? Ogi puikiausią gintarinę pilį su didesniais ir mažesniais bokštais bokšteliais. Aplink pilį – jūros sodas su keisčiausiais augalais. O po sodą plaukiojo margaspalvės žuvys.",
+              "C. O kur Jūratė? Ji jau laukia Kastyčio prie pilies. Ji kviečia žvejį į vidų, rodo jam savo turtus, vaišina žvejį jūros gėrybėmis, linksmina. Laikas jūros dugne taip greit bėga...",
+              "D. Dievas Perkūnas labai supyko, kad Jūratė pamilo žemės sūnų. Jis matė, kaip jaunas žvejys švelniai žiūrėjo į Jūratę. O ji – į žmogų. Perkūnas supyko: sukėlė didžiausią audrą, sudaužė Jūratės pilį, pražudė žvejį.",
+              "H. Nebegrįžo Kastytis namo. Tik po audros bangos išmetė į krantą jo laivą.",
+              "F. Kai jūs renkate gintarėlius jūros pakrantėje, o po to juos dovanojate savo mylimiesiems ar mylimosioms, nepamirškite, kad tai gintarinės pilies gabalėliai. O gal – Jūratės ašaros."
+            ]
+          }
+        },
+        {
+          "kind": "audio",
+          "title": "Orų prognozė",
+          "params": {
+            "files": [
+              {
+                "path": "/book/audio/08-skaitymas-2.mp3",
+                "mime": "audio/mpeg"
+              }
+            ],
+            "playerMode": "minimal"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "2. Orų prognozė",
+          "params": {
+            "text": "<p class=\"book-note\">Perskaitykite orų prognozę ir pažymėkite, kurie teiginiai teisingi, kurie – neteisingi.</p><div class=\"book-reading\"><p><strong>Orų prognozė</strong></p><p>Antradienį bus debesuota. Kai kur, daugiausia vakariniuose rajonuose, truputį palis. Vėjas pietryčių, stiprus – 15–20 m/s. Oro temperatūra dieną 7–12 laipsnių šilumos. Trečiadienį visur palis. Vėjas pietryčių. Temperatūra dieną – 5–10 laipsnių šilumos, naktį – 4–9. Ketvirtadienį oro temperatūra gali nukristi iki nulio. Pietiniuose rajonuose galima šlapdriba.</p></div>"
+          }
+        },
+        {
+          "kind": "trueFalse",
+          "title": "2. Pažymėkite, kurie teiginiai teisingi, kurie – neteisingi",
+          "params": {
+            "statements": [
+              {
+                "text": "1. Antradienį visur palis.",
+                "correct": false
+              },
+              {
+                "text": "2. Antradienį pūs silpnas vėjas.",
+                "correct": false
+              },
+              {
+                "text": "3. Trečiadienio naktį šilčiau negu dieną.",
+                "correct": false
+              },
+              {
+                "text": "4. Ketvirtadienį gali atšalti.",
+                "correct": true
+              },
+              {
+                "text": "5. Pietiniuose rajonuose galimi krituliai.",
+                "correct": true
+              }
+            ]
+          }
+        },
+        {
+          "kind": "audio",
+          "title": "Stikliniai bateliai",
+          "params": {
+            "files": [
+              {
+                "path": "/book/audio/08-skaitymas-3.mp3",
+                "mime": "audio/mpeg"
+              }
+            ],
+            "playerMode": "minimal"
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Stikliniai bateliai",
+          "params": {
+            "file": {
+              "path": "/book/media/08-cinderella.webp",
+              "mime": "image/webp",
+              "width": 342,
+              "height": 593
+            },
+            "alt": "Kiškis su stikliniais bateliais"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "3. Stikliniai bateliai",
+          "params": {
+            "text": "<p class=\"book-note\">Perskaitykite pasaką ir atsakykite į klausimus. Papasakokite, kas jums atsitiko: a) jei jūs būtumėte senelė; b) jei jūs būtumėte kiškis.</p><div class=\"book-reading\"><p><strong>Stikliniai bateliai</strong><br><em>Lietuvių pasaka</em></p><p>Seniau kiškiai buvo labai mieli žvėreliai. Su žmonėmis draugavo. Bet vienas kvailas kiškis viską sugadino. O buvo taip.</p><p>Viena senutė nešė savo anūkėliui stiklinius batelius. Norėjo padovanoti. Ir susitiko pamiškėje kiškį.</p><p>– Sveika, senutėle! – pasisveikino kiškis. – Kur eini? Ką čia neši?</p><p>– Einu pas dukterį ir nešu anūkėliui stiklinius batelius.</p><p>– Parodyk man tuos batelius, – paprašė kiškis. – Pažiūrėsiu, gal tiks, tai ir aš tokius nusipirksiu.</p><p>Senutė parodė batelius kiškiui.</p><p>– Kokie gražūs bateliai! Gal tiktų ir man? Ar galiu pasimatuoti?</p><p>Ir kiškis apsiavė batelius.</p><p>– Vaje, kaip man tinka bateliai!</p><p>Ir nubėgo kiškis laukais su stikliniais bateliais.</p><p>Senutė parėjo namo ir papasakojo kaimynams, kaip kiškis ją apgavo. Kaimynai supyko, pasiėmė šautuvus ir su šunimis išėjo kiškio ieškoti. Daug kiškių jie tą dieną sumedžiojo. Ir niekas nežino, ar kiškis apgavikas liko gyvas.</p><p>Nuo to laiko žmonės ir medžioja kiškius, o šunys jiems padeda.</p></div>"
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "3. Atsakykite į klausimus",
+          "params": {
+            "task": "<p>1. Kaip seniau sugyveno žmonės ir kiškiai?</p><p>2. Kokią dovaną nešė senutė anūkui?</p><p>3. Ko paprašė kiškis?</p><p>4. Ką kiškis padarė?</p><p>5. Ką papasakojo senutė kaimynams?</p><p>6. Ką darė senutės kaimynai?</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": ["1.", "2.", "3.", "4.", "5.", "6."]
+          }
+        },
+        {
+          "kind": "text",
+          "title": "4. Mįslė",
+          "params": {
+            "text": "<div class=\"book-reading\"><p>Ir plonas, ir ilgas, kai atsisėda žolėje – nematyti.</p></div>"
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "4. Pasakykite, kas tai yra",
+          "params": {
+            "questions": [
+              "<p>Ir plonas, ir ilgas, kai atsisėda žolėje – nematyti. → *lietus*</p>"
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "title": "5. Pasijuokime",
+          "params": {
+            "text": "<div class=\"book-reading\"><p>– Ponia, jūsų sūnus mano džinsus nunešė į jūrą!</p><p>– Čia ne mano sūnus. Mano sūnus ten. Jis plauna vyšnias jūsų skrybėlėje.</p></div>"
+          }
+        }
+      ]
+    }
+  ]
+}

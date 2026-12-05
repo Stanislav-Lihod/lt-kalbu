@@ -1284,7 +1284,7 @@
           "title": "1. Raskite kuo daugiau žodžių",
           "ru": {
             "title": "1. Найдите как можно больше слов",
-            "hint": "Сетка и слова — как в учебнике. Слова ищутся по горизонтали и вертикали."
+            "hint": "Сетка и слова — как в учебнике. Слова ищутся по горизонтали и вертикали. Слово из одной буквы (o) отмечается нажатием на букву."
           },
           "params": {
             "wordList": "keleivis, kainuoja, nuo, o, atvyko, traukinys, per, eiti, pereiti, tu, toli, po, iki, laivai, lipa, pas, kas, kasa, ta, gal, trauk, traukti, arti, kelias, ir, para, stotis, bauda, ieško, ko",

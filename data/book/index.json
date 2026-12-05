@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:37:14.563Z",
+  "generatedAt": "2026-12-05T22:39:20.306Z",
   "source": {
     "title": "Nė dienos be lietuvių kalbos",
     "authors": "Virginija Stumbrienė, Aurelija Kaškelevičienė",
@@ -299,27 +299,83 @@
     },
     {
       "id": "nd-07",
-      "slug": "nd-07",
+      "slug": "nd-07-cia-labai-jauku",
       "number": 7,
       "title": "Čia labai jauku!",
       "subtitle": "Здесь очень уютно!",
       "support": "none",
-      "status": "soon",
-      "chapterCount": 0,
-      "blockCount": 0,
-      "chapters": []
+      "cover": "/book/media/07-cover.webp",
+      "status": "ready",
+      "chapterCount": 7,
+      "blockCount": 99,
+      "chapters": [
+        {
+          "title": "Čia labai jauku!",
+          "blockCount": 3
+        },
+        {
+          "title": "Pokalbiai",
+          "blockCount": 7
+        },
+        {
+          "title": "Žodynas",
+          "blockCount": 13
+        },
+        {
+          "title": "Gramatika",
+          "blockCount": 9
+        },
+        {
+          "title": "Užduotys",
+          "blockCount": 54
+        },
+        {
+          "title": "Klausymas",
+          "blockCount": 4
+        },
+        {
+          "title": "Skaitymas",
+          "blockCount": 9
+        }
+      ]
     },
     {
       "id": "nd-08",
-      "slug": "nd-08",
+      "slug": "nd-08-siandien-sauleta",
       "number": 8,
       "title": "Šiandien saulėta",
       "subtitle": "Сегодня солнечно",
       "support": "none",
-      "status": "soon",
-      "chapterCount": 0,
-      "blockCount": 0,
-      "chapters": []
+      "cover": "/book/media/08-cover.webp",
+      "status": "ready",
+      "chapterCount": 6,
+      "blockCount": 88,
+      "chapters": [
+        {
+          "title": "Šiandien saulėta",
+          "blockCount": 3
+        },
+        {
+          "title": "Pokalbiai",
+          "blockCount": 10
+        },
+        {
+          "title": "Žodynas",
+          "blockCount": 18
+        },
+        {
+          "title": "Užduotys",
+          "blockCount": 31
+        },
+        {
+          "title": "Klausymas",
+          "blockCount": 13
+        },
+        {
+          "title": "Skaitymas",
+          "blockCount": 13
+        }
+      ]
     },
     {
       "id": "nd-09",

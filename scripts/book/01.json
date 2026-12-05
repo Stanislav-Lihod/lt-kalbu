@@ -633,7 +633,7 @@
           "title": "1. Kas suras daugiau žodžių?",
           "ru": {
             "title": "1. Найдите в сетке как можно больше слов.",
-            "hint": "Слова идут в любом направлении: по горизонтали, вертикали и диагонали. В ключе — 24 слова."
+            "hint": "Слова идут в любом направлении: по горизонтали, вертикали и диагонали. В ключе — 24 слова. Слово из одной буквы (o) отмечается нажатием на букву."
           },
           "params": {
             "wordList": "supranti,o,kinas,vardas,tu,ji,jie,ir,jis,mano,suomiškai,iš,atsiprašau,airis,labas,mes,estas,esu,gyvenu,aš,yra,ar,anglė,kalbu",

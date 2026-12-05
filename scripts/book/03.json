@@ -787,7 +787,7 @@
           "title": "1. Kas suras daugiau žodžių?",
           "ru": {
             "title": "1. Найдите в сетке как можно больше слов.",
-            "hint": "В ключе VU — 22 слова. Слова идут горизонтально, вертикально и по диагонали."
+            "hint": "В ключе VU — 22 слова. Слова идут горизонтально, вертикально и по диагонали. Слово из одной буквы (o) отмечается нажатием на букву."
           },
           "params": {
             "wordList": "gydytojas,o,dvi,tėtis,pusseserė,katė,šeima,ar,šeši,tėvai,senelis,pusbrolis,du,sesuo,mama,teta,ta,iki,ir,brolis,vaikas,kas",

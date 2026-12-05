@@ -90,7 +90,7 @@ function LessonBody({ lesson }: { lesson: BookLesson }) {
               total: lesson.chapters.length,
             })}
           </span>
-          <RuToggle />
+          {lesson.support === 'none' ? null : <RuToggle />}
         </div>
 
         <nav className="chapter-nav" aria-label={lesson.title} ref={navRef}>
