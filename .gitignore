@@ -1,7 +1,4 @@
 node_modules/
 app/dist/
-reference/raw/
-reference/extracted/
-.cache-media/
+reference/
 .DS_Store
-reference/quiz/.work/

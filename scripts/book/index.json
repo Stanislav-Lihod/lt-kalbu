@@ -31,7 +31,8 @@
       "title": "Čia mano šeima",
       "subtitle": "Это моя семья",
       "support": "instructions",
-      "status": "soon"
+      "status": "ready",
+      "cover": "/book/media/03-cover.webp"
     },
     {
       "id": "nd-04",

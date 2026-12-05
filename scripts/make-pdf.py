@@ -6,7 +6,7 @@
 
 Словари (`zodynas-*.pdf`) собираются из `scripts/i18n/dict/*.json` и
 `scripts/i18n/glossary.json`: слева литовское слово, справа русский перевод,
-A4, как в оригинале. Грамматика берётся из `reference/raw/gramatika.pdf`:
+A4, как в оригинале. Грамматика берётся из `scripts/pdf/gramatika.pdf`:
 украинские подписи заменяются русскими на месте, таблицы и линии остаются.
 
 Нужен PyMuPDF (fitz). На этой машине он есть у python@3.13:
@@ -22,7 +22,7 @@ import pymupdf
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PDF_DIR = ROOT / "data" / "pdf"
-RAW_DIR = ROOT / "reference" / "raw"
+RAW_DIR = ROOT / "scripts" / "pdf"
 I18N_DIR = ROOT / "scripts" / "i18n"
 
 FONT_REG = "/System/Library/Fonts/Supplemental/Times New Roman.ttf"

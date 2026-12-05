@@ -507,6 +507,10 @@ div.ex > * {
   background: var(--accent-soft);
 }
 
+.vocab--no-ru .vocab__row {
+  grid-template-columns: minmax(0, 1fr) 30px;
+}
+
 .topic-pill {
   display: flex;
   align-items: center;
@@ -641,6 +645,10 @@ div.ex > * {
     gap: 7px;
     padding: 6px 10px;
     font-size: 13.5px;
+  }
+
+  .vocab--no-ru .vocab__row {
+    grid-template-columns: minmax(0, 1fr) 26px;
   }
 
   .vocab__play {

@@ -9,6 +9,7 @@ const readData = <T>(name: string): T =>
 const index = readData<BookIndex>('book/index.json');
 const lesson = readData<BookLesson>('book/nd-01.json');
 const lesson2 = readData<BookLesson>('book/nd-02.json');
+const lesson3 = readData<BookLesson>('book/nd-03.json');
 
 function gapBodies(raw: string): string[] {
   return [...raw.matchAll(/\*([^*]+)\*/g)].map((match) => match[1] ?? '');
@@ -342,6 +343,135 @@ describe('data/book nd-02', () => {
     expect(statements.filter((statement) => statement.correct)).toHaveLength(5);
 
     for (const name of ['02-cover.webp', '02-yra.webp', '02-nera.webp']) {
+      const file = new URL(`../../../data/book/media/${name}`, import.meta.url);
+      expect(existsSync(file)).toBe(true);
+      expect(statSync(file).size).toBeGreaterThan(0);
+    }
+  });
+});
+
+describe('data/book nd-03', () => {
+  it('глава 3 собрана по структуре книги', () => {
+    expect(lesson3.id).toBe('nd-03');
+    expect(lesson3.support).toBe('instructions');
+    expect(lesson3.chapters.map((chapter) => chapter.title)).toEqual([
+      'Čia mano šeima',
+      'Pokalbiai',
+      'Žodynas',
+      'Gramatika',
+      'Užduotys',
+      'Klausymas',
+      'Skaitymas',
+    ]);
+    const summary = index.lessons.find((item) => item.id === lesson3.id);
+    expect(summary?.status).toBe('ready');
+    expect(summary?.support).toBe('instructions');
+    expect(summary?.cover).toBe('/book/media/03-cover.webp');
+    expect(summary?.chapterCount).toBe(lesson3.chapters.length);
+    expect(summary?.blockCount).toBe(
+      lesson3.chapters.reduce((sum, chapter) => sum + chapter.blockCount, 0),
+    );
+  });
+
+  it('все 5 диалогов озвучены официальными записями', () => {
+    const dialogues = lesson3.chapters
+      .flatMap((chapter) => chapter.blocks)
+      .filter((block) => block.kind === 'dialogue');
+    expect(dialogues).toHaveLength(5);
+    for (const block of dialogues) {
+      if (block.kind !== 'dialogue') continue;
+      for (const line of block.params.lines) {
+        expect(line.speaker.length).toBeGreaterThan(0);
+        expect(line.lt.length).toBeGreaterThan(0);
+        expect(line.ru?.length ?? 0).toBeGreaterThan(0);
+      }
+      expect(block.params.audio?.mime).toBe('audio/mpeg');
+      expect(block.params.audio?.path).toMatch(/^\/book\/audio\/03-pokalbis-\d+\.mp3$/);
+      const file = new URL(`../../../data${block.params.audio?.path}`, import.meta.url);
+      expect(existsSync(file)).toBe(true);
+      expect(statSync(file).size).toBeGreaterThan(0);
+    }
+  });
+
+  it('все 36 упражнений на месте, сетка прямоугольная', () => {
+    const chapter = lesson3.chapters.find((item) => item.title === 'Užduotys');
+    const blocks = chapter?.blocks ?? [];
+    const numbers = new Set<number>();
+    for (const block of blocks) {
+      const match = /^(\d{1,2})\./.exec(block.title);
+      if (match?.[1]) numbers.add(Number(match[1]));
+    }
+    expect([...numbers].sort((a, b) => a - b)).toEqual(
+      Array.from({ length: 36 }, (_, index) => index + 1),
+    );
+
+    const game = blocks.find((block) => block.kind === 'findWords');
+    expect(game?.kind).toBe('findWords');
+    if (game?.kind === 'findWords') {
+      expect(game.generated?.size).toBe(9);
+      expect(game.generated?.cols).toBe(10);
+      expect(game.generated?.grid).toHaveLength(9);
+      expect(game.generated?.grid.flat()).toHaveLength(90);
+      expect(game.generated?.words).toHaveLength(22);
+    }
+
+    const open = blocks.filter((block) => block.kind === 'openTask');
+    expect(open.length).toBeGreaterThanOrEqual(12);
+    for (const block of open) {
+      if (block.kind !== 'openTask') continue;
+      const items = block.params.items ?? [];
+      const samples = Array.isArray(block.params.sample)
+        ? block.params.sample
+        : block.params.sample
+          ? [block.params.sample]
+          : [];
+      expect(samples).toHaveLength(items.length);
+    }
+  });
+
+  it('аудирование, чтение и перевод укомплектованы', () => {
+    const blocks = lesson3.chapters.flatMap((chapter) => chapter.blocks);
+    const audio = blocks.filter((block) => block.kind === 'audio');
+    expect(audio).toHaveLength(2);
+    for (const block of audio) {
+      if (block.kind !== 'audio') continue;
+      const file = block.params.files?.[0];
+      expect(file?.mime).toBe('audio/mpeg');
+      expect(file?.path).toMatch(/^\/book\/audio\/03-klausymas-\d+\.mp3$/);
+      const target = new URL(`../../../data${file?.path}`, import.meta.url);
+      expect(existsSync(target)).toBe(true);
+    }
+
+    const listening = lesson3.chapters.find((chapter) => chapter.title === 'Klausymas');
+    expect(listening?.blocks.filter((block) => block.kind === 'trueFalse')).toHaveLength(1);
+    expect(listening?.blocks.filter((block) => block.kind === 'match')).toHaveLength(1);
+
+    const reading = lesson3.chapters.find((chapter) => chapter.title === 'Skaitymas');
+    const statements = (reading?.blocks ?? [])
+      .filter((block) => block.kind === 'trueFalse')
+      .flatMap((block) => (block.kind === 'trueFalse' ? block.params.statements : []));
+    expect(statements).toHaveLength(15);
+    expect(statements.filter((statement) => statement.correct)).toHaveLength(7);
+
+    const order = (reading?.blocks ?? []).find((block) => block.kind === 'match');
+    expect(order?.kind).toBe('match');
+    if (order?.kind === 'match') expect(order.params.pairs).toHaveLength(9);
+
+    const readingText = (reading?.blocks ?? []).find(
+      (block) => block.kind === 'text' && block.title === 'Šeimos nuotrauka',
+    );
+    expect(readingText?.kind).toBe('text');
+    if (readingText?.kind === 'text') expect(readingText.params.ru?.length).toBeGreaterThan(500);
+
+    for (const name of [
+      '03-cover.webp',
+      '03-seima.webp',
+      '03-gimines.webp',
+      '03-32.webp',
+      '03-33a.webp',
+      '03-33b.webp',
+      '03-35.webp',
+    ]) {
       const file = new URL(`../../../data/book/media/${name}`, import.meta.url);
       expect(existsSync(file)).toBe(true);
       expect(statSync(file).size).toBeGreaterThan(0);

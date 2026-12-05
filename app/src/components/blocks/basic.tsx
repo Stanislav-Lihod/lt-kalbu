@@ -2,9 +2,22 @@ import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import type { AudioBlock, ImageBlock, LinkBlock, TableBlock, TextBlock } from '../../data/types';
 import { useModal } from '../../lib/useModal';
+import { useRu } from '../../lib/ruMode';
 
 export function TextView({ block }: { block: TextBlock }) {
-  return <div className="prose" dangerouslySetInnerHTML={{ __html: block.params.text }} />;
+  const { showRu } = useRu();
+  return (
+    <>
+      <div className="prose" dangerouslySetInnerHTML={{ __html: block.params.text }} />
+      {showRu && block.params.ru ? (
+        <div
+          className="prose book-translation"
+          lang="ru"
+          dangerouslySetInnerHTML={{ __html: block.params.ru }}
+        />
+      ) : null}
+    </>
+  );
 }
 
 export function ImageView({ block }: { block: ImageBlock }) {

@@ -32,7 +32,7 @@ interface BlockBase {
 
 export interface TextBlock extends BlockBase {
   kind: 'text';
-  params: { text: string };
+  params: { text: string; ru?: string };
 }
 
 export interface ImageBlock extends BlockBase {
@@ -262,6 +262,7 @@ export interface CrosswordBlock extends BlockBase {
 
 export interface FindWordsGenerated {
   size: number;
+  cols?: number;
   grid: string[][];
   words: string[];
   wordList: string[];

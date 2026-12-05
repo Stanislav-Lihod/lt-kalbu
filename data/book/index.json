@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T18:31:03.044Z",
+  "generatedAt": "2026-12-05T19:52:50.164Z",
   "source": {
     "title": "Nė dienos be lietuvių kalbos",
     "authors": "Virginija Stumbrienė, Aurelija Kaškelevičienė",
@@ -103,15 +103,52 @@
     },
     {
       "id": "nd-03",
-      "slug": "nd-03",
+      "slug": "nd-03-cia-mano-seima",
       "number": 3,
       "title": "Čia mano šeima",
       "subtitle": "Это моя семья",
       "support": "instructions",
-      "status": "soon",
-      "chapterCount": 0,
-      "blockCount": 0,
-      "chapters": []
+      "cover": "/book/media/03-cover.webp",
+      "status": "ready",
+      "chapterCount": 7,
+      "blockCount": 84,
+      "chapters": [
+        {
+          "title": "Čia mano šeima",
+          "titleRu": "Это моя семья",
+          "blockCount": 3
+        },
+        {
+          "title": "Pokalbiai",
+          "titleRu": "Диалоги",
+          "blockCount": 7
+        },
+        {
+          "title": "Žodynas",
+          "titleRu": "Словарь",
+          "blockCount": 8
+        },
+        {
+          "title": "Gramatika",
+          "titleRu": "Грамматика",
+          "blockCount": 11
+        },
+        {
+          "title": "Užduotys",
+          "titleRu": "Упражнения",
+          "blockCount": 44
+        },
+        {
+          "title": "Klausymas",
+          "titleRu": "Аудирование",
+          "blockCount": 6
+        },
+        {
+          "title": "Skaitymas",
+          "titleRu": "Чтение",
+          "blockCount": 5
+        }
+      ]
     },
     {
       "id": "nd-04",

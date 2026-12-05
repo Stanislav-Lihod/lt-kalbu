@@ -125,14 +125,24 @@ function checkFindWords(where, block) {
     problems.push(`${where}: нет сгенерированной сетки`);
     return;
   }
-  if (generated.grid.length !== generated.size) {
+  const rows = generated.size;
+  const cols = generated.cols ?? generated.size;
+  if (generated.grid.length !== rows) {
     problems.push(`${where}: высота сетки не совпадает с size`);
   }
   const flat = generated.grid.flat();
-  if (flat.length !== generated.size * generated.size) {
-    problems.push(`${where}: сетка не квадратная`);
+  if (flat.length !== rows * cols) {
+    problems.push(
+      `${where}: в сетке ${flat.length} букв вместо ${rows * cols}`,
+    );
   }
-  const size = generated.size;
+  for (const [index, row] of generated.grid.entries()) {
+    if (row.length !== cols) {
+      problems.push(
+        `${where}: в строке ${index} ${row.length} букв вместо ${cols}`,
+      );
+    }
+  }
   const directions = [
     [0, 1],
     [0, -1],
@@ -144,8 +154,8 @@ function checkFindWords(where, block) {
     [-1, 1],
   ];
   const hasWord = (word) => {
-    for (let r = 0; r < size; r++) {
-      for (let c = 0; c < size; c++) {
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < cols; c++) {
         for (const [dr, dc] of directions) {
           let found = true;
           for (let i = 0; i < word.length; i++) {

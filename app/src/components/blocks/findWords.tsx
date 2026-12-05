@@ -29,7 +29,7 @@ const DIRECTIONS = [
   [-1, 1],
 ];
 
-function buildPath(start: Cell, end: Cell, size: number): Cell[] | null {
+function buildPath(start: Cell, end: Cell, rows: number, cols: number): Cell[] | null {
   const dr = end.r - start.r;
   const dc = end.c - start.c;
   if (dr === 0 && dc === 0) return [start];
@@ -42,24 +42,24 @@ function buildPath(start: Cell, end: Cell, size: number): Cell[] | null {
   for (let i = 0; i <= len; i++) {
     const r = start.r + sr * i;
     const c = start.c + sc * i;
-    if (r < 0 || r >= size || c < 0 || c >= size) return null;
+    if (r < 0 || r >= rows || c < 0 || c >= cols) return null;
     cells.push({ r, c });
   }
   return cells;
 }
 
-function cellsOf(words: string[], grid: string[][], size: number): Set<string> {
+function cellsOf(words: string[], grid: string[][], rows: number, cols: number): Set<string> {
   const all = new Set<string>();
   for (const word of words) {
-    for (let r = 0; r < size; r++) {
-      for (let c = 0; c < size; c++) {
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < cols; c++) {
         for (const [dr, dc] of DIRECTIONS) {
           const cells: Cell[] = [];
           let ok = true;
           for (let i = 0; i < word.length; i++) {
             const rr = r + (dr ?? 0) * i;
             const cc = c + (dc ?? 0) * i;
-            if (rr < 0 || rr >= size || cc < 0 || cc >= size) {
+            if (rr < 0 || rr >= rows || cc < 0 || cc >= cols) {
               ok = false;
               break;
             }
@@ -81,14 +81,15 @@ export function FindWordsView({ block }: { block: FindWordsBlock }) {
   const setResult = useProgress((s) => s.setResult);
   const clearResult = useProgress((s) => s.clearResult);
   const gen = block.generated;
-  const size = gen?.size ?? 0;
   const grid = useMemo(() => gen?.grid ?? [], [gen]);
+  const rows = grid.length;
+  const cols = grid[0]?.length ?? 0;
   const words = useMemo(() => gen?.words ?? [], [gen]);
   const restored = useRestoredDraft<FindWordsDraft>(block.id, words.length);
 
   const [found, setFound] = useState<string[]>(restored?.found ?? []);
   const [foundCells, setFoundCells] = useState<Set<string>>(
-    () => new Set(restored ? cellsOf(restored.found, grid, size) : []),
+    () => new Set(restored ? cellsOf(restored.found, grid, rows, cols) : []),
   );
   const [selection, setSelection] = useState<Selection | null>(null);
   const [checked, setChecked] = useState(restored?.checked ?? false);
@@ -110,7 +111,7 @@ export function FindWordsView({ block }: { block: FindWordsBlock }) {
     />
   ) : null;
 
-  if (!gen || !size) {
+  if (!gen || !rows || !cols) {
     return (
       <div className="ex">
         {task}
@@ -129,7 +130,7 @@ export function FindWordsView({ block }: { block: FindWordsBlock }) {
   };
 
   const update = (start: Cell, end: Cell) => {
-    const cells = buildPath(start, end, size);
+    const cells = buildPath(start, end, rows, cols);
     if (!cells) return;
     const word = cells.map((cell) => grid[cell.r]?.[cell.c] ?? '').join('');
     setSelection({ start, end, cells, word });
@@ -167,7 +168,7 @@ export function FindWordsView({ block }: { block: FindWordsBlock }) {
       <div className="fw">
         <div
           className="fw__grid"
-          style={{ ['--fw' as string]: size }}
+          style={{ ['--fw' as string]: cols }}
           onPointerDown={(e) => {
             const cell = cellFromPoint(e.clientX, e.clientY);
             if (cell) start(cell);
@@ -230,7 +231,7 @@ export function FindWordsView({ block }: { block: FindWordsBlock }) {
           type="button"
           className="btn btn--ghost"
           onClick={() => {
-            const all = cellsOf(words, grid, size);
+            const all = cellsOf(words, grid, rows, cols);
             setFound([...words]);
             setFoundCells(all);
             setChecked(true);

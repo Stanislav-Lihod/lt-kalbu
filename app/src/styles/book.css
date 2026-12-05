@@ -998,6 +998,25 @@
   color: var(--book-accent-dark);
 }
 
+.book-translation {
+  margin-top: 14px;
+  padding: 12px 16px;
+  border-left: 3px solid var(--book-accent);
+  border-radius: 0 8px 8px 0;
+  background: var(--book-accent-soft);
+  color: #3f4a52;
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+
+.book-translation p {
+  margin: 0 0 8px;
+}
+
+.book-translation p:last-child {
+  margin-bottom: 0;
+}
+
 @media (max-width: 700px) {
   .match__grid,
   .match__heads {
