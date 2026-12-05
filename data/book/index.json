@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T22:39:20.306Z",
+  "generatedAt": "2026-12-05T23:04:03.103Z",
   "source": {
     "title": "Nė dienos be lietuvių kalbos",
     "authors": "Virginija Stumbrienė, Aurelija Kaškelevičienė",
@@ -379,27 +379,87 @@
     },
     {
       "id": "nd-09",
-      "slug": "nd-09",
+      "slug": "nd-09-jauciuosi-puikiai",
       "number": 9,
       "title": "Jaučiuosi puikiai!",
       "subtitle": "Чувствую себя отлично!",
       "support": "none",
-      "status": "soon",
-      "chapterCount": 0,
-      "blockCount": 0,
-      "chapters": []
+      "cover": "/book/media/09-cover.webp",
+      "status": "ready",
+      "chapterCount": 7,
+      "blockCount": 96,
+      "chapters": [
+        {
+          "title": "Jaučiuosi puikiai!",
+          "blockCount": 3
+        },
+        {
+          "title": "Pokalbiai",
+          "blockCount": 9
+        },
+        {
+          "title": "Žodynas",
+          "blockCount": 14
+        },
+        {
+          "title": "Gramatika",
+          "blockCount": 9
+        },
+        {
+          "title": "Užduotys",
+          "blockCount": 34
+        },
+        {
+          "title": "Klausymas",
+          "blockCount": 11
+        },
+        {
+          "title": "Skaitymas",
+          "blockCount": 16
+        }
+      ]
     },
     {
       "id": "nd-10",
-      "slug": "nd-10",
+      "slug": "nd-10-ka-veiki-siandien",
       "number": 10,
       "title": "Ką veiki šiandien?",
       "subtitle": "Что ты делаешь сегодня?",
       "support": "none",
-      "status": "soon",
-      "chapterCount": 0,
-      "blockCount": 0,
-      "chapters": []
+      "cover": "/book/media/10-cover.webp",
+      "status": "ready",
+      "chapterCount": 7,
+      "blockCount": 88,
+      "chapters": [
+        {
+          "title": "Ką veiki šiandien?",
+          "blockCount": 3
+        },
+        {
+          "title": "Pokalbiai",
+          "blockCount": 12
+        },
+        {
+          "title": "Žodynas",
+          "blockCount": 12
+        },
+        {
+          "title": "Gramatika",
+          "blockCount": 7
+        },
+        {
+          "title": "Užduotys",
+          "blockCount": 36
+        },
+        {
+          "title": "Klausymas",
+          "blockCount": 7
+        },
+        {
+          "title": "Skaitymas",
+          "blockCount": 11
+        }
+      ]
     },
     {
       "id": "nd-11",

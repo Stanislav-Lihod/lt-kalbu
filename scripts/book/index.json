@@ -85,7 +85,8 @@
       "title": "Jaučiuosi puikiai!",
       "subtitle": "Чувствую себя отлично!",
       "support": "none",
-      "status": "soon"
+      "status": "ready",
+      "cover": "/book/media/09-cover.webp"
     },
     {
       "id": "nd-10",
@@ -93,7 +94,8 @@
       "title": "Ką veiki šiandien?",
       "subtitle": "Что ты делаешь сегодня?",
       "support": "none",
-      "status": "soon"
+      "status": "ready",
+      "cover": "/book/media/10-cover.webp"
     },
     {
       "id": "nd-11",
