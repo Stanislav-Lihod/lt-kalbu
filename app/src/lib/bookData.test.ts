@@ -17,6 +17,8 @@ const lesson7 = readData<BookLesson>('book/nd-07.json');
 const lesson8 = readData<BookLesson>('book/nd-08.json');
 const lesson9 = readData<BookLesson>('book/nd-09.json');
 const lesson10 = readData<BookLesson>('book/nd-10.json');
+const lesson11 = readData<BookLesson>('book/nd-11.json');
+const lesson12 = readData<BookLesson>('book/nd-12.json');
 
 function gapBodies(raw: string): string[] {
   return [...raw.matchAll(/\*([^*]+)\*/g)].map((match) => match[1] ?? '');
@@ -1118,6 +1120,185 @@ describe('data/book nd-09 and nd-10', () => {
 
   it('в главах 9 и 10 нет русского слоя и все медиа на месте', () => {
     for (const bookLesson of [lesson9, lesson10]) {
+      for (const block of bookLesson.chapters.flatMap((chapter) => chapter.blocks)) {
+        expect('ru' in block).toBe(false);
+      }
+    }
+    for (const name of mediaNames) {
+      const file = new URL(`../../../data/book/media/${name}`, import.meta.url);
+      expect(existsSync(file)).toBe(true);
+      expect(statSync(file).size).toBeGreaterThan(0);
+    }
+  });
+});
+
+describe('data/book nd-11 and nd-12', () => {
+  const mediaNames = [
+    '11-cover.webp',
+    '11-village.webp',
+    '11-camp.webp',
+    '11-winter.webp',
+    '11-tv.webp',
+    '11-pic-camp.webp',
+    '11-pic-tv.webp',
+    '11-pic-winter.webp',
+    '11-pic-chess.webp',
+    '11-comic-a.webp',
+    '11-comic-b.webp',
+    '11-comic-c.webp',
+    '11-comic-d.webp',
+    '11-comic-e.webp',
+    '11-comic-f.webp',
+    '12-cover.webp',
+    '12-letters.webp',
+    '12-birthday.webp',
+    '12-garnys.webp',
+    '12-christmas.webp',
+  ];
+
+  it('глава 11 — 7 экранов, 6 диалогов, 180 слов и 26 заданий', () => {
+    expect(lesson11.support).toBe('none');
+    expect(lesson11.chapters.map((chapter) => chapter.title)).toEqual([
+      'Kaip smagu!',
+      'Pokalbiai',
+      'Žodynas',
+      'Gramatika',
+      'Užduotys',
+      'Klausymas',
+      'Skaitymas',
+    ]);
+
+    const blocks = lesson11.chapters.flatMap((chapter) => chapter.blocks);
+    const dialogues = blocks.filter((block) => block.kind === 'dialogue');
+    expect(dialogues).toHaveLength(6);
+    for (const block of dialogues) {
+      if (block.kind !== 'dialogue') continue;
+      expect(block.params.lines.every((line) => !('ru' in line))).toBe(true);
+      expect(block.params.audio?.path).toBe(`/book/audio/11-pokalbis-${block.params.number}.mp3`);
+      expect(existsSync(new URL(`../../../data${block.params.audio?.path}`, import.meta.url))).toBe(
+        true,
+      );
+    }
+
+    const exercises = lesson11.chapters.find((chapter) => chapter.title === 'Užduotys');
+    const numbers = (exercises?.blocks ?? [])
+      .map((block) => Number(block.title.split('.')[0]))
+      .filter((number) => Number.isFinite(number) && number > 0);
+    expect(new Set(numbers).size).toBe(26);
+
+    const vocab = lesson11.chapters.find((chapter) => chapter.title === 'Žodynas');
+    const rows = (vocab?.blocks ?? [])
+      .filter((block) => block.kind === 'vocab')
+      .flatMap((block) => (block.kind === 'vocab' ? block.params.rows : []));
+    expect(rows).toHaveLength(180);
+    expect(rows.every((row) => row.lt.length > 0 && row.tr === '')).toBe(true);
+
+    const findWords = blocks.find((block) => block.kind === 'findWords');
+    expect(findWords?.kind).toBe('findWords');
+    if (findWords?.kind === 'findWords') {
+      expect(findWords.generated?.grid).toHaveLength(10);
+      expect(findWords.generated?.grid.every((row) => row.length === 10)).toBe(true);
+      expect(findWords.generated?.words).toHaveLength(25);
+    }
+
+    const listening = lesson11.chapters.find((chapter) => chapter.title === 'Klausymas');
+    const listeningAudio = (listening?.blocks ?? []).filter((block) => block.kind === 'audio');
+    expect(listeningAudio).toHaveLength(4);
+    const listeningPaths = listeningAudio.map((block) =>
+      block.kind === 'audio' ? block.params.files?.[0]?.path : null,
+    );
+    expect(listeningPaths).toEqual([
+      '/book/audio/11-klausymas-1.mp3',
+      '/book/audio/11-klausymas-2.mp3',
+      '/book/audio/11-klausymas-3.mp3',
+      '/book/audio/11-klausymas-4.mp3',
+    ]);
+
+    const reading = lesson11.chapters.find((chapter) => chapter.title === 'Skaitymas');
+    const readingAudio = (reading?.blocks ?? []).filter((block) => block.kind === 'audio');
+    expect(readingAudio).toHaveLength(2);
+    expect(
+      readingAudio.map((block) => (block.kind === 'audio' ? block.params.files?.[0]?.path : null)),
+    ).toEqual(['/book/audio/11-skaitymas-2.mp3', '/book/audio/11-skaitymas-3.mp3']);
+
+    for (const block of blocks) {
+      if (block.kind !== 'blanks') continue;
+      const raw = (block.params.questions ?? []).map(String).join('\n');
+      expect((raw.match(/\*/g) ?? []).length % 2).toBe(0);
+    }
+  });
+
+  it('глава 12 — 6 экранов, 5 диалогов, 85 слов и 16 заданий', () => {
+    expect(lesson12.support).toBe('none');
+    expect(lesson12.chapters.map((chapter) => chapter.title)).toEqual([
+      'Sveikinu!',
+      'Pokalbiai',
+      'Žodynas',
+      'Užduotys',
+      'Klausymas',
+      'Skaitymas',
+    ]);
+
+    const blocks = lesson12.chapters.flatMap((chapter) => chapter.blocks);
+    const dialogues = blocks.filter((block) => block.kind === 'dialogue');
+    expect(dialogues).toHaveLength(5);
+    for (const block of dialogues) {
+      if (block.kind !== 'dialogue') continue;
+      expect(block.params.lines.every((line) => !('ru' in line))).toBe(true);
+      expect(block.params.audio?.path).toBe(`/book/audio/12-pokalbis-${block.params.number}.mp3`);
+      expect(existsSync(new URL(`../../../data${block.params.audio?.path}`, import.meta.url))).toBe(
+        true,
+      );
+    }
+
+    const exercises = lesson12.chapters.find((chapter) => chapter.title === 'Užduotys');
+    const numbers = (exercises?.blocks ?? [])
+      .map((block) => Number(block.title.split('.')[0]))
+      .filter((number) => Number.isFinite(number) && number > 0);
+    expect(new Set(numbers).size).toBe(16);
+
+    const vocab = lesson12.chapters.find((chapter) => chapter.title === 'Žodynas');
+    const rows = (vocab?.blocks ?? [])
+      .filter((block) => block.kind === 'vocab')
+      .flatMap((block) => (block.kind === 'vocab' ? block.params.rows : []));
+    expect(rows).toHaveLength(85);
+    expect(rows.every((row) => row.lt.length > 0 && row.tr === '')).toBe(true);
+
+    const findWords = blocks.find((block) => block.kind === 'findWords');
+    expect(findWords?.kind).toBe('findWords');
+    if (findWords?.kind === 'findWords') {
+      expect(findWords.generated?.grid).toHaveLength(10);
+      expect(findWords.generated?.grid.every((row) => row.length === 10)).toBe(true);
+      expect(findWords.generated?.words).toHaveLength(23);
+    }
+
+    const listening = lesson12.chapters.find((chapter) => chapter.title === 'Klausymas');
+    const listeningAudio = (listening?.blocks ?? []).filter((block) => block.kind === 'audio');
+    expect(listeningAudio).toHaveLength(5);
+
+    const reading = lesson12.chapters.find((chapter) => chapter.title === 'Skaitymas');
+    const readingAudio = (reading?.blocks ?? []).filter((block) => block.kind === 'audio');
+    expect(
+      readingAudio.map((block) => (block.kind === 'audio' ? block.params.files?.[0]?.path : null)),
+    ).toEqual(['/book/audio/12-skaitymas-2.mp3', '/book/audio/12-skaitymas-3.mp3']);
+
+    const hymns = (exercises?.blocks ?? []).filter(
+      (block) => block.kind === 'audio' && block.title.startsWith('14.'),
+    );
+    expect(hymns).toHaveLength(1);
+    expect(hymns[0]?.kind === 'audio' ? hymns[0].params.files?.[0]?.path : null).toBe(
+      '/book/audio/12-skaitymas-1.mp3',
+    );
+
+    for (const block of blocks) {
+      if (block.kind !== 'blanks') continue;
+      const raw = (block.params.questions ?? []).map(String).join('\n');
+      expect((raw.match(/\*/g) ?? []).length % 2).toBe(0);
+    }
+  });
+
+  it('в главах 11 и 12 нет русского слоя и все медиа на месте', () => {
+    for (const bookLesson of [lesson11, lesson12]) {
       for (const block of bookLesson.chapters.flatMap((chapter) => chapter.blocks)) {
         expect('ru' in block).toBe(false);
       }

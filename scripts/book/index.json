@@ -103,7 +103,8 @@
       "title": "Kaip smagu!",
       "subtitle": "Как весело!",
       "support": "none",
-      "status": "soon"
+      "status": "ready",
+      "cover": "/book/media/11-cover.webp"
     },
     {
       "id": "nd-12",
@@ -111,7 +112,8 @@
       "title": "Sveikinu!",
       "subtitle": "Поздравляю!",
       "support": "none",
-      "status": "soon"
+      "status": "ready",
+      "cover": "/book/media/12-cover.webp"
     }
   ]
 }

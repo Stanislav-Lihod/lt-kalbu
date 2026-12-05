@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T23:04:03.103Z",
+  "generatedAt": "2026-12-05T23:38:04.196Z",
   "source": {
     "title": "Nė dienos be lietuvių kalbos",
     "authors": "Virginija Stumbrienė, Aurelija Kaškelevičienė",
@@ -463,27 +463,83 @@
     },
     {
       "id": "nd-11",
-      "slug": "nd-11",
+      "slug": "nd-11-kaip-smagu",
       "number": 11,
       "title": "Kaip smagu!",
       "subtitle": "Как весело!",
       "support": "none",
-      "status": "soon",
-      "chapterCount": 0,
-      "blockCount": 0,
-      "chapters": []
+      "cover": "/book/media/11-cover.webp",
+      "status": "ready",
+      "chapterCount": 7,
+      "blockCount": 103,
+      "chapters": [
+        {
+          "title": "Kaip smagu!",
+          "blockCount": 3
+        },
+        {
+          "title": "Pokalbiai",
+          "blockCount": 8
+        },
+        {
+          "title": "Žodynas",
+          "blockCount": 22
+        },
+        {
+          "title": "Gramatika",
+          "blockCount": 8
+        },
+        {
+          "title": "Užduotys",
+          "blockCount": 43
+        },
+        {
+          "title": "Klausymas",
+          "blockCount": 10
+        },
+        {
+          "title": "Skaitymas",
+          "blockCount": 9
+        }
+      ]
     },
     {
       "id": "nd-12",
-      "slug": "nd-12",
+      "slug": "nd-12-sveikinu",
       "number": 12,
       "title": "Sveikinu!",
       "subtitle": "Поздравляю!",
       "support": "none",
-      "status": "soon",
-      "chapterCount": 0,
-      "blockCount": 0,
-      "chapters": []
+      "cover": "/book/media/12-cover.webp",
+      "status": "ready",
+      "chapterCount": 6,
+      "blockCount": 65,
+      "chapters": [
+        {
+          "title": "Sveikinu!",
+          "blockCount": 3
+        },
+        {
+          "title": "Pokalbiai",
+          "blockCount": 7
+        },
+        {
+          "title": "Žodynas",
+          "blockCount": 11
+        },
+        {
+          "title": "Užduotys",
+          "blockCount": 21
+        },
+        {
+          "title": "Klausymas",
+          "blockCount": 14
+        },
+        {
+          "title": "Skaitymas",
+          "blockCount": 9
+        }
+      ]
     }
   ]
 }
