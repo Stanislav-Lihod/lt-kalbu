@@ -7,6 +7,12 @@ import { ChoiceView } from './blocks/choice';
 import { CrosswordView } from './blocks/crossword';
 import { DragImageView } from './blocks/dragImage';
 import { DragTextView } from './blocks/dragText';
+import { DialogueView } from './blocks/dialogue';
+import { FillTableView } from './blocks/fillTable';
+import { MatchView } from './blocks/match';
+import { OpenTaskView } from './blocks/openTask';
+import { TrueFalseView } from './blocks/trueFalse';
+import { WordChainView } from './blocks/wordChain';
 import { FindWordsView } from './blocks/findWords';
 import { FlashcardsView } from './blocks/flashcards';
 import { HotspotsView } from './blocks/hotspots';
@@ -54,6 +60,18 @@ function renderBlock(block: Block) {
       return <FindWordsView block={block} />;
     case 'flashcards':
       return <FlashcardsView block={block} />;
+    case 'dialogue':
+      return <DialogueView block={block} />;
+    case 'match':
+      return <MatchView block={block} />;
+    case 'fillTable':
+      return <FillTableView block={block} />;
+    case 'trueFalse':
+      return <TrueFalseView block={block} />;
+    case 'openTask':
+      return <OpenTaskView block={block} />;
+    case 'wordChain':
+      return <WordChainView block={block} />;
     default:
       return <PlaceholderView block={block} />;
   }

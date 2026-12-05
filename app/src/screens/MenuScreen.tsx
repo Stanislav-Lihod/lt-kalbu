@@ -163,6 +163,16 @@ export function MenuScreen() {
       </header>
 
       <div className="wrap menu__body">
+        <Link className="book-promo" to="/book">
+          <img className="book-promo__art" src="/book/media/01-cover.webp" alt="" />
+          <div className="book-promo__copy">
+            <span className="book-promo__eyebrow">{t('sectionBook')}</span>
+            <h2 className="book-promo__title">{t('bookMenuTitle')}</h2>
+            <p className="book-promo__sub">{t('bookMenuSub')}</p>
+          </div>
+          <span className="book-promo__open">{t('bookMenuOpen')} →</span>
+        </Link>
+
         <div className="cards">
           {index.lessons.map((lesson) => (
             <LessonCard

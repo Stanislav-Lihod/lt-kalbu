@@ -4,6 +4,11 @@ import { App } from './App';
 import './styles/fonts.css';
 import './styles/tokens.css';
 import './styles/global.css';
+import './styles/pictures.css';
+import './styles/dictionary.css';
+import './styles/games.css';
+import './styles/trainers.css';
+import './styles/book.css';
 
 const root = document.getElementById('root');
 if (!root) throw new Error('#root introuvable');

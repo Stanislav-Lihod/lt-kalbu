@@ -1,4 +1,18 @@
-import type { CourseIndex, ExtraContent, Lesson, QuizData, WordsData } from './types';
+import type {
+  BookIndex,
+  BookLesson,
+  CourseIndex,
+  DictionaryBookData,
+  DictionaryIndexData,
+  ExtraContent,
+  Lesson,
+  PicturesData,
+  QuizData,
+  SpeakingData,
+  TextsData,
+  WordsData,
+  WritingData,
+} from './types';
 
 const cache = new Map<string, unknown>();
 
@@ -30,5 +44,37 @@ export function loadQuiz(): Promise<QuizData> {
 }
 
 export function loadWords(): Promise<WordsData> {
-  return loadJSON<WordsData>('/course/words.json');
+  return loadJSON<WordsData>('/words.json');
+}
+
+export function loadTexts(): Promise<TextsData> {
+  return loadJSON<TextsData>('/texts.json');
+}
+
+export function loadPictures(): Promise<PicturesData> {
+  return loadJSON<PicturesData>('/pictures.json');
+}
+
+export function loadDictionaryIndex(): Promise<DictionaryIndexData> {
+  return loadJSON<DictionaryIndexData>('/dictionary/index.json');
+}
+
+export function loadDictionaryBook(id: string): Promise<DictionaryBookData> {
+  return loadJSON<DictionaryBookData>(`/dictionary/${id}.json`);
+}
+
+export function loadWriting(): Promise<WritingData> {
+  return loadJSON<WritingData>('/writing.json');
+}
+
+export function loadSpeaking(): Promise<SpeakingData> {
+  return loadJSON<SpeakingData>('/speaking.json');
+}
+
+export function loadBookIndex(): Promise<BookIndex> {
+  return loadJSON<BookIndex>('/book/index.json');
+}
+
+export function loadBookLesson(id: string): Promise<BookLesson> {
+  return loadJSON<BookLesson>(`/book/${id}.json`);
 }

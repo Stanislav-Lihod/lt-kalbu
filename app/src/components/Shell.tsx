@@ -1,12 +1,13 @@
 import { Link, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import { useT } from '../i18n';
+import { isMenuPath } from '../lib/sections';
 
 export function Shell() {
   const t = useT();
   const nav = useNavigate();
   const { pathname } = useLocation();
 
-  const isMenu = pathname === '/' || pathname === '/words' || pathname.startsWith('/words/');
+  const isMenu = isMenuPath(pathname);
 
   return (
     <div className="app">

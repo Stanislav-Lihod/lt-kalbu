@@ -81,6 +81,14 @@ export interface VocabBlock extends BlockBase {
   };
 }
 
+export interface WordCategory {
+  id: string;
+  titleLt: string;
+  titleRu: string;
+  icon: string;
+  count: number;
+}
+
 export interface WordEntry {
   id: string;
 
@@ -88,10 +96,12 @@ export interface WordEntry {
   lt: string;
   tr: string;
   audio?: string;
+  category: string;
 }
 
 export interface WordsData {
   generatedAt: string;
+  categories: WordCategory[];
   words: WordEntry[];
 }
 
@@ -278,6 +288,69 @@ export interface FlashcardsBlock extends BlockBase {
   };
 }
 
+export interface DialogueLine {
+  speaker: string;
+  lt: string;
+  ru?: string;
+}
+
+export interface DialogueBlock extends BlockBase {
+  kind: 'dialogue';
+  params: {
+    number: number;
+    audio?: MediaRef;
+    lines: DialogueLine[];
+  };
+}
+
+export interface MatchBlock extends BlockBase {
+  kind: 'match';
+  params: {
+    pairs: { left: string; right: string }[];
+    options?: string[];
+    leftTitle?: string;
+    rightTitle?: string;
+  };
+}
+
+export type FillTableCell = string | { answers: string[] };
+
+export interface FillTableBlock extends BlockBase {
+  kind: 'fillTable';
+  params: {
+    columns: string[];
+    rows: FillTableCell[][];
+  };
+}
+
+export interface TrueFalseBlock extends BlockBase {
+  kind: 'trueFalse';
+  params: {
+    statements: { text: string; correct: boolean }[];
+    trueLabel?: string;
+    falseLabel?: string;
+  };
+}
+
+export interface OpenTaskBlock extends BlockBase {
+  kind: 'openTask';
+  params: {
+    task?: string;
+    items?: string[];
+    placeholder?: string;
+    sample?: string | string[];
+  };
+}
+
+export interface WordChainBlock extends BlockBase {
+  kind: 'wordChain';
+  params: {
+    chain: string;
+    words: string[];
+    taskDescription?: string;
+  };
+}
+
 export interface UnknownBlock extends BlockBase {
   kind: 'unknown';
   params: Record<string, unknown>;
@@ -301,6 +374,12 @@ export type Block =
   | CrosswordBlock
   | FindWordsBlock
   | FlashcardsBlock
+  | DialogueBlock
+  | MatchBlock
+  | FillTableBlock
+  | TrueFalseBlock
+  | OpenTaskBlock
+  | WordChainBlock
   | UnknownBlock;
 
 export interface Chapter {
@@ -388,4 +467,207 @@ export interface QuizQuestion {
 export interface QuizData {
   meta: Record<string, unknown>;
   questions: QuizQuestion[];
+}
+
+export interface TextParagraph {
+  id: string;
+  lt: string;
+}
+
+export interface TextTopic {
+  id: string;
+  nr: number;
+  titleLt: string;
+  titleRu: string;
+  paragraphs: TextParagraph[];
+}
+
+export interface TextsDictionary {
+  exact: Record<string, string>;
+  stems: Record<string, string>;
+}
+
+export interface TextsData {
+  generatedAt: string;
+  topics: TextTopic[];
+  dictionary: TextsDictionary;
+}
+
+export interface PictureVariant {
+  label: string | null;
+  image: string;
+  description: string;
+  answer: string;
+  translation: string;
+  notes: string[];
+  questions: string[];
+}
+
+export interface PictureTopic {
+  id: string;
+  nr: number;
+  title: string;
+  variants: PictureVariant[];
+}
+
+export interface PicturesData {
+  generatedAt: string;
+  topics: PictureTopic[];
+}
+
+export interface DictionaryWord {
+  lt: string;
+  ru: string;
+  g?: string;
+  f?: string;
+}
+
+export interface DictionaryGroup {
+  kind: 'group';
+  lt: string;
+  ru: string;
+}
+
+export type DictionaryEntry = DictionaryWord | DictionaryGroup;
+
+export interface DictionarySection {
+  id: string;
+  nr: number;
+  titleLt: string;
+  shortRu: string;
+  words: DictionaryEntry[];
+}
+
+export interface DictionaryTheme {
+  id: string;
+  nr?: number;
+  title: string;
+  letter?: string;
+  words: DictionaryWord[];
+}
+
+export interface DictionaryPart {
+  id: string;
+  title: string;
+  themes: DictionaryTheme[];
+}
+
+export interface DictionaryBookMeta {
+  id: string;
+  nr: number;
+  titleRu: string;
+  titleLt: string;
+  subtitleLt: string;
+  year: string;
+  wordUnit: string;
+  tone: string;
+  kind: 'lessons' | 'thematic';
+  partCount: number | null;
+  themeCount: number | null;
+  wordCount: number;
+}
+
+export interface DictionaryIndexData {
+  generatedAt: string;
+  books: DictionaryBookMeta[];
+}
+
+export interface DictionaryBookData extends DictionaryBookMeta {
+  sections?: DictionarySection[];
+  parts?: DictionaryPart[];
+}
+
+export interface WritingTask {
+  id: string;
+  emoji: string;
+  titleRu: string;
+  topic: string;
+  brief: string;
+  points: string[];
+  modelLt: string;
+  modelRu: string;
+}
+
+export interface WritingData {
+  generatedAt: string;
+  starters: Record<string, string>;
+  tasks: WritingTask[];
+}
+
+export interface SpeakingTopic {
+  id: string;
+  emoji: string;
+  titleRu: string;
+  questions: string[];
+}
+
+export interface SpeakingQuestion {
+  question: string;
+  topicId: string;
+}
+
+export interface SpeakingData {
+  generatedAt: string;
+  topics: SpeakingTopic[];
+  questions: SpeakingQuestion[];
+}
+
+export type BookSupport = 'full' | 'instructions' | 'onDemand' | 'none';
+
+export interface BookBlockMeta {
+  ru?: { title?: string; hint?: string };
+}
+
+export type BookBlock = Block & BookBlockMeta;
+
+export interface BookChapter {
+  index: number;
+  title: string;
+  titleRu?: string;
+  blockCount: number;
+  blocks: BookBlock[];
+}
+
+export interface BookLesson {
+  id: string;
+  slug: string;
+  number: number;
+  title: string;
+  subtitle: string;
+  support: BookSupport;
+  cover?: string;
+  language: string;
+  chapters: BookChapter[];
+}
+
+export interface BookChapterSummary {
+  title: string;
+  titleRu?: string;
+  blockCount: number;
+}
+
+export interface BookLessonSummary {
+  id: string;
+  slug: string;
+  number: number;
+  title: string;
+  subtitle: string;
+  support: BookSupport;
+  cover?: string;
+  status: 'ready' | 'soon';
+  chapterCount: number;
+  blockCount: number;
+  chapters: BookChapterSummary[];
+}
+
+export interface BookIndex {
+  generatedAt: string;
+  source: {
+    title: string;
+    authors: string;
+    publisher: string;
+    year: number;
+    license: string;
+  };
+  lessons: BookLessonSummary[];
 }

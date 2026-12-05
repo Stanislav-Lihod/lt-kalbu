@@ -1,11 +1,13 @@
 import { Volume2 } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { Link, useNavigate, useParams } from 'react-router-dom';
 import { ProgressRing } from '../components/ProgressRing';
 import { SectionNav } from '../components/SectionNav';
 import { loadWords } from '../data/load';
-import type { WordEntry } from '../data/types';
+import type { WordEntry, WordsData } from '../data/types';
 import { useT } from '../i18n';
+import { findAudio, playLt, stopPlayback, useAudioManifest } from '../lib/audio';
+import { hasSpeechSynthesis } from '../lib/speak';
 import { countLearned, countStarted, selectDeck } from '../lib/words';
 import { useWords } from '../store/words';
 
@@ -68,11 +70,13 @@ function WordsDeck({ words, direction, onChangeDirection, onRestart }: DeckProps
     startedAt: number;
   } | null>(null);
   const audio = useRef<HTMLAudioElement | null>(null);
+  const audioManifest = useAudioManifest('words');
 
   useEffect(() => {
     return () => {
       audio.current?.pause();
       audio.current = null;
+      stopPlayback();
     };
   }, []);
 
@@ -118,9 +122,16 @@ function WordsDeck({ words, direction, onChangeDirection, onRestart }: DeckProps
     return () => window.removeEventListener('keydown', onKey);
   });
 
-  const playAudio = (src: string) => {
+  const playWord = (word: WordEntry) => {
+    if (!word.audio) {
+      audio.current?.pause();
+      playLt(word.lt, findAudio(audioManifest, word.lt));
+      return;
+    }
+    stopPlayback();
     if (!audio.current) audio.current = new Audio();
     const player = audio.current;
+    const src = word.audio;
     if (player.src !== new URL(src, window.location.href).href) player.src = src;
     void player.play().catch(() => undefined);
   };
@@ -248,7 +259,7 @@ function WordsDeck({ words, direction, onChangeDirection, onRestart }: DeckProps
               <span className="words__word" lang={direction === 'lt' ? 'lt' : undefined}>
                 {front}
               </span>
-              {current.audio && (
+              {(current.audio || hasSpeechSynthesis() || findAudio(audioManifest, current.lt)) && (
                 <button
                   type="button"
                   className="words__audio"
@@ -257,7 +268,7 @@ function WordsDeck({ words, direction, onChangeDirection, onRestart }: DeckProps
                   onPointerUp={(e) => e.stopPropagation()}
                   onClick={(e) => {
                     e.stopPropagation();
-                    if (current.audio) playAudio(current.audio);
+                    playWord(current);
                   }}
                 >
                   <Volume2 size={18} strokeWidth={2.2} />
@@ -311,13 +322,14 @@ function WordsDeck({ words, direction, onChangeDirection, onRestart }: DeckProps
 
 export function WordsScreen() {
   const t = useT();
-  const { lesson } = useParams();
+  const nav = useNavigate();
+  const { lesson, category } = useParams<{ lesson?: string; category?: string }>();
   const init = useWords((s) => s.init);
   const ready = useWords((s) => s.ready);
   const states = useWords((s) => s.states);
   const resetAll = useWords((s) => s.resetAll);
 
-  const [words, setWords] = useState<WordEntry[] | null>(null);
+  const [data, setData] = useState<WordsData | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [direction, setDirection] = useState<Direction>(readDirection);
   const [round, setRound] = useState(0);
@@ -325,18 +337,26 @@ export function WordsScreen() {
   useEffect(() => {
     void init();
     loadWords()
-      .then((data) => setWords(data.words))
+      .then(setData)
       .catch((e: unknown) => setError(e instanceof Error ? e.message : String(e)));
   }, [init]);
 
-  const pool = useMemo(
-    () => (words ?? []).filter((word) => !lesson || word.lessons.includes(lesson)),
-    [words, lesson],
-  );
+  const categories = data?.categories ?? [];
+  const activeCategory =
+    category && categories.some((item) => item.id === category) ? category : null;
+  const activeLesson = lesson ?? null;
+  const currentCategory = categories.find((item) => item.id === activeCategory);
 
-  const started = words ? countStarted(words, states) : 0;
-  const learned = words ? countLearned(words, states) : 0;
-  const total = words?.length ?? 0;
+  const pool = useMemo(() => {
+    const words = data?.words ?? [];
+    if (activeCategory) return words.filter((word) => word.category === activeCategory);
+    if (activeLesson) return words.filter((word) => word.lessons.includes(activeLesson));
+    return words;
+  }, [data, activeCategory, activeLesson]);
+
+  const started = countStarted(pool, states);
+  const learned = countLearned(pool, states);
+  const total = pool.length;
 
   const changeDirection = (value: Direction) => {
     setDirection(value);
@@ -345,6 +365,10 @@ export function WordsScreen() {
     } catch {
       void 0;
     }
+  };
+
+  const openCategory = (id: string) => {
+    void nav(id === 'all' ? '/words' : `/words/category/${id}`);
   };
 
   if (error)
@@ -361,9 +385,13 @@ export function WordsScreen() {
           <div className="hero__top">
             <div>
               <h1 className="hero__title">
-                {lesson ? t('wordsLessonTitle', { n: lesson }) : t('wordsTitle')}
+                {currentCategory
+                  ? currentCategory.titleRu
+                  : activeLesson
+                    ? t('wordsLessonTitle', { n: Number(activeLesson) })
+                    : t('wordsTitle')}
               </h1>
-              <p className="words__sub">{t('wordsSub')}</p>
+              <p className="words__sub">{activeLesson ? t('wordsLessonSub') : t('wordsSub')}</p>
             </div>
             <div className="hero__stats">
               <ProgressRing
@@ -401,18 +429,58 @@ export function WordsScreen() {
       </header>
 
       <div className="wrap menu__body words__body">
-        {!words || !ready ? (
+        {!data || !ready ? (
           <div className="center">{t('loading')}</div>
-        ) : pool.length === 0 ? (
-          <div className="center">{t('wordsEmpty')}</div>
         ) : (
-          <WordsDeck
-            key={`${lesson ?? 'all'}-${round}`}
-            words={pool}
-            direction={direction}
-            onChangeDirection={changeDirection}
-            onRestart={() => setRound((value) => value + 1)}
-          />
+          <>
+            {activeLesson ? (
+              <Link className="words__back" to="/words">
+                ← {t('wordsBackToCards')}
+              </Link>
+            ) : (
+              <div className="words__filters">
+                <div className="words__filter-row" role="group" aria-label={t('wordsCategories')}>
+                  <span className="words__filter-label">{t('wordsCategories')}</span>
+                  <div className="words__chips">
+                    <button
+                      type="button"
+                      className={`words__chip ${!activeCategory ? 'is-active' : ''}`}
+                      aria-pressed={!activeCategory}
+                      onClick={() => openCategory('all')}
+                    >
+                      {t('wordsAll')}
+                    </button>
+                    {categories.map((item) => (
+                      <button
+                        key={item.id}
+                        type="button"
+                        title={item.titleLt}
+                        className={`words__chip ${activeCategory === item.id ? 'is-active' : ''}`}
+                        aria-pressed={activeCategory === item.id}
+                        onClick={() => openCategory(item.id)}
+                      >
+                        <span aria-hidden="true">{item.icon}</span>
+                        {item.titleRu}
+                        <small>{item.count}</small>
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            )}
+
+            {pool.length === 0 ? (
+              <div className="center">{t('wordsEmpty')}</div>
+            ) : (
+              <WordsDeck
+                key={`${activeCategory ?? activeLesson ?? 'all'}-${round}`}
+                words={pool}
+                direction={direction}
+                onChangeDirection={changeDirection}
+                onRestart={() => setRound((value) => value + 1)}
+              />
+            )}
+          </>
         )}
       </div>
     </div>

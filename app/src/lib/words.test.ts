@@ -17,6 +17,7 @@ const word = (id: string, lessons = ['01']): WordEntry => ({
   lessons,
   lt: `lt-${id}`,
   tr: `ru-${id}`,
+  category: 'pazintys',
 });
 
 const words = ['a', 'b', 'c', 'd', 'e', 'f'].map((id) => word(id));

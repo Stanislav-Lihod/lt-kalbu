@@ -1,0 +1,369 @@
+import { existsSync, readFileSync, statSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+import type { BookIndex, BookLesson, BookSupport } from '../data/types';
+import { resolveRu } from './ruMode';
+
+const readData = <T>(name: string): T =>
+  JSON.parse(readFileSync(new URL(`../../../data/${name}`, import.meta.url), 'utf8')) as T;
+
+const index = readData<BookIndex>('book/index.json');
+const lesson = readData<BookLesson>('book/nd-01.json');
+const lesson2 = readData<BookLesson>('book/nd-02.json');
+
+function gapBodies(raw: string): string[] {
+  return [...raw.matchAll(/\*([^*]+)\*/g)].map((match) => match[1] ?? '');
+}
+
+describe('data/book', () => {
+  it('в индексе 12 глав и готовые главы описаны полностью', () => {
+    expect(index.lessons).toHaveLength(12);
+    for (const item of index.lessons) {
+      expect(item.number).toBeGreaterThan(0);
+      expect(item.title.length).toBeGreaterThan(0);
+      expect(item.subtitle.length).toBeGreaterThan(0);
+      expect(['full', 'instructions', 'onDemand', 'none']).toContain(item.support);
+      if (item.status === 'ready') {
+        expect(item.chapterCount).toBeGreaterThan(0);
+        expect(item.chapters).toHaveLength(item.chapterCount);
+        expect(item.blockCount).toBeGreaterThan(0);
+      }
+    }
+  });
+
+  it('у готовой главы стабильные id блоков и совпадает счёт', () => {
+    expect(lesson.id).toBe('nd-01');
+    expect(lesson.chapters.length).toBeGreaterThan(0);
+    const ids = new Set<string>();
+    let total = 0;
+    lesson.chapters.forEach((chapter, chapterIndex) => {
+      expect(chapter.index).toBe(chapterIndex);
+      expect(chapter.title.length).toBeGreaterThan(0);
+      for (const block of chapter.blocks) {
+        expect(block.id).toMatch(new RegExp(`^nd-01/c${chapterIndex}/b\\d+$`));
+        expect(ids.has(block.id)).toBe(false);
+        ids.add(block.id);
+        total += 1;
+      }
+    });
+    const summary = index.lessons.find((item) => item.id === lesson.id);
+    expect(summary?.blockCount).toBe(total);
+    expect(summary?.chapterCount).toBe(lesson.chapters.length);
+  });
+
+  it('каждый диалог озвучен и файл на месте', () => {
+    const dialogues = lesson.chapters.flatMap((chapter) =>
+      chapter.blocks.filter((block) => block.kind === 'dialogue'),
+    );
+    expect(dialogues).toHaveLength(9);
+    for (const block of dialogues) {
+      if (block.kind !== 'dialogue') continue;
+      expect(block.params.lines.length).toBeGreaterThan(0);
+      for (const line of block.params.lines) {
+        expect(line.speaker.length).toBeGreaterThan(0);
+        expect(line.lt.length).toBeGreaterThan(0);
+        expect(line.ru?.length ?? 0).toBeGreaterThan(0);
+      }
+      expect(block.params.audio?.mime).toBe('audio/mpeg');
+      expect(block.params.audio?.path).toMatch(/^\/book\/audio\/01-pokalbis-\d\.mp3$/);
+      const file = new URL(`../../../data${block.params.audio?.path}`, import.meta.url);
+      expect(existsSync(file)).toBe(true);
+      expect(statSync(file).size).toBeGreaterThan(0);
+    }
+  });
+
+  it('в упражнениях нет парных ошибок и пустых ответов', () => {
+    const blanks = lesson.chapters.flatMap((chapter) =>
+      chapter.blocks.filter((block) => block.kind === 'blanks'),
+    );
+    expect(blanks.length).toBeGreaterThan(0);
+    for (const block of blanks) {
+      if (block.kind !== 'blanks') continue;
+      const raw = [block.params.text ?? '', ...(block.params.questions ?? []).map(String)].join(
+        '\n',
+      );
+      const stars = (raw.match(/\*/g) ?? []).length;
+      expect(stars % 2).toBe(0);
+      const bodies = gapBodies(raw);
+      expect(bodies.length).toBeGreaterThan(0);
+      for (const body of bodies) {
+        expect(body.trim().length).toBeGreaterThan(0);
+        expect(body.split('/').every((answer) => answer.trim().length > 0)).toBe(true);
+      }
+    }
+  });
+
+  it('в главе 1 полная структура книги', () => {
+    expect(lesson.chapters.map((chapter) => chapter.title)).toEqual([
+      'Susipažinkime!',
+      'Pokalbiai',
+      'Žodynas',
+      'Gramatika',
+      'Užduotys',
+      'Skaitymas',
+    ]);
+    const kinds = new Set(
+      lesson.chapters.flatMap((chapter) => chapter.blocks.map((block) => block.kind)),
+    );
+    for (const kind of [
+      'match',
+      'fillTable',
+      'trueFalse',
+      'openTask',
+      'wordChain',
+      'findWords',
+      'audio',
+    ]) {
+      expect(kinds.has(kind as never)).toBe(true);
+    }
+  });
+
+  it('задания на соединение и таблицы заполнены ответами', () => {
+    const matches = lesson.chapters
+      .flatMap((chapter) => chapter.blocks)
+      .filter((block) => block.kind === 'match');
+    expect(matches).toHaveLength(2);
+    for (const block of matches) {
+      if (block.kind !== 'match') continue;
+      const options = block.params.options ?? block.params.pairs.map((pair) => pair.right);
+      expect(block.params.pairs.length).toBeGreaterThan(0);
+      expect(new Set(options).size).toBe(options.length);
+      for (const pair of block.params.pairs) {
+        expect(pair.left.length).toBeGreaterThan(0);
+        expect(options).toContain(pair.right);
+      }
+      expect(options.length).toBeGreaterThan(block.params.pairs.length);
+    }
+
+    const tables = lesson.chapters
+      .flatMap((chapter) => chapter.blocks)
+      .filter((block) => block.kind === 'fillTable');
+    expect(tables).toHaveLength(2);
+    for (const block of tables) {
+      if (block.kind !== 'fillTable') continue;
+      expect(block.params.columns.length).toBeGreaterThan(1);
+      let blanks = 0;
+      for (const row of block.params.rows) {
+        expect(row).toHaveLength(block.params.columns.length);
+        for (const cell of row) {
+          if (typeof cell === 'string') continue;
+          blanks += 1;
+          expect(cell.answers.length).toBeGreaterThan(0);
+          for (const answer of cell.answers) expect(answer.trim().length).toBeGreaterThan(0);
+        }
+      }
+      expect(blanks).toBeGreaterThan(0);
+    }
+  });
+
+  it('чтение и творческие задания укомплектованы', () => {
+    const blocks = lesson.chapters.flatMap((chapter) => chapter.blocks);
+    const trueFalse = blocks.filter((block) => block.kind === 'trueFalse');
+    expect(trueFalse).toHaveLength(1);
+    for (const block of trueFalse) {
+      if (block.kind !== 'trueFalse') continue;
+      expect(block.params.statements).toHaveLength(6);
+      expect(block.params.statements.filter((item) => item.correct)).toHaveLength(4);
+    }
+
+    const openTasks = blocks.filter((block) => block.kind === 'openTask');
+    expect(openTasks.length).toBeGreaterThanOrEqual(2);
+    for (const block of openTasks) {
+      if (block.kind !== 'openTask') continue;
+      const items = block.params.items ?? [];
+      const samples = Array.isArray(block.params.sample)
+        ? block.params.sample
+        : block.params.sample
+          ? [block.params.sample]
+          : [];
+      expect(samples.length).toBe(items.length);
+    }
+
+    const chains = blocks.filter((block) => block.kind === 'wordChain');
+    expect(chains).toHaveLength(1);
+    for (const block of chains) {
+      if (block.kind !== 'wordChain') continue;
+      expect(block.params.words).toHaveLength(12);
+      expect(block.params.chain.length).toBeGreaterThan(40);
+    }
+
+    const games = blocks.filter((block) => block.kind === 'findWords');
+    expect(games).toHaveLength(1);
+    for (const block of games) {
+      if (block.kind !== 'findWords') continue;
+      expect(block.generated?.size).toBe(10);
+      expect(block.generated?.words).toHaveLength(24);
+      expect(block.generated?.grid.flat()).toHaveLength(100);
+    }
+  });
+
+  it('аудио чтения на месте', () => {
+    const audio = lesson.chapters
+      .flatMap((chapter) => chapter.blocks)
+      .find((block) => block.kind === 'audio');
+    expect(audio?.kind).toBe('audio');
+    if (audio?.kind !== 'audio') return;
+    const file = audio.params.files?.[0];
+    expect(file?.mime).toBe('audio/mpeg');
+    expect(file?.path).toBe('/book/audio/01-skaitymas-1.mp3');
+    const target = new URL(`../../../data${file?.path}`, import.meta.url);
+    expect(existsSync(target)).toBe(true);
+    expect(statSync(target).size).toBeGreaterThan(0);
+  });
+
+  it('в главе 1 включён полный русский слой', () => {
+    const blocks = lesson.chapters.flatMap((chapter) => chapter.blocks);
+    const ruTitles = blocks.filter((block) => block.ru?.title);
+    const dialogues = blocks.filter((block) => block.kind === 'dialogue');
+    expect(ruTitles.length).toBeGreaterThan(0);
+    expect(dialogues.length).toBeGreaterThan(0);
+    expect(lesson.support).toBe('full');
+  });
+});
+
+describe('data/book nd-02', () => {
+  it('глава 2 собрана по структуре книги', () => {
+    expect(lesson2.id).toBe('nd-02');
+    expect(lesson2.chapters.map((chapter) => chapter.title)).toEqual([
+      'Kaip sekasi?',
+      'Pokalbiai',
+      'Žodynas',
+      'Gramatika',
+      'Užduotys',
+      'Klausymas',
+      'Skaitymas',
+    ]);
+    const kinds = new Set(
+      lesson2.chapters.flatMap((chapter) => chapter.blocks.map((block) => block.kind)),
+    );
+    for (const kind of [
+      'dialogue',
+      'findWords',
+      'match',
+      'fillTable',
+      'trueFalse',
+      'openTask',
+      'audio',
+      'vocab',
+    ]) {
+      expect(kinds.has(kind as never)).toBe(true);
+    }
+    const summary = index.lessons.find((item) => item.id === lesson2.id);
+    expect(summary?.status).toBe('ready');
+    expect(summary?.cover).toBe('/book/media/02-cover.webp');
+    expect(summary?.chapterCount).toBe(lesson2.chapters.length);
+    expect(summary?.blockCount).toBe(
+      lesson2.chapters.reduce((sum, chapter) => sum + chapter.blockCount, 0),
+    );
+  });
+
+  it('все 11 диалогов озвучены официальными записями', () => {
+    const dialogues = lesson2.chapters
+      .flatMap((chapter) => chapter.blocks)
+      .filter((block) => block.kind === 'dialogue');
+    expect(dialogues).toHaveLength(11);
+    for (const block of dialogues) {
+      if (block.kind !== 'dialogue') continue;
+      expect(block.params.lines.length).toBeGreaterThan(0);
+      for (const line of block.params.lines) {
+        expect(line.speaker.length).toBeGreaterThan(0);
+        expect(line.lt.length).toBeGreaterThan(0);
+        expect(line.ru?.length ?? 0).toBeGreaterThan(0);
+      }
+      expect(block.params.audio?.mime).toBe('audio/mpeg');
+      expect(block.params.audio?.path).toMatch(/^\/book\/audio\/02-pokalbis-\d+\.mp3$/);
+      const file = new URL(`../../../data${block.params.audio?.path}`, import.meta.url);
+      expect(existsSync(file)).toBe(true);
+      expect(statSync(file).size).toBeGreaterThan(0);
+    }
+  });
+
+  it('сетка слов, ответы и ключевые задания на месте', () => {
+    const blocks = lesson2.chapters.flatMap((chapter) => chapter.blocks);
+    const game = blocks.find((block) => block.kind === 'findWords');
+    expect(game?.kind).toBe('findWords');
+    if (game?.kind === 'findWords') {
+      expect(game.generated?.size).toBe(11);
+      expect(game.generated?.words).toHaveLength(28);
+      expect(game.generated?.grid.flat()).toHaveLength(121);
+    }
+
+    const matches = blocks.filter((block) => block.kind === 'match');
+    expect(matches.length).toBeGreaterThanOrEqual(5);
+    for (const block of matches) {
+      if (block.kind !== 'match') continue;
+      const options = block.params.options ?? block.params.pairs.map((pair) => pair.right);
+      for (const pair of block.params.pairs) expect(options).toContain(pair.right);
+    }
+
+    const tables = blocks.filter((block) => block.kind === 'fillTable');
+    expect(tables.length).toBeGreaterThanOrEqual(6);
+    for (const block of tables) {
+      if (block.kind !== 'fillTable') continue;
+      for (const row of block.params.rows) {
+        expect(row).toHaveLength(block.params.columns.length);
+      }
+    }
+
+    const open = blocks.filter((block) => block.kind === 'openTask');
+    expect(open.length).toBeGreaterThanOrEqual(5);
+    for (const block of open) {
+      if (block.kind !== 'openTask') continue;
+      const items = block.params.items ?? [];
+      const samples = Array.isArray(block.params.sample)
+        ? block.params.sample
+        : block.params.sample
+          ? [block.params.sample]
+          : [];
+      expect(samples).toHaveLength(items.length);
+    }
+  });
+
+  it('аудирование и чтение укомплектованы', () => {
+    const blocks = lesson2.chapters.flatMap((chapter) => chapter.blocks);
+    const audio = blocks.filter((block) => block.kind === 'audio');
+    expect(audio.length).toBeGreaterThanOrEqual(1);
+    for (const block of audio) {
+      if (block.kind !== 'audio') continue;
+      const file = block.params.files?.[0];
+      expect(file?.mime).toBe('audio/mpeg');
+      expect(file?.path).toMatch(/^\/book\/audio\/02-(pokalbis|klausymas)-\d+\.mp3$/);
+      const target = new URL(`../../../data${file?.path}`, import.meta.url);
+      expect(existsSync(target)).toBe(true);
+    }
+
+    const listening = lesson2.chapters.find((chapter) => chapter.title === 'Klausymas');
+    expect(listening?.blocks.some((block) => block.kind === 'fillTable')).toBe(true);
+
+    const reading = lesson2.chapters.find((chapter) => chapter.title === 'Skaitymas');
+    const statements = (reading?.blocks ?? [])
+      .filter((block) => block.kind === 'trueFalse')
+      .flatMap((block) => (block.kind === 'trueFalse' ? block.params.statements : []));
+    expect(statements).toHaveLength(6);
+    expect(statements.filter((statement) => statement.correct)).toHaveLength(5);
+
+    for (const name of ['02-cover.webp', '02-yra.webp', '02-nera.webp']) {
+      const file = new URL(`../../../data/book/media/${name}`, import.meta.url);
+      expect(existsSync(file)).toBe(true);
+      expect(statSync(file).size).toBeGreaterThan(0);
+    }
+  });
+});
+
+describe('resolveRu', () => {
+  const support: BookSupport[] = ['full', 'instructions', 'onDemand', 'none'];
+
+  it('auto включает переводы только при поддержке full', () => {
+    for (const level of support) {
+      const result = resolveRu('auto', level);
+      expect(result.showRu).toBe(level === 'full');
+      expect(result.showTasks).toBe(level === 'full' || level === 'instructions');
+    }
+  });
+
+  it('always и hide перекрывают уровень главы', () => {
+    for (const level of support) {
+      expect(resolveRu('always', level)).toEqual({ showRu: true, showTasks: true });
+      expect(resolveRu('hide', level)).toEqual({ showRu: false, showTasks: false });
+    }
+  });
+});
