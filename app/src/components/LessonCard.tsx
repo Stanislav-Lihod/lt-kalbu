@@ -13,6 +13,7 @@ interface LessonCardProps {
   lesson: LessonSummary;
   extrasBySlug: Map<string, ExtraSummary>;
   seen: number;
+  startChapter: number;
   hasProgress: boolean;
   open: boolean;
   onToggle: () => void;
@@ -24,6 +25,7 @@ export function LessonCard({
   lesson,
   extrasBySlug,
   seen,
+  startChapter,
   hasProgress,
   open,
   onToggle,
@@ -52,7 +54,7 @@ export function LessonCard({
       </div>
 
       <div className="card__acts">
-        <Link className="btn btn--primary" to={`/lesson/${lesson.id}`}>
+        <Link className="btn btn--primary" to={`/lesson/${lesson.id}/${startChapter}`}>
           {t('openLesson')}
         </Link>
         <button

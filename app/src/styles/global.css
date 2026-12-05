@@ -237,11 +237,26 @@
 }
 
 .fig img {
-  width: 100%;
+  max-width: 100%;
   height: auto;
   border-radius: 8px;
   background: #fff;
   cursor: zoom-in;
+}
+
+.fig--icon {
+  justify-content: flex-start;
+}
+
+.fig--icon img {
+  width: 120px;
+  height: 44px;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: left center;
+  border-radius: 0;
+  background: transparent;
+  cursor: default;
 }
 
 .fig--narrow img {
@@ -700,6 +715,11 @@ div.ex > * {
 
   .dict-banner__text {
     font-size: 17px;
+  }
+
+  .fig--icon img {
+    width: 96px;
+    height: 40px;
   }
 }
 
@@ -1263,16 +1283,21 @@ div.ex > * {
   position: fixed;
   inset: 0;
   z-index: 60;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   padding: 12px;
   background: rgba(0, 0, 0, 0.9);
 }
 
 .lightbox img {
-  width: 100%;
-  height: 100%;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 8px;
   object-fit: contain;
+  cursor: zoom-out;
 }
 
 .center {

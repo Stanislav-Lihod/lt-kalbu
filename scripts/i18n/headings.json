@@ -1155,5 +1155,41 @@
     "ru": "Я проверяю",
     "icon": "circle-check",
     "color": "#24afe1"
+  },
+  "/media/5cd9c22f2c46a733.webp": {
+    "variant": "section",
+    "uk": "Facebookas, Instagramas, Whatsappas, Telegramas",
+    "ru": "Facebookas, Instagramas, Whatsappas, Telegramas",
+    "color": "#239fda"
+  },
+  "/media/810b3ee3048ba3fd.webp": {
+    "variant": "section",
+    "uk": "Ponas, ponia",
+    "ru": "Ponas, ponia",
+    "color": "#239fda"
+  },
+  "/media/259a0aa238110a73.webp": {
+    "variant": "section",
+    "uk": "Sudie!",
+    "ru": "Sudie!",
+    "color": "#239fda"
+  },
+  "/media/b2e8e0f6d7212f36.webp": {
+    "variant": "section",
+    "uk": "„Septym eurų ir pem centų“",
+    "ru": "„Septym eurų ir pem centų“",
+    "color": "#825ab9"
+  },
+  "/media/65cc24218f2539ba.webp": {
+    "variant": "section",
+    "uk": "Pirkia, stuba, gryčia, troba",
+    "ru": "Pirkia, stuba, gryčia, troba",
+    "color": "#057841"
+  },
+  "/media/74b02701a4c53d21.webp": {
+    "variant": "section",
+    "uk": "Sveikas! Sveika! Į sveikatą! Lik sveikas!",
+    "ru": "Sveikas! Sveika! Į sveikatą! Lik sveikas!",
+    "color": "#29b158"
   }
 }

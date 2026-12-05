@@ -10,15 +10,18 @@ export function TextView({ block }: { block: TextBlock }) {
 export function ImageView({ block }: { block: ImageBlock }) {
   const [open, setOpen] = useState(false);
   useModal(open, () => setOpen(false));
-  const src = block.params.file?.path;
+  const file = block.params.file;
+  const src = file?.path;
   if (!src) return null;
   const alt = block.params.alt ?? '';
+  const icon = Boolean(file?.width && file.height && file.width / file.height >= 10);
   return (
     <>
-      <figure className="fig">
-        <img src={src} alt={alt} loading="lazy" onClick={() => setOpen(true)} />
+      <figure className={`fig${icon ? ' fig--icon' : ''}`}>
+        <img src={src} alt={alt} loading="lazy" onClick={icon ? undefined : () => setOpen(true)} />
       </figure>
       {open &&
+        !icon &&
         createPortal(
           <div className="lightbox" onClick={() => setOpen(false)}>
             <img src={src} alt={alt} />

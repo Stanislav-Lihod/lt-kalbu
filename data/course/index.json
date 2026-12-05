@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:22:49.094Z",
+  "generatedAt": "2026-12-02T10:18:08.887Z",
   "source": {
     "course": "openstudies.vdu.lt/course/view.php?id=216",
     "title": "Литовский язык A1–A2",
@@ -452,12 +452,12 @@
     "blocks": 1431,
     "words": 873,
     "byKind": {
-      "banner": 396,
+      "banner": 402,
       "text": 231,
       "blanks": 184,
       "audio": 139,
-      "image": 125,
       "vocab": 122,
+      "image": 119,
       "singleChoiceSet": 82,
       "table": 53,
       "dragText": 43,
@@ -467,9 +467,9 @@
       "link": 4,
       "markWords": 4
     },
-    "media": 1231,
+    "media": 1225,
     "mediaRefs": 2009,
-    "mediaBytes": 52643801,
+    "mediaBytes": 52614901,
     "mediaMissing": 0,
     "unknownLibraries": []
   }

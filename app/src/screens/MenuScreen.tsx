@@ -71,6 +71,14 @@ export function MenuScreen() {
   const done = index.lessons.filter(isComplete).length;
   const hasAny = Object.keys(visited).length > 0 || Object.keys(results).length > 0;
 
+  const startChapter = (lesson: CourseIndex['lessons'][number]) => {
+    const seenChapters = visited[lesson.id] ?? [];
+    return Math.max(
+      0,
+      lesson.chapters.findIndex((_, chapter) => !seenChapters.includes(chapter)),
+    );
+  };
+
   const hasLessonProgress = (lesson: CourseIndex['lessons'][number]) =>
     (visited[lesson.id]?.length ?? 0) > 0 ||
     Object.keys(results).some((key) => isLessonKey(key, lesson.id, lesson.extras));
@@ -84,13 +92,7 @@ export function MenuScreen() {
     incomplete[0] ??
     index.lessons[0] ??
     null;
-  const seenChapters = continueLesson ? (visited[continueLesson.id] ?? []) : [];
-  const continueChapter = continueLesson
-    ? Math.max(
-        0,
-        continueLesson.chapters.findIndex((_, chapter) => !seenChapters.includes(chapter)),
-      )
-    : 0;
+  const continueChapter = continueLesson ? startChapter(continueLesson) : 0;
 
   const resetLessonProgress = (lesson: CourseIndex['lessons'][number]) => {
     const ok = window.confirm(t('resetLessonConfirm', { title: lesson.title }));
@@ -168,6 +170,7 @@ export function MenuScreen() {
               lesson={lesson}
               extrasBySlug={extrasBySlug}
               seen={visited[lesson.id]?.length ?? 0}
+              startChapter={startChapter(lesson)}
               hasProgress={hasLessonProgress(lesson)}
               open={openMenu === lesson.id}
               onToggle={() => setOpenMenu(openMenu === lesson.id ? null : lesson.id)}
