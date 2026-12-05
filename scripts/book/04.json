@@ -1,0 +1,3038 @@
+{
+  "id": "nd-04",
+  "title": "Kaip skanu!",
+  "subtitle": "Как вкусно!",
+  "support": "instructions",
+  "chapters": [
+    {
+      "title": "Kaip skanu!",
+      "titleRu": "Как вкусно!",
+      "blocks": [
+        {
+          "kind": "banner",
+          "title": "Kaip skanu!",
+          "params": {
+            "variant": "cover",
+            "text": "Kaip skanu!",
+            "color": "#006a44",
+            "number": 4
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Обложка главы",
+          "params": {
+            "file": {
+              "path": "/book/media/04-cover.webp",
+              "mime": "image/webp",
+              "width": 1339,
+              "height": 939
+            },
+            "alt": "Обложка четвёртой главы «Kaip skanu!»"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "Mokysimės",
+          "params": {
+            "text": "<p class=\"book-eyebrow\">Ketvirtas skyrius</p><h2 class=\"book-lead\">Mokysimės</h2><ul class=\"book-goals\"><li>pasakyti, ką mėgsta valgyti ir gerti, ir kito paklausti;</li><li>paprašyti maisto ar gėrimo;</li><li>pakviesti į svečius, pavaišinti;</li><li>pagirti vaišes, padėkoti už vaišes ir atsakyti kitam pagyrus ar padėkojus;</li><li>veiksmažodžių esamasis, būsimasis ir būtasis kartinis laikas;</li><li>naudininkas ir įnagininkas, prielinksniai <strong>su</strong> ir <strong>be</strong>;</li><li>liepiamoji nuosaka, įvardis <strong>savo</strong>.</li></ul><p class=\"book-source\">© V. Stumbrienė, A. Kaškelevičienė, VU leidykla, 2020 · только для личного использования</p>",
+            "ru": "<p><strong>Чему научимся</strong></p><ul><li>говорить, что любят есть и пить, и спрашивать об этом другого;</li><li>просить еду или напиток;</li><li>приглашать в гости, угощать;</li><li>хвалить угощение, благодарить и отвечать на похвалу и благодарность;</li><li>настоящее, будущее и прошедшее многократное время глаголов;</li><li>дательный и творительный падежи, предлоги <em>su</em> и <em>be</em>;</li><li>повелительное наклонение, местоимение <em>savo</em>.</li></ul>"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Pokalbiai",
+      "titleRu": "Диалоги",
+      "blocks": [
+        {
+          "kind": "banner",
+          "title": "Pokalbiai",
+          "params": {
+            "variant": "chapter",
+            "text": "Pokalbiai",
+            "color": "#006a44",
+            "icon": "messages-square"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "Pokalbiai",
+          "params": {
+            "text": "<p class=\"book-note\">Paklausykite pokalbių ir skaitykite tekstą. Vertimą įjunkite mygtuku <strong>RU</strong>.</p>",
+            "ru": "<p>Прослушайте диалоги и читайте текст. Перевод включается кнопкой <strong>RU</strong>.</p>"
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 1",
+          "params": {
+            "number": 1,
+            "lines": [
+              {
+                "speaker": "Aušra",
+                "lt": "Prašom prie stalo, Bjornai!",
+                "ru": "Прошу к столу, Бьорн!"
+              },
+              {
+                "speaker": "Bjornas",
+                "lt": "Ačiū. O, kiek čia visko daug!",
+                "ru": "Спасибо. О, как много всего!"
+              },
+              {
+                "speaker": "Aušra",
+                "lt": "Prašom paragauti balto sūrio su medumi.",
+                "ru": "Попробуйте белый сыр с мёдом."
+              },
+              {
+                "speaker": "Bjornas",
+                "lt": "Sūris su medumi! Įdomu! Paragausiu. Aš niekada nevalgiau sūrio su medumi.",
+                "ru": "Сыр с мёдом! Интересно! Попробую. Я никогда не ел сыр с мёдом."
+              },
+              {
+                "speaker": "Aušra",
+                "lt": "Man labai patinka. Medus iš mano vyro gimtinės. Vyro tėvas – bitininkas.",
+                "ru": "Мне очень нравится. Мёд из родных мест моего мужа. Отец мужа — пасечник."
+              },
+              {
+                "speaker": "Bjornas",
+                "lt": "Kaip skanu, Aušra! Ir man patinka!",
+                "ru": "Как вкусно, Аушра! И мне нравится!"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 2",
+          "params": {
+            "number": 2,
+            "lines": [
+              {
+                "speaker": "Sekretorė",
+                "lt": "Ponia Egle, kavos ar arbatos?",
+                "ru": "Госпожа Эгле, кофе или чай?"
+              },
+              {
+                "speaker": "Eglė",
+                "lt": "Prašom kavos.",
+                "ru": "Кофе, пожалуйста."
+              },
+              {
+                "speaker": "Sekretorė",
+                "lt": "Gal su pienu?",
+                "ru": "Может, с молоком?"
+              },
+              {
+                "speaker": "Eglė",
+                "lt": "Ačiū, ne. Aš mėgstu juodą kavą.",
+                "ru": "Спасибо, нет. Я люблю чёрный кофе."
+              },
+              {
+                "speaker": "Sekretorė",
+                "lt": "Gal cukraus?",
+                "ru": "Может, сахара?"
+              },
+              {
+                "speaker": "Eglė",
+                "lt": "Ne, ačiū. Kavą geriu be cukraus.",
+                "ru": "Нет, спасибо. Кофе пью без сахара."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 3",
+          "params": {
+            "number": 3,
+            "lines": [
+              {
+                "speaker": "Eglė",
+                "lt": "Tomai, kepsiu pyragą. Būk geras, pažiūrėk, ar yra sviesto ir kiaušinių!",
+                "ru": "Томас, я буду печь пирог. Будь добр, посмотри, есть ли масло и яйца!"
+              },
+              {
+                "speaker": "Tomas",
+                "lt": "Truputį palauk, Egle. Kiaušinių yra, o sviesto – tik mažas gabalėlis...",
+                "ru": "Подожди немного, Эгле. Яйца есть, а масла — только маленький кусочек..."
+              },
+              {
+                "speaker": "Eglė",
+                "lt": "Gal gali nueiti į parduotuvę ir nupirkti sviesto?",
+                "ru": "Можешь сходить в магазин и купить масла?"
+              },
+              {
+                "speaker": "Tomas",
+                "lt": "Gerai. Tuojau einu. Tik sviesto ir viskas?",
+                "ru": "Хорошо. Сейчас иду. Только масло и всё?"
+              },
+              {
+                "speaker": "Eglė",
+                "lt": "Dar nupirk aviečių uogienės.",
+                "ru": "Ещё купи малинового варенья."
+              },
+              {
+                "speaker": "Tomas",
+                "lt": "Gerai. Einu!",
+                "ru": "Хорошо. Иду!"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 4",
+          "params": {
+            "number": 4,
+            "lines": [
+              {
+                "speaker": "Rasa",
+                "lt": "Ar nori valgyti, Mindaugai?",
+                "ru": "Хочешь есть, Миндаугас?"
+              },
+              {
+                "speaker": "Mindaugas",
+                "lt": "Taip, Rasa. Esu labai alkanas.",
+                "ru": "Да, Раса. Я очень голоден."
+              },
+              {
+                "speaker": "Rasa",
+                "lt": "Valgome sumuštinių su kumpiu?",
+                "ru": "Съедим бутерброды с ветчиной?"
+              },
+              {
+                "speaker": "Mindaugas",
+                "lt": "Gerai.",
+                "ru": "Хорошо."
+              },
+              {
+                "speaker": "Rasa",
+                "lt": "Ko gersi? Arbatos, kavos?",
+                "ru": "Что будешь пить? Чай, кофе?"
+              },
+              {
+                "speaker": "Mindaugas",
+                "lt": "Arbatos.",
+                "ru": "Чай."
+              },
+              {
+                "speaker": "Rasa",
+                "lt": "Nori ledų su braškėmis? O gal su šokoladu?",
+                "ru": "Хочешь мороженое с клубникой? Или, может, с шоколадом?"
+              },
+              {
+                "speaker": "Mindaugas",
+                "lt": "Su braškėmis.",
+                "ru": "С клубникой."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 5",
+          "params": {
+            "number": 5,
+            "lines": [
+              {
+                "speaker": "Asta",
+                "lt": "Rita, einame gerti kavos. Aš turiu labai skanių bandelių.",
+                "ru": "Рита, пойдём пить кофе. У меня есть очень вкусные булочки."
+              },
+              {
+                "speaker": "Rita",
+                "lt": "Gerai, Asta. Aš turiu šokolado su riešutais ir razinomis.",
+                "ru": "Хорошо, Аста. У меня есть шоколад с орехами и изюмом."
+              },
+              {
+                "speaker": "Asta",
+                "lt": "Labai mėgstu šokoladą! Ypač su riešutais ir razinomis!",
+                "ru": "Очень люблю шоколад! Особенно с орехами и изюмом!"
+              },
+              {
+                "speaker": "Rita",
+                "lt": "Aš taip pat.",
+                "ru": "Я тоже."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 6",
+          "params": {
+            "number": 6,
+            "lines": [
+              {
+                "speaker": "Andrius",
+                "lt": "Labas, Rūta!",
+                "ru": "Привет, Рута!"
+              },
+              {
+                "speaker": "Rūta",
+                "lt": "Sveikas, Andriau!",
+                "ru": "Привет, Андрюс!"
+              },
+              {
+                "speaker": "Andrius",
+                "lt": "Kaip sekasi?",
+                "ru": "Как дела?"
+              },
+              {
+                "speaker": "Rūta",
+                "lt": "Ačiū, puikiai!",
+                "ru": "Спасибо, отлично!"
+              },
+              {
+                "speaker": "Andrius",
+                "lt": "Kviečiu į svečius. Mama kepa obuolių pyragą. Gali ateiti šiandien vakare?",
+                "ru": "Приглашаю в гости. Мама печёт яблочный пирог. Можешь прийти сегодня вечером?"
+              },
+              {
+                "speaker": "Rūta",
+                "lt": "Taip, ačiū, Andriau. Būtinai ateisiu!",
+                "ru": "Да, спасибо, Андрюс. Обязательно приду!"
+              },
+              {
+                "speaker": "Andrius",
+                "lt": "Iki vakaro!",
+                "ru": "До вечера!"
+              },
+              {
+                "speaker": "Rūta",
+                "lt": "Iki!",
+                "ru": "Пока!"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 7",
+          "params": {
+            "number": 7,
+            "lines": [
+              {
+                "speaker": "Ieva",
+                "lt": "Jonai, ar patinka bandelės?",
+                "ru": "Йонас, тебе нравятся булочки?"
+              },
+              {
+                "speaker": "Jonas",
+                "lt": "Labai skanios, Ieva! Dar vieną suvalgysiu! Ar tu kepei bandeles?",
+                "ru": "Очень вкусные, Ева! Съем ещё одну! Ты сама пекла булочки?"
+              },
+              {
+                "speaker": "Ieva",
+                "lt": "Taip. Arbatos? Kavos? O gal kakavos?",
+                "ru": "Да. Чай? Кофе? Или, может, какао?"
+              },
+              {
+                "speaker": "Jonas",
+                "lt": "Įpilk arbatos. Ir paduok man cukrų. Viską mėgstu saldžiai.",
+                "ru": "Налей чая. И передай мне сахар. Я всё люблю сладким."
+              },
+              {
+                "speaker": "Ieva",
+                "lt": "Prašom, Jonai.",
+                "ru": "Пожалуйста, Йонас."
+              },
+              {
+                "speaker": "Jonas",
+                "lt": "Ačiū.",
+                "ru": "Спасибо."
+              }
+            ]
+          }
+        },
+        {
+          "kind": "dialogue",
+          "title": "Pokalbis 8",
+          "params": {
+            "number": 8,
+            "lines": [
+              {
+                "speaker": "Andrius",
+                "lt": "Ačiū, Marija. Viskas buvo labai skanu!",
+                "ru": "Спасибо, Мария. Всё было очень вкусно!"
+              },
+              {
+                "speaker": "Marija",
+                "lt": "Į sveikatą, Andriau!",
+                "ru": "На здоровье, Андрюс!"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Žodynas",
+      "titleRu": "Словарь",
+      "blocks": [
+        {
+          "kind": "banner",
+          "title": "Žodynas",
+          "params": {
+            "variant": "chapter",
+            "text": "Žodynas",
+            "color": "#006a44",
+            "icon": "book-open"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "Žodynas",
+          "params": {
+            "text": "<p class=\"book-note\">Žodynas suskirstytas pagal temas. Paspaudę <strong>RU</strong> matysite vertimus.</p>",
+            "ru": "<p>Словарь разделён по темам. Нажав <strong>RU</strong>, вы увидите переводы.</p>"
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Veiksmažodžiai",
+          "params": {
+            "title": "Veiksmažodžiai",
+            "titleTr": "Глаголы",
+            "rows": [
+              {
+                "lt": "mėgti, mėgsta, mėgo",
+                "tr": "любить (что-то)"
+              },
+              {
+                "lt": "patikti, patinka, patiko",
+                "tr": "нравиться"
+              },
+              {
+                "lt": "ragauti, ragauja, ragavo",
+                "tr": "пробовать"
+              },
+              {
+                "lt": "valgyti, valgo, valgė",
+                "tr": "есть"
+              },
+              {
+                "lt": "gerti, geria, gėrė",
+                "tr": "пить"
+              },
+              {
+                "lt": "pusryčiauti, pusryčiauja, pusryčiavo",
+                "tr": "завтракать"
+              },
+              {
+                "lt": "pietauti, pietauja, pietavo",
+                "tr": "обедать"
+              },
+              {
+                "lt": "vakarieniauti, vakarieniauja, vakarieniavo",
+                "tr": "ужинать"
+              },
+              {
+                "lt": "kviesti, kviečia, kvietė",
+                "tr": "приглашать"
+              },
+              {
+                "lt": "laukti, laukia, laukė",
+                "tr": "ждать"
+              },
+              {
+                "lt": "virti, verda, virė",
+                "tr": "варить"
+              },
+              {
+                "lt": "kepti, kepa, kepė",
+                "tr": "печь; жарить"
+              },
+              {
+                "lt": "daryti, daro, darė",
+                "tr": "делать"
+              },
+              {
+                "lt": "imti, ima, ėmė",
+                "tr": "брать"
+              },
+              {
+                "lt": "duoti, duoda, davė",
+                "tr": "давать"
+              },
+              {
+                "lt": "pilti, pila, pylė",
+                "tr": "наливать; сыпать"
+              },
+              {
+                "lt": "dėti, deda, dėjo",
+                "tr": "класть"
+              },
+              {
+                "lt": "maišyti, maišo, maišė",
+                "tr": "мешать"
+              },
+              {
+                "lt": "pjaustyti, pjausto, pjaustė",
+                "tr": "резать"
+              },
+              {
+                "lt": "pašildyti, pašildo, pašildė",
+                "tr": "подогреть"
+              },
+              {
+                "lt": "atrodyti, atrodo, atrodė",
+                "tr": "выглядеть; казаться"
+              },
+              {
+                "lt": "manyti, mano, manė",
+                "tr": "думать; считать"
+              },
+              {
+                "lt": "prašyti, prašo, prašė",
+                "tr": "просить"
+              },
+              {
+                "lt": "rašyti, rašo, rašė",
+                "tr": "писать"
+              },
+              {
+                "lt": "skaityti, skaito, skaitė",
+                "tr": "читать"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Valgymo laikas",
+          "params": {
+            "title": "Valgymo laikas",
+            "titleTr": "Время еды",
+            "rows": [
+              {
+                "lt": "pusryčiai",
+                "tr": "завтрак"
+              },
+              {
+                "lt": "pietūs",
+                "tr": "обед"
+              },
+              {
+                "lt": "vakarienė",
+                "tr": "ужин"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Pieno produktai",
+          "params": {
+            "file": {
+              "path": "/book/media/04-dairy.webp",
+              "mime": "image/webp",
+              "width": 1108,
+              "height": 727
+            },
+            "alt": "Молочные продукты: pienas, sūris, sviestas, varškė, jogurtas"
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Pienas ir pieno produktai",
+          "params": {
+            "title": "Pienas ir pieno produktai",
+            "titleTr": "Молоко и молочные продукты",
+            "rows": [
+              {
+                "lt": "pienas",
+                "tr": "молоко"
+              },
+              {
+                "lt": "grietinė",
+                "tr": "сметана"
+              },
+              {
+                "lt": "grietinėlė",
+                "tr": "сливки"
+              },
+              {
+                "lt": "jogurtas",
+                "tr": "йогурт"
+              },
+              {
+                "lt": "kefyras",
+                "tr": "кефир"
+              },
+              {
+                "lt": "rūgpienis",
+                "tr": "простокваша"
+              },
+              {
+                "lt": "sūris",
+                "tr": "сыр"
+              },
+              {
+                "lt": "sviestas",
+                "tr": "масло"
+              },
+              {
+                "lt": "varškė",
+                "tr": "творог"
+              },
+              {
+                "lt": "ledai",
+                "tr": "мороженое"
+              },
+              {
+                "lt": "maistas",
+                "tr": "еда"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Mėsa ir mėsos produktai",
+          "params": {
+            "file": {
+              "path": "/book/media/04-meat.webp",
+              "mime": "image/webp",
+              "width": 974,
+              "height": 567
+            },
+            "alt": "Мясные продукты: dešra, kumpis, vištiena, jautiena"
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Mėsa ir žuvis",
+          "params": {
+            "title": "Mėsa ir žuvis",
+            "titleTr": "Мясо и рыба",
+            "rows": [
+              {
+                "lt": "mėsa",
+                "tr": "мясо"
+              },
+              {
+                "lt": "dešra",
+                "tr": "колбаса"
+              },
+              {
+                "lt": "dešrelės",
+                "tr": "сосиски"
+              },
+              {
+                "lt": "jautiena",
+                "tr": "говядина"
+              },
+              {
+                "lt": "kiauliena",
+                "tr": "свинина"
+              },
+              {
+                "lt": "kumpis",
+                "tr": "ветчина"
+              },
+              {
+                "lt": "vištiena",
+                "tr": "курятина"
+              },
+              {
+                "lt": "žuvis",
+                "tr": "рыба"
+              },
+              {
+                "lt": "karpis",
+                "tr": "карп"
+              },
+              {
+                "lt": "lašiša",
+                "tr": "лосось"
+              },
+              {
+                "lt": "paštetas",
+                "tr": "паштет"
+              },
+              {
+                "lt": "silkė",
+                "tr": "сельдь"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Duona ir duonos gaminiai",
+          "params": {
+            "file": {
+              "path": "/book/media/04-bread.webp",
+              "mime": "image/webp",
+              "width": 963,
+              "height": 535
+            },
+            "alt": "Хлеб и выпечка: duona, batonas, bandelė, riestainis"
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Duona ir duonos gaminiai",
+          "params": {
+            "title": "Duona ir duonos gaminiai",
+            "titleTr": "Хлеб и хлебобулочные изделия",
+            "rows": [
+              {
+                "lt": "duona",
+                "tr": "хлеб"
+              },
+              {
+                "lt": "batonas",
+                "tr": "батон"
+              },
+              {
+                "lt": "bandelė",
+                "tr": "булочка"
+              },
+              {
+                "lt": "riestainis",
+                "tr": "крендель; бублик"
+              },
+              {
+                "lt": "džiūvėsis",
+                "tr": "сухарь"
+              },
+              {
+                "lt": "spurga",
+                "tr": "пончик"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Vaisiai ir uogos",
+          "params": {
+            "file": {
+              "path": "/book/media/04-fruit.webp",
+              "mime": "image/webp",
+              "width": 877,
+              "height": 695
+            },
+            "alt": "Фрукты и ягоды: obuolys, kriaušė, braškės, vynuogės"
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Vaisiai ir uogos",
+          "params": {
+            "title": "Vaisiai ir uogos",
+            "titleTr": "Фрукты и ягоды",
+            "rows": [
+              {
+                "lt": "apelsinas",
+                "tr": "апельсин"
+              },
+              {
+                "lt": "bananai",
+                "tr": "бананы"
+              },
+              {
+                "lt": "citrina",
+                "tr": "лимон"
+              },
+              {
+                "lt": "avietės",
+                "tr": "малина"
+              },
+              {
+                "lt": "braškės",
+                "tr": "клубника"
+              },
+              {
+                "lt": "kriaušė",
+                "tr": "груша"
+              },
+              {
+                "lt": "obuolys",
+                "tr": "яблоко"
+              },
+              {
+                "lt": "slyvos",
+                "tr": "сливы"
+              },
+              {
+                "lt": "vyšnios",
+                "tr": "вишни"
+              },
+              {
+                "lt": "serbentai",
+                "tr": "смородина"
+              },
+              {
+                "lt": "vynuogės",
+                "tr": "виноград"
+              },
+              {
+                "lt": "kivis",
+                "tr": "киви"
+              },
+              {
+                "lt": "mandarinas",
+                "tr": "мандарин"
+              },
+              {
+                "lt": "bruknės",
+                "tr": "брусника"
+              },
+              {
+                "lt": "mėlynės",
+                "tr": "черника"
+              },
+              {
+                "lt": "spanguolės",
+                "tr": "клюква"
+              },
+              {
+                "lt": "žemuogės",
+                "tr": "земляника"
+              },
+              {
+                "lt": "riešutai",
+                "tr": "орехи"
+              },
+              {
+                "lt": "graikiniai riešutai",
+                "tr": "грецкие орехи"
+              },
+              {
+                "lt": "lazdynų riešutai",
+                "tr": "лесные орехи"
+              },
+              {
+                "lt": "migdolai",
+                "tr": "миндаль"
+              },
+              {
+                "lt": "žemės riešutai",
+                "tr": "арахис"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Daržovės ir grybai",
+          "params": {
+            "file": {
+              "path": "/book/media/04-veg.webp",
+              "mime": "image/webp",
+              "width": 1024,
+              "height": 743
+            },
+            "alt": "Овощи и грибы: agurkas, pomidoras, kopūstas, morkos"
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Daržovės ir grybai",
+          "params": {
+            "title": "Daržovės ir grybai",
+            "titleTr": "Овощи и грибы",
+            "rows": [
+              {
+                "lt": "agurkas",
+                "tr": "огурец"
+              },
+              {
+                "lt": "bulvės",
+                "tr": "картофель"
+              },
+              {
+                "lt": "burokėlis",
+                "tr": "свёкла"
+              },
+              {
+                "lt": "pomidorai",
+                "tr": "помидоры"
+              },
+              {
+                "lt": "kopūstas",
+                "tr": "капуста"
+              },
+              {
+                "lt": "pupelės",
+                "tr": "фасоль"
+              },
+              {
+                "lt": "svogūnas",
+                "tr": "лук"
+              },
+              {
+                "lt": "salotos",
+                "tr": "салат"
+              },
+              {
+                "lt": "česnakai",
+                "tr": "чеснок"
+              },
+              {
+                "lt": "žirniai",
+                "tr": "горох"
+              },
+              {
+                "lt": "moliūgas",
+                "tr": "тыква"
+              },
+              {
+                "lt": "morkos",
+                "tr": "морковь"
+              },
+              {
+                "lt": "baklažanas",
+                "tr": "баклажан"
+              },
+              {
+                "lt": "brokolis",
+                "tr": "брокколи"
+              },
+              {
+                "lt": "cukinija",
+                "tr": "кабачок"
+              },
+              {
+                "lt": "žiedinis kopūstas",
+                "tr": "цветная капуста"
+              },
+              {
+                "lt": "grybai",
+                "tr": "грибы"
+              },
+              {
+                "lt": "baravykas",
+                "tr": "белый гриб"
+              },
+              {
+                "lt": "voveraitė",
+                "tr": "лисичка"
+              },
+              {
+                "lt": "pievagrybis",
+                "tr": "шампиньон"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Saldumynai",
+          "params": {
+            "file": {
+              "path": "/book/media/04-sweets.webp",
+              "mime": "image/webp",
+              "width": 766,
+              "height": 609
+            },
+            "alt": "Сладости: tortas, pyragas, sausainiai, medus"
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Prieskoniai ir saldumynai",
+          "params": {
+            "title": "Prieskoniai ir saldumynai",
+            "titleTr": "Специи и сладости",
+            "rows": [
+              {
+                "lt": "bazilikai",
+                "tr": "базилик"
+              },
+              {
+                "lt": "čiobreliai",
+                "tr": "тимьян"
+              },
+              {
+                "lt": "kmynai",
+                "tr": "тмин"
+              },
+              {
+                "lt": "krapai",
+                "tr": "укроп"
+              },
+              {
+                "lt": "mėtos",
+                "tr": "мята"
+              },
+              {
+                "lt": "petražolės",
+                "tr": "петрушка"
+              },
+              {
+                "lt": "salierai",
+                "tr": "сельдерей"
+              },
+              {
+                "lt": "aguonos",
+                "tr": "мак"
+              },
+              {
+                "lt": "cinamonas",
+                "tr": "корица"
+              },
+              {
+                "lt": "vanilė",
+                "tr": "ваниль"
+              },
+              {
+                "lt": "saldumynai",
+                "tr": "сладости"
+              },
+              {
+                "lt": "medus",
+                "tr": "мёд"
+              },
+              {
+                "lt": "pyragaitis",
+                "tr": "пирожное"
+              },
+              {
+                "lt": "sausainis",
+                "tr": "печенье"
+              },
+              {
+                "lt": "tortas",
+                "tr": "торт"
+              },
+              {
+                "lt": "pyragas",
+                "tr": "пирог"
+              },
+              {
+                "lt": "uogienė",
+                "tr": "варенье"
+              },
+              {
+                "lt": "saldainis",
+                "tr": "конфета"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Gėrimai",
+          "params": {
+            "file": {
+              "path": "/book/media/04-drinks.webp",
+              "mime": "image/webp",
+              "width": 874,
+              "height": 381
+            },
+            "alt": "Напитки: sultys, vanduo, arbata, kava"
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Gėrimai",
+          "params": {
+            "title": "Gėrimai",
+            "titleTr": "Напитки",
+            "rows": [
+              {
+                "lt": "vanduo",
+                "tr": "вода"
+              },
+              {
+                "lt": "arbata",
+                "tr": "чай"
+              },
+              {
+                "lt": "kava",
+                "tr": "кофе"
+              },
+              {
+                "lt": "sultys",
+                "tr": "сок"
+              },
+              {
+                "lt": "gira",
+                "tr": "квас"
+              },
+              {
+                "lt": "kakava",
+                "tr": "какао"
+              },
+              {
+                "lt": "kokteilis",
+                "tr": "коктейль"
+              },
+              {
+                "lt": "limonadas",
+                "tr": "лимонад"
+              },
+              {
+                "lt": "gazuotas vanduo",
+                "tr": "газированная вода"
+              },
+              {
+                "lt": "negazuotas vanduo",
+                "tr": "негазированная вода"
+              },
+              {
+                "lt": "mineralinis vanduo",
+                "tr": "минеральная вода"
+              },
+              {
+                "lt": "gėrimai",
+                "tr": "напитки"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Kitos maisto prekės",
+          "params": {
+            "file": {
+              "path": "/book/media/04-pantry.webp",
+              "mime": "image/webp",
+              "width": 862,
+              "height": 737
+            },
+            "alt": "Бакалея: ryžiai, cukrus, miltai, makaronai, aliejus"
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Kitos maisto prekės",
+          "params": {
+            "title": "Kitos maisto prekės",
+            "titleTr": "Другие продукты",
+            "rows": [
+              {
+                "lt": "kiaušinis",
+                "tr": "яйцо"
+              },
+              {
+                "lt": "pipirai",
+                "tr": "перец"
+              },
+              {
+                "lt": "druska",
+                "tr": "соль"
+              },
+              {
+                "lt": "aliejus",
+                "tr": "растительное масло"
+              },
+              {
+                "lt": "cukrus",
+                "tr": "сахар"
+              },
+              {
+                "lt": "makaronai",
+                "tr": "макароны"
+              },
+              {
+                "lt": "miltai",
+                "tr": "мука"
+              },
+              {
+                "lt": "ryžiai",
+                "tr": "рис"
+              },
+              {
+                "lt": "avižiniai dribsniai",
+                "tr": "овсяные хлопья"
+              },
+              {
+                "lt": "grikiai",
+                "tr": "гречка"
+              },
+              {
+                "lt": "manai",
+                "tr": "манная крупа"
+              },
+              {
+                "lt": "actas",
+                "tr": "уксус"
+              },
+              {
+                "lt": "garstyčios",
+                "tr": "горчица"
+              },
+              {
+                "lt": "krienai",
+                "tr": "хрен"
+              },
+              {
+                "lt": "majonezas",
+                "tr": "майонез"
+              },
+              {
+                "lt": "padažas",
+                "tr": "соус"
+              },
+              {
+                "lt": "razinos",
+                "tr": "изюм"
+              },
+              {
+                "lt": "kremas",
+                "tr": "крем"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Indai ir stalo įrankiai",
+          "params": {
+            "file": {
+              "path": "/book/media/04-dishes.webp",
+              "mime": "image/webp",
+              "width": 722,
+              "height": 602
+            },
+            "alt": "Посуда и столовые приборы: lėkštė, šakutė, peilis, šaukštas"
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Indai ir stalo įrankiai",
+          "params": {
+            "title": "Indai ir stalo įrankiai",
+            "titleTr": "Посуда и столовые приборы",
+            "rows": [
+              {
+                "lt": "keptuvė",
+                "tr": "сковорода"
+              },
+              {
+                "lt": "lėkštė",
+                "tr": "тарелка"
+              },
+              {
+                "lt": "lėkštutė",
+                "tr": "блюдце"
+              },
+              {
+                "lt": "puodas",
+                "tr": "кастрюля"
+              },
+              {
+                "lt": "peilis",
+                "tr": "нож"
+              },
+              {
+                "lt": "puodukas",
+                "tr": "чашка"
+              },
+              {
+                "lt": "stiklinė",
+                "tr": "стакан"
+              },
+              {
+                "lt": "šaukštelis",
+                "tr": "чайная ложка"
+              },
+              {
+                "lt": "šakutė",
+                "tr": "вилка"
+              },
+              {
+                "lt": "šaukštas",
+                "tr": "ложка"
+              },
+              {
+                "lt": "virdulys",
+                "tr": "чайник"
+              },
+              {
+                "lt": "taurė",
+                "tr": "бокал"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "vocab",
+          "title": "Būdvardžiai: skonis ir būsena",
+          "params": {
+            "title": "Būdvardžiai: skonis ir būsena",
+            "titleTr": "Прилагательные: вкус и состояние",
+            "rows": [
+              {
+                "lt": "alkanas, -a",
+                "tr": "голодный, -ая"
+              },
+              {
+                "lt": "sotus, -i",
+                "tr": "сытый, -ая"
+              },
+              {
+                "lt": "skanus, -i",
+                "tr": "вкусный, -ая"
+              },
+              {
+                "lt": "neskanus, -i",
+                "tr": "невкусный, -ая"
+              },
+              {
+                "lt": "saldus, -i",
+                "tr": "сладкий, -ая"
+              },
+              {
+                "lt": "rūgštus, -i",
+                "tr": "кислый, -ая"
+              },
+              {
+                "lt": "aštrus, -i",
+                "tr": "острый, -ая"
+              },
+              {
+                "lt": "sūrus, -i",
+                "tr": "солёный, -ая"
+              },
+              {
+                "lt": "kartus, -i",
+                "tr": "горький, -ая"
+              },
+              {
+                "lt": "švelnus, -i",
+                "tr": "нежный, -ая; мягкий, -ая"
+              },
+              {
+                "lt": "riebus, -i",
+                "tr": "жирный, -ая"
+              },
+              {
+                "lt": "liesas, -a",
+                "tr": "нежирный, -ая"
+              },
+              {
+                "lt": "šviežias, -ia",
+                "tr": "свежий, -ая"
+              },
+              {
+                "lt": "senas, -a",
+                "tr": "старый, -ая"
+              },
+              {
+                "lt": "brangus, -i",
+                "tr": "дорогой, -ая"
+              },
+              {
+                "lt": "pigus, -i",
+                "tr": "дешёвый, -ая"
+              },
+              {
+                "lt": "šaltas, -a",
+                "tr": "холодный, -ая"
+              },
+              {
+                "lt": "vėsus, -i",
+                "tr": "прохладный, -ая"
+              },
+              {
+                "lt": "šiltas, -a",
+                "tr": "тёплый, -ая"
+              },
+              {
+                "lt": "karštas, -a",
+                "tr": "горячий, -ая"
+              },
+              {
+                "lt": "keptas, -a",
+                "tr": "печёный, -ая; жареный, -ая"
+              },
+              {
+                "lt": "virtas, -a",
+                "tr": "варёный, -ая"
+              },
+              {
+                "lt": "rūkytas, -a",
+                "tr": "копчёный, -ая"
+              },
+              {
+                "lt": "džiovintas, -a",
+                "tr": "сушёный, -ая"
+              },
+              {
+                "lt": "raugintas, -a",
+                "tr": "квашеный, -ая"
+              },
+              {
+                "lt": "marinuotas, -a",
+                "tr": "маринованный, -ая"
+              },
+              {
+                "lt": "sūdytas, -a",
+                "tr": "солёный, -ая"
+              },
+              {
+                "lt": "žalias, -ia",
+                "tr": "сырой, -ая"
+              },
+              {
+                "lt": "sveikas, -a",
+                "tr": "полезный, -ая; здоровый, -ая"
+              },
+              {
+                "lt": "pilnas, -a",
+                "tr": "полный, -ая"
+              },
+              {
+                "lt": "lengvas, -a",
+                "tr": "лёгкий, -ая"
+              },
+              {
+                "lt": "naujas, -a",
+                "tr": "новый, -ая"
+              },
+              {
+                "lt": "paprastas, -a",
+                "tr": "простой, -ая"
+              },
+              {
+                "lt": "tuščias, -ia",
+                "tr": "пустой, -ая"
+              },
+              {
+                "lt": "sunkus, -i",
+                "tr": "тяжёлый, -ая; трудный, -ая"
+              },
+              {
+                "lt": "sudėtingas, -a",
+                "tr": "сложный, -ая"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Gramatika",
+      "titleRu": "Грамматика",
+      "blocks": [
+        {
+          "kind": "banner",
+          "title": "Gramatika",
+          "params": {
+            "variant": "chapter",
+            "text": "Gramatika",
+            "color": "#006a44",
+            "icon": "book-open"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "1. Veiksmažodžių esamasis laikas, -o tipas",
+          "params": {
+            "text": "<h3>1. Veiksmažodžių esamasis laikas, -o tipas</h3><div class=\"table-scroll\"><table class=\"grammar-table\"><thead><tr><th>valgyti, valgo, valgė</th><th>Forma</th></tr></thead><tbody><tr><td>aš</td><td>valgau</td></tr><tr><td>tu</td><td>valgai</td></tr><tr><td>jis, ji</td><td>valgo</td></tr><tr><td>mes</td><td>valgome</td></tr><tr><td>jūs</td><td>valgote</td></tr><tr><td>jie, jos</td><td>valgo</td></tr></tbody></table></div><p class=\"book-example\">Rytą aš dažnai valgau košę. Mes valgome pietus kavinėje. Jie valgo labai greitai.</p>",
+            "ru": "<p>Глаголы <em>-o</em> типа в 3-м лице единственного и множественного числа совпадают: <em>jis valgo</em>, <em>jie valgo</em>.</p>"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "2. Veiksmažodžių valdymas",
+          "params": {
+            "text": "<h3>2. Veiksmažodžių valdymas</h3><p class=\"book-example\">— Kas tau patinka? Kava ar arbata?<br>— Man patinka kava. Nepatinka arbata.</p><p class=\"book-example\">— Ko jūs norite? Kavos ar arbatos?<br>— Mes norime kavos. Nenorime arbatos.</p><p class=\"book-example\">— Ką tu geri rytą? Kavą ar arbatą?<br>— Geriu kavą.</p><div class=\"table-scroll\"><table class=\"grammar-table\"><thead><tr><th>Veiksmažodis</th><th>Klausimas</th><th>Pavyzdys</th></tr></thead><tbody><tr><td>patikti</td><td>kas? (V.)</td><td>Man patinka kava.</td></tr><tr><td>norėti</td><td>ko? (K.)</td><td>Aš noriu kavos.</td></tr><tr><td>valgyti, gerti</td><td>ką? (G.)</td><td>Geriu kavą.</td></tr></tbody></table></div>",
+            "ru": "<p><em>Patikti</em> требует именительного падежа (<em>patinka kava</em>), <em>norėti</em> — родительного (<em>noriu kavos</em>), а <em>valgyti</em> и <em>gerti</em> — винительного (<em>geriu kavą</em>).</p>"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "3. Naudininkas ir įnagininkas. Prielinksnis su",
+          "params": {
+            "text": "<h3>3. Naudininkas ir įnagininkas. Prielinksnis <strong>su</strong></h3><p class=\"book-example\">— Kam patinka šokoladas?<br>— Šokoladas patinka Andriui ir Aušrai.</p><p class=\"book-example\">— Kam mama kepa pyragą?<br>— Mama kepa pyragą vaikams.</p><p class=\"book-example\">— Su kuo tu eini į kavinę?<br>— Aš einu į kavinę su draugais.</p><div class=\"table-scroll\"><table class=\"grammar-table\"><thead><tr><th>Kas? (V.)</th><th>Kam? (N.)</th><th>Su kuo? (Įn.)</th></tr></thead><tbody><tr><td>draugas</td><td>draugui</td><td>su draugu</td></tr><tr><td>brolis</td><td>broliui</td><td>su broliu</td></tr><tr><td>mama</td><td>mamai</td><td>su mama</td></tr><tr><td>sesuo</td><td>seseriai</td><td>su seseria</td></tr><tr><td>vaikai</td><td>vaikams</td><td>su vaikais</td></tr><tr><td>draugės</td><td>draugėms</td><td>su draugėmis</td></tr></tbody></table></div>",
+            "ru": "<p>Дательный падеж отвечает на вопрос <em>kam?</em>, творительный — на <em>su kuo?</em>. После <em>su</em> всегда творительный: <em>su draugu</em>, <em>su draugais</em>.</p>"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "4. Asmeninių įvardžių kilmininkas, naudininkas, įnagininkas",
+          "params": {
+            "text": "<h3>4. Asmeninių įvardžių kilmininkas, naudininkas, įnagininkas</h3><div class=\"table-scroll\"><table class=\"grammar-table\"><thead><tr><th>V. kas?</th><th>K. ko?</th><th>N. kam?</th><th>Įn. kuo?</th></tr></thead><tbody><tr><td>aš</td><td>manęs</td><td>man</td><td>manimi</td></tr><tr><td>tu</td><td>tavęs</td><td>tau</td><td>tavimi</td></tr><tr><td>jis</td><td>jo</td><td>jam</td><td>juo</td></tr><tr><td>ji</td><td>jos</td><td>jai</td><td>ja</td></tr><tr><td>mes</td><td>mūsų</td><td>mums</td><td>mumis</td></tr><tr><td>jūs</td><td>jūsų</td><td>jums</td><td>jumis</td></tr><tr><td>jie</td><td>jų</td><td>jiems</td><td>jais</td></tr><tr><td>jos</td><td>jų</td><td>joms</td><td>jomis</td></tr></tbody></table></div><p class=\"book-example\">— Kam tu kepi pyragą?<br>— Šiandien ateis mano draugai. Aš kepu pyragą jiems.</p><p class=\"book-example\">— Ko tu lauki?<br>— Tavęs.</p><p class=\"book-example\">— Su kuo tu eini į kavinę?<br>— Čia mano draugai. Aš einu į kavinę su jais.</p>",
+            "ru": "<p>Обратите внимание на формы: <em>manęs</em>, <em>tavęs</em>, <em>jo</em>, <em>jos</em>; <em>man</em>, <em>tau</em>, <em>jam</em>, <em>jai</em>; <em>manimi</em>, <em>tavimi</em>, <em>juo</em>, <em>ja</em>.</p>"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "5. Prielinksnis be",
+          "params": {
+            "text": "<h3>5. Prielinksnis <strong>be</strong></h3><p class=\"book-example\">be + K. (Gen.) ko?</p><p class=\"book-example\">— Ar tu geri kavą be cukraus?<br>— Taip, aš visada geriu kavą be cukraus ir be pieno.</p><p class=\"book-example\">Vaikai neina į mokyklą be kuprinės. Mes pietaujame be mėsos.</p>",
+            "ru": "<p>После <em>be</em> ставится родительный падеж: <em>be cukraus</em>, <em>be pieno</em>, <em>be mėsos</em>.</p>"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "6. Rūšies kilmininkas",
+          "params": {
+            "text": "<h3>6. Rūšies kilmininkas</h3><p class=\"book-example\">K. (Gen.) ko?</p><p class=\"book-example\">— Ar tau patinka obuolių sultys?<br>— Ne, man nepatinka obuolių sultys, man patinka apelsinų sultys.</p><p class=\"book-example\">Aš noriu duonos. Prašom paragauti sūrio. Įpilk arbatos.</p>",
+            "ru": "<p>Родительный падеж обозначает часть, количество или вид: <em>obuolių sultys</em> — яблочный сок, <em>noriu duonos</em> — хочу хлеба, <em>įpilk arbatos</em> — налей чаю.</p>"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "7. Liepiamoji nuosaka",
+          "params": {
+            "text": "<h3>7. Liepiamoji nuosaka</h3><div class=\"table-scroll\"><table class=\"grammar-table\"><thead><tr><th>valgyti, valgo, valgė</th><th>Forma</th></tr></thead><tbody><tr><td>aš</td><td>—</td></tr><tr><td>tu</td><td>valgyk</td></tr><tr><td>jis, ji</td><td>tegu valgo / tevalgo</td></tr><tr><td>mes</td><td>valgykime</td></tr><tr><td>jūs</td><td>valgykite</td></tr><tr><td>jie, jos</td><td>tegu valgo / tevalgo</td></tr></tbody></table></div><p class=\"book-example\">Lina, valgyk pyrago! Gerkite arbatos!</p><p class=\"book-example\">Mindaugai, ragauk torto! Ponia Ugne, valgykite vyšnių!</p>",
+            "ru": "<p>Повелительное наклонение образуется от основы инфинитива: <em>valgyk</em>, <em>valgykite</em>, <em>gerk</em>, <em>gerkite</em>. С <em>tegu</em> — для 3-го лица.</p>"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "8. Būsimasis laikas",
+          "params": {
+            "text": "<h3>8. Būsimasis laikas</h3><p class=\"book-example\">rytoj, poryt, kitą savaitę, kitą mėnesį, kitąmet</p><div class=\"table-scroll\"><table class=\"grammar-table\"><thead><tr><th>valgyti, valgo, valgė</th><th>Forma</th></tr></thead><tbody><tr><td>aš</td><td>valgysiu</td></tr><tr><td>tu</td><td>valgysi</td></tr><tr><td>jis, ji</td><td>valgys</td></tr><tr><td>mes</td><td>valgysime</td></tr><tr><td>jūs</td><td>valgysite</td></tr><tr><td>jie, jos</td><td>valgys</td></tr></tbody></table></div><p class=\"book-example\">Rytoj mes pietausime kavinėje. Sekmadienį kepsiu pyragą.</p>",
+            "ru": "<p>Будущее время образуется при помощи суффикса <em>-s</em>: <em>valgysiu</em>, <em>valgysi</em>, <em>valgys</em>…</p>"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "9. Būtasis kartinis laikas",
+          "params": {
+            "text": "<h3>9. Būtasis kartinis laikas</h3><p class=\"book-example\">vakar, užvakar, aną savaitę, aną mėnesį, pernai</p><div class=\"table-scroll\"><table class=\"grammar-table\"><thead><tr><th>ragauti (‑o tipas)</th><th>valgyti (‑ė tipas)</th></tr></thead><tbody><tr><td>aš ragavau</td><td>aš valgiau</td></tr><tr><td>tu ragavai</td><td>tu valgei</td></tr><tr><td>jis, ji ragavo</td><td>jis, ji valgė</td></tr><tr><td>mes ragavome</td><td>mes valgėme</td></tr><tr><td>jūs ragavote</td><td>jūs valgėte</td></tr><tr><td>jie, jos ragavo</td><td>jie, jos valgė</td></tr></tbody></table></div><p class=\"book-example\">Vakar valgėme pyragą. Aną savaitę ragavau šakočio.</p>",
+            "ru": "<p>Прошедшее однократное время имеет два типа: <em>-o</em> (<em>ragavau, ragavai, ragavo</em>) и <em>-ė</em> (<em>valgiau, valgei, valgė</em>).</p>"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "10. Įvardis savo",
+          "params": {
+            "text": "<h3>10. Įvardis <strong>savo</strong></h3><p class=\"book-example\">Čia yra mano draugas. Aš einu į kavinę su savo draugu.</p><p class=\"book-example\">Čia yra tavo draugas. Aš neinu į kavinę su tavo draugu. Aš einu į kavinę su savo draugu. Tu eini į kavinę su savo draugu.</p><p class=\"book-example\">Lina kepa pyragą su savo mama. Jos mama taip pat kepa pyragą.</p>",
+            "ru": "<p><em>Savo</em> означает «свой» и относится к подлежащему: <em>aš einu su savo draugu</em>, <em>tu eini su savo draugu</em>. Если речь о чужом, используется <em>tavo</em>, <em>jo</em>, <em>jos</em>, <em>mūsų</em>.</p>"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "11. Būdvardžių negimininė forma ir būdo prieveiksmiai",
+          "params": {
+            "text": "<h3>11. Būdvardžių negimininė forma ir būdo prieveiksmiai</h3><div class=\"table-scroll\"><table class=\"grammar-table\"><thead><tr><th>Būdvardis</th><th>Negimininė forma</th><th>Prieveiksmis</th></tr></thead><tbody><tr><td>geras</td><td>gera</td><td>gerai</td></tr><tr><td>skanus</td><td>skanu</td><td>skaniai</td></tr><tr><td>saldus</td><td>saldu</td><td>saldžiai</td></tr><tr><td>brangus</td><td>brangu</td><td>brangiai</td></tr></tbody></table></div><p class=\"book-example\">Mums čia labai gera. Mes gyvename gerai. Ačiū, labai skanu! Ji verda skaniai.</p>",
+            "ru": "<p>Средняя (безродовая) форма употребляется в безличных предложениях: <em>labai skanu</em>, <em>mums gera</em>. Наречие образа действия: <em>gerai</em>, <em>skaniai</em>, <em>saldžiai</em>.</p>"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Užduotys",
+      "titleRu": "Упражнения",
+      "blocks": [
+        {
+          "kind": "banner",
+          "title": "Užduotys",
+          "params": {
+            "variant": "chapter",
+            "text": "Užduotys",
+            "color": "#006a44",
+            "icon": "pencil"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "Užduotys",
+          "params": {
+            "text": "<p class=\"book-note\">Žodyno, gramatikos, rašymo ir kalbėjimo užduotys. Uždaras užduotis tikrina programa, kūrybinėms pateikiamas pavyzdys.</p>",
+            "ru": "<p>Лексико-грамматические, письменные и разговорные задания. Закрытые проверяются автоматически, для творческих есть образец.</p>"
+          }
+        },
+        {
+          "kind": "fillTable",
+          "title": "1. Parašykite žodžių vienaskaitą arba daugiskaitą",
+          "ru": {
+            "title": "1. Напишите единственное или множественное число.",
+            "hint": "Первая строка каждой пары — образец."
+          },
+          "params": {
+            "columns": ["Vienaskaita", "Daugiskaita"],
+            "rows": [
+              ["avietė", "avietės"],
+              [
+                {
+                  "answers": ["riešutas"]
+                },
+                "riešutai"
+              ],
+              [
+                {
+                  "answers": ["serbentas"]
+                },
+                "serbentai"
+              ],
+              [
+                {
+                  "answers": ["vyšnia"]
+                },
+                "vyšnios"
+              ],
+              [
+                {
+                  "answers": ["vynuogė"]
+                },
+                "vynuogės"
+              ],
+              [
+                {
+                  "answers": ["braškė"]
+                },
+                "braškės"
+              ],
+              ["kriaušė", "kriaušės"],
+              [
+                "obuolys",
+                {
+                  "answers": ["obuoliai"]
+                }
+              ],
+              [
+                {
+                  "answers": ["slyva"]
+                },
+                "slyvos"
+              ],
+              [
+                {
+                  "answers": ["bananas"]
+                },
+                "bananai"
+              ],
+              [
+                {
+                  "answers": ["citrina"]
+                },
+                "citrinos"
+              ],
+              [
+                {
+                  "answers": ["apelsinas"]
+                },
+                "apelsinai"
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "fillTable",
+          "title": "2. Parašykite žodžių vienaskaitą arba daugiskaitą",
+          "ru": {
+            "title": "2. Напишите единственное или множественное число.",
+            "hint": "Первая строка каждой пары — образец."
+          },
+          "params": {
+            "columns": ["Vienaskaita", "Daugiskaita"],
+            "rows": [
+              ["morka", "morkos"],
+              [
+                {
+                  "answers": ["pomidoras"]
+                },
+                "pomidorai"
+              ],
+              [
+                {
+                  "answers": ["pupelė"]
+                },
+                "pupelės"
+              ],
+              [
+                {
+                  "answers": ["žirnis"]
+                },
+                "žirniai"
+              ],
+              [
+                {
+                  "answers": ["bulvė"]
+                },
+                "bulvės"
+              ],
+              ["moliūgas", "moliūgai"],
+              [
+                {
+                  "answers": ["kopūstas"]
+                },
+                "kopūstai"
+              ],
+              [
+                {
+                  "answers": ["agurkas"]
+                },
+                "agurkai"
+              ],
+              [
+                {
+                  "answers": ["burokėlis"]
+                },
+                "burokėliai"
+              ],
+              [
+                {
+                  "answers": ["svogūnas"]
+                },
+                "svogūnai"
+              ],
+              [
+                {
+                  "answers": ["česnakas"]
+                },
+                "česnakai"
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "3. Išbraukite netinkamą žodį",
+          "ru": {
+            "title": "3. Вычеркните лишнее слово.",
+            "hint": "Впишите лишнее слово в пропуск."
+          },
+          "params": {
+            "questions": [
+              "<ol><li>Obuolys, kriaušė, bulvė, slyva. → *bulvė*</li><li>Agurkas, riešutas, svogūnas, kopūstas. → *riešutas*</li><li>Serbentai, žirniai, braškės, avietės. → *žirniai*</li><li>Žirniai, pupelės, obuoliai, burokėliai. → *obuoliai*</li><li>Vištiena, silkė, lašiša, karpis. → *vištiena*</li><li>Grietinė, sviestas, bandelė, kefyras. → *bandelė*</li><li>Spurga, pyragas, bandelė, kumpis. → *kumpis*</li><li>Duona, dešra, batonas, bandelė. → *dešra*</li><li>Apelsinai, obuoliai, sultys, vynuogės. → *sultys*</li><li>Vanduo, sultys, gira, uogienė. → *uogienė*</li></ol>"
+            ]
+          }
+        },
+        {
+          "kind": "match",
+          "title": "4. Sujunkite būdvardžius su daiktavardžiais",
+          "ru": {
+            "title": "4. Соедините прилагательные с существительными.",
+            "hint": "В ключе VU: 2–E, 3–F, 4–G, 5–A, 6–B, 7–H, 8–D. Первая пара — пример."
+          },
+          "params": {
+            "pairs": [
+              {
+                "left": "rūgštus",
+                "right": "obuolys"
+              },
+              {
+                "left": "sūrus",
+                "right": "kumpis"
+              },
+              {
+                "left": "saldžios",
+                "right": "kriaušės"
+              },
+              {
+                "left": "virti",
+                "right": "kiaušiniai"
+              },
+              {
+                "left": "kepta",
+                "right": "mėsa"
+              },
+              {
+                "left": "saldūs",
+                "right": "ledai"
+              },
+              {
+                "left": "kartus",
+                "right": "šokoladas"
+              },
+              {
+                "left": "mineralinis",
+                "right": "vanduo"
+              }
+            ],
+            "options": [
+              "mėsa",
+              "ledai",
+              "obuolys",
+              "vanduo",
+              "kumpis",
+              "kriaušės",
+              "kiaušiniai",
+              "šokoladas"
+            ],
+            "leftTitle": "Būdvardis",
+            "rightTitle": "Daiktavardis"
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "5. Parašykite pagal pavyzdį",
+          "ru": {
+            "title": "5. Напишите антоним по образцу.",
+            "hint": "В ключе VU допускаются варианты: keptas / žalias, sūdyta / žalia."
+          },
+          "params": {
+            "questions": [
+              "<ol><li>Mėsa ne virta, ne kepta, o <em>rūkyta</em>.</li><li>Obuolys ne rūgštus, o *saldus*.</li><li>Kiaušinis ne virtas, o *keptas/žalias*.</li><li>Kopūstas ne didelis, o *mažas*.</li><li>Bulvės ne keptos, o *virtos*.</li><li>Kava ne karšta, o *šalta*.</li><li>Bandelė ne šviežia, o *sena*.</li><li>Vanduo ne šaltas, o *šiltas*.</li><li>Maistas ne pigus, o *brangus*.</li><li>Aš ne sotus, o *alkanas*.</li><li>Pienas ne riebus, o *liesas*.</li><li>Kumpis ne pigus, o *brangus*.</li><li>Žuvis ne virta, ne kepta, ne rūkyta, o *sūdyta/žalia*.</li><li>Lėkštė ne pilna, o *tuščia*.</li></ol>"
+            ]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "6. Kas yra koks (kokia)?",
+          "params": {
+            "file": {
+              "path": "/book/media/04-6.webp",
+              "mime": "image/webp",
+              "width": 695,
+              "height": 792
+            },
+            "alt": "Продукты для описания: соль, перец, сметана, молоко, мёд, сыр, яйца, курица, рыба"
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "6. Pažiūrėkite į paveikslėlius ir parašykite, kas yra koks (kokia)",
+          "ru": {
+            "title": "6. Рассмотрите картинки и напишите, какой (какая) каждый продукт.",
+            "hint": "Официального ключа нет: подойдут любые подходящие прилагательные."
+          },
+          "params": {
+            "task": "<p>Pažiūrėkite į paveikslėlį ir parašykite, koks ar kokia yra kiekviena prekė. Pavyzdys: <em>Pipirai yra kartūs.</em></p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": [
+              "1. Druska …",
+              "2. Pipirai …",
+              "3. Grietinė …",
+              "4. Pienas …",
+              "5. Medus …",
+              "6. Sūris …",
+              "7. Kiaušiniai …",
+              "8. Vištiena …",
+              "9. Žuvis …"
+            ],
+            "sample": [
+              "1. Druska yra sūri.",
+              "2. Pipirai yra kartūs.",
+              "3. Grietinė yra riebi.",
+              "4. Pienas yra šviežias.",
+              "5. Medus yra saldus.",
+              "6. Sūris yra sūrus.",
+              "7. Kiaušiniai yra virti.",
+              "8. Vištiena yra kepta.",
+              "9. Žuvis yra brangi."
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "7. Įrašykite tinkamus žodžius",
+          "ru": {
+            "title": "7. Вставьте подходящие слова.",
+            "hint": "В ключе VU: stiklinės, šakute, peiliu, šaukšteliu, lėkštę, puode, keptuvėje."
+          },
+          "params": {
+            "questions": [
+              "<p><strong>keptuvėje, lėkštę, peiliu, puoduko, puode, stiklinės, šakute, šaukšteliu</strong></p><ol><li>Kavą geriu iš <em>puoduko</em>.</li><li>Vandenį geriu iš *stiklinės*.</li><li>Mėsą valgau su *šakute* ir *peiliu*.</li><li>Arbatą maišau *šaukšteliu*.</li><li>Prašom įdėti salotų į mano *lėkštę*.</li><li>Kiaušinį verdu *puode*.</li><li>Mėsą kepu *keptuvėje*.</li></ol>"
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "8. Parašykite pagal pavyzdį",
+          "ru": {
+            "title": "8. Напишите по образцу: родительный и винительный падежи.",
+            "hint": "В ключе VU: duonos, žuvies, sūrio, medaus, uogienės; duoną, žuvį, sūrį, medų, uogienę."
+          },
+          "params": {
+            "questions": [
+              "<p>Man patinka duona, žuvis, sūris, medus, uogienė.</p><ol><li>Aš noriu *duonos, žuvies, sūrio, medaus, uogienės*.</li><li>Aš mėgstu *duoną, žuvį, sūrį, medų, uogienę*.</li></ol><p>Mums patinka pomidorai, morkos, obuoliai, vyšnios, bulvės.</p><ol start=\"3\"><li>Mes norime *pomidorų, morkų, obuolių, vyšnių, bulvių*.</li><li>Mes mėgstame *pomidorus, morkas, obuolius, vyšnias, bulves*.</li></ol>"
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "9. Įrašykite tinkamą formą",
+          "ru": {
+            "title": "9. Вставьте нужную форму глагола.",
+            "hint": "В ключе VU: valgyti, valgo, valgai, valgote; darai, darote, daryti; manai, manau; skaito, skaitau, skaitote; rašo, rašai, rašome."
+          },
+          "params": {
+            "questions": [
+              "<p><strong>valgyti, valgo, valgė</strong></p><ol><li>Aš valgau uogas.</li><li>Šiandien visai nenoriu *valgyti*.</li><li>Ji *valgo* daug daržovių.</li><li>Ką tu *valgai*?</li><li>Kur jūs *valgote* pietus?</li></ol><p><strong>daryti, daro, darė</strong></p><ol><li>Ką tu *darai*?</li><li>Ką jūs *darote* šiandien vakare?</li><li>Nieko nenoriu *daryti*.</li></ol><p><strong>manyti, mano, manė</strong></p><ol><li>Kaip tu *manai*, ar jogurtas skanus?</li><li>Aš *manau*, kad pusryčiai yra labai skanūs.</li></ol><p><strong>skaityti, skaito, skaitė</strong></p><ol><li>Mama *skaito* pyrago receptą.</li><li>Aš *skaitau* picos receptą.</li><li>Ar jūs *skaitote* receptus internete?</li></ol><p><strong>rašyti, rašo, rašė</strong></p><ol><li>Senelė *rašo* torto receptą.</li><li>Ar tu *rašai* bandelių receptą?</li><li>Mes *rašome* kvietimą į gimtadienį.</li></ol>"
+            ]
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "10. Parašykite, ką jūs valgote ir geriate rytą ir vakare",
+          "ru": {
+            "title": "10. Напишите, что вы едите и пьёте утром и вечером.",
+            "hint": "Это творческое задание: ответы могут быть разными."
+          },
+          "params": {
+            "task": "<p>Parašykite apie save: ką valgote ir geriate rytą ir vakare.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": [
+              "Dažnai rytą valgau …, geriu ….",
+              "Kartais rytą valgau …, geriu ….",
+              "Niekada rytą nevalgau …, negeriu ….",
+              "Dažnai vakare valgau …, geriu ….",
+              "Kartais vakare valgau …, geriu ….",
+              "Niekada vakare nevalgau …, negeriu …."
+            ],
+            "sample": [
+              "Dažnai rytą valgau košę, geriu kavą.",
+              "Kartais rytą valgau sumuštinį, geriu arbatą.",
+              "Niekada rytą nevalgau mėsos, negeriu sulčių.",
+              "Dažnai vakare valgau sriubą, geriu vandenį.",
+              "Kartais vakare valgau žuvį, geriu arbatą.",
+              "Niekada vakare nevalgau saldumynų, negeriu kavos."
+            ]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "11. Ką moteris valgo ir geria rytą?",
+          "params": {
+            "file": {
+              "path": "/book/media/04-11-woman.webp",
+              "mime": "image/webp",
+              "width": 265,
+              "height": 460
+            },
+            "alt": "Иллюстрация: женщина за завтраком"
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "11. Pažiūrėkite į paveikslėlį ir parašykite, ką moteris valgo ir geria rytą",
+          "ru": {
+            "title": "11. Рассмотрите картинку и напишите, что женщина ест и пьёт утром.",
+            "hint": "Официального ключа нет: ответы могут быть разными."
+          },
+          "params": {
+            "task": "<p>Parašykite 3–4 sakinius, ką moteris valgo ir geria rytą.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": ["Ką moteris valgo rytą?", "Ką ji geria rytą?"],
+            "sample": [
+              "Moteris rytą valgo sumuštinį su sūriu ir kiaušinį.",
+              "Ji geria kavą su pienu."
+            ]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "12. Ko nemėgsta berniukas ir mergaitė?",
+          "params": {
+            "file": {
+              "path": "/book/media/04-12-food.webp",
+              "mime": "image/webp",
+              "width": 834,
+              "height": 473
+            },
+            "alt": "Иллюстрация: продукты, которые не любят мальчик и девочка"
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "12. Pažiūrėkite į paveikslėlius ir parašykite, ko nemėgsta berniukas ir mergaitė",
+          "ru": {
+            "title": "12. Рассмотрите картинки и напишите, что не любят мальчик и девочка.",
+            "hint": "Официального ключа нет: опирайтесь на продукты на картинке."
+          },
+          "params": {
+            "task": "<p>Pažiūrėkite į paveikslėlį ir parašykite, ko nemėgsta berniukas ir mergaitė.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": ["Ko nemėgsta berniukas?", "Ko nemėgsta mergaitė?"],
+            "sample": [
+              "Berniukas nemėgsta žuvies, sūrio ir kiaušinių.",
+              "Mergaitė nemėgsta pieno, česnako ir pipirų."
+            ]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "13. Ką mėgsta šuo, katė, pelė ir musė?",
+          "params": {
+            "file": {
+              "path": "/book/media/04-13-animals.webp",
+              "mime": "image/webp",
+              "width": 1168,
+              "height": 321
+            },
+            "alt": "Иллюстрация: кот, собака, мышь и муха"
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "13. Pažiūrėkite į paveikslėlius ir parašykite, ką mėgsta šuo, katė, pelė ir musė",
+          "ru": {
+            "title": "13. Рассмотрите картинки и напишите, что любят собака, кот, мышь и муха.",
+            "hint": "Официального ключа нет: ответы могут быть разными."
+          },
+          "params": {
+            "task": "<p>Parašykite, ką mėgsta kiekvienas gyvūnas.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": [
+              "Ką mėgsta šuo?",
+              "Ką mėgsta katė?",
+              "Ką mėgsta pelė?",
+              "Ką mėgsta musė?"
+            ],
+            "sample": [
+              "Šuo mėgsta mėsą.",
+              "Katė mėgsta žuvį.",
+              "Pelė mėgsta sūrį.",
+              "Musė mėgsta uogienę."
+            ]
+          }
+        },
+        {
+          "kind": "fillTable",
+          "title": "14. Parašykite pagal pavyzdį",
+          "ru": {
+            "title": "14. Напишите по образцу: родительный падеж в названиях блюд.",
+            "hint": "В ключе VU: daržovių pyragas, obuolių desertas, vaisių tortas, obuolių sultys, pomidorų padažas, bulvių traškučiai, mėtų arbata, sūrio pyragas, pieno kokteilis."
+          },
+          "params": {
+            "columns": ["Produktai", "Patiekalas"],
+            "rows": [
+              ["apelsinai, sultys", "apelsinų sultys"],
+              [
+                "daržovės, pyragas",
+                {
+                  "answers": ["daržovių pyragas"]
+                }
+              ],
+              [
+                "obuoliai, desertas",
+                {
+                  "answers": ["obuolių desertas"]
+                }
+              ],
+              [
+                "vaisiai, tortas",
+                {
+                  "answers": ["vaisių tortas"]
+                }
+              ],
+              [
+                "obuoliai, sultys",
+                {
+                  "answers": ["obuolių sultys"]
+                }
+              ],
+              [
+                "pomidorai, padažas",
+                {
+                  "answers": ["pomidorų padažas"]
+                }
+              ],
+              [
+                "bulvės, traškučiai",
+                {
+                  "answers": ["bulvių traškučiai"]
+                }
+              ],
+              [
+                "mėtos, arbata",
+                {
+                  "answers": ["mėtų arbata"]
+                }
+              ],
+              [
+                "sūris, pyragas",
+                {
+                  "answers": ["sūrio pyragas"]
+                }
+              ],
+              [
+                "pienas, kokteilis",
+                {
+                  "answers": ["pieno kokteilis"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "15. Parašykite pagal pavyzdį",
+          "ru": {
+            "title": "15. Поставьте слова в скобках в нужную форму.",
+            "hint": "В ключе VU: obuolių pyragą, morkų torto, mėtų arbatos, obuolių sulčių, pomidorų padažo, braškių uogienę, kmynų giros, pieno kokteilį, sūrio pyragą."
+          },
+          "params": {
+            "questions": [
+              "<ol><li>Vytautas mėgsta vynuogių sultis (vynuogių sultys).</li><li>Aš valgau *obuolių pyragą* (obuolių pyragas).</li><li>Ar tu nori *morkų torto* (morkų tortas)?</li><li>Prašom paragauti *mėtų arbatos* (mėtų arbata).</li><li>Labai noriu *obuolių sulčių* (obuolių sultys).</li><li>Gal norite *pomidorų padažo* (pomidorų padažas)?</li><li>Šiandien verdame *braškių uogienę* (braškių uogienė).</li><li>Gal norite paragauti *kmynų giros* (kmynų gira)?</li><li>Ar jūs mėgstate *pieno kokteilį* (pieno kokteilis)?</li><li>Mano draugės kepa *sūrio pyragą* (sūrio pyragas).</li></ol>"
+            ]
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "16. Parašykite pagal pavyzdį",
+          "ru": {
+            "title": "16. Напишите отрицательные ответы по образцу.",
+            "hint": "Официального ключа нет: подойдут любые подходящие варианты."
+          },
+          "params": {
+            "task": "<p>Parašykite neigiamus atsakymus pagal pavyzdį: <em>Ar tu mėgsti bananus? — Ne, aš nemėgstu bananų, aš mėgstu obuolius.</em></p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": [
+              "2. Ar tu mėgsti rūgpienį? Ne, …",
+              "3. Ar jūs norite kavos? Ne, …",
+              "4. Ar jums patinka vištiena? Ne, …",
+              "5. Ar jūs norite apelsinų sulčių? Ne, …",
+              "6. Ar jūs mėgstate ledus? Ne, …",
+              "7. Ar jūs dažnai kepate žuvį? Ne, …",
+              "8. Ar šiandien verdate kiaušinius? Ne, …"
+            ],
+            "sample": [
+              "2. Ne, aš nemėgstu rūgpienio, aš mėgstu kefyrą.",
+              "3. Ne, mes norime vandens, o ne kavos.",
+              "4. Ne, mums nepatinka vištiena, mums patinka žuvis.",
+              "5. Ne, mes norime obuolių sulčių, o ne apelsinų.",
+              "6. Ne, mes nemėgstame ledų, mes mėgstame šokoladą.",
+              "7. Ne, mes dažnai nekepame žuvies, mes kepame vištieną.",
+              "8. Ne, šiandien mes neverdame kiaušinių, mes verdame makaronus."
+            ]
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "17. Pabaikite sakinius",
+          "ru": {
+            "title": "17. Закончите предложения о себе.",
+            "hint": "Официального ключа нет: ответы могут быть разными."
+          },
+          "params": {
+            "task": "<p>Pabaikite sakinius apie save.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": [
+              "2. Vytautui patinka braškės, o man …",
+              "3. Rasa nemėgsta saldumynų, o aš …",
+              "4. Mama nori kavos, o aš …",
+              "5. Dalius niekada negeria pomidorų sulčių, o aš …",
+              "6. Milda visada pietauja namie, o aš …",
+              "7. Linas mėgsta ledus, o aš …",
+              "8. Jam patinka daržovės, o man …",
+              "9. Ji labai nemėgsta mėsos, o aš …",
+              "10. Dabar Loreta nori ledų, o aš …",
+              "11. Brolis dažnai geria pieną, o aš …"
+            ],
+            "sample": [
+              "2. Vytautui patinka braškės, o man patinka avietės.",
+              "3. Rasa nemėgsta saldumynų, o aš mėgstu šokoladą.",
+              "4. Mama nori kavos, o aš noriu arbatos.",
+              "5. Dalius niekada negeria pomidorų sulčių, o aš geriu obuolių sultis.",
+              "6. Milda visada pietauja namie, o aš pietauju kavinėje.",
+              "7. Linas mėgsta ledus, o aš mėgstu tortą.",
+              "8. Jam patinka daržovės, o man patinka vaisiai.",
+              "9. Ji labai nemėgsta mėsos, o aš mėgstu žuvį.",
+              "10. Dabar Loreta nori ledų, o aš noriu kavos.",
+              "11. Brolis dažnai geria pieną, o aš geriu arbatą."
+            ]
+          }
+        },
+        {
+          "kind": "fillTable",
+          "title": "18. Parašykite pagal pavyzdį",
+          "ru": {
+            "title": "18. Напишите форму дательного падежа.",
+            "hint": "В ключе VU: Jiems, Mums, Jai, Joms, Tau, Man; Pauliui, Daliai, Eglei, draugėms, dukterims, mokiniams."
+          },
+          "params": {
+            "columns": ["Kas?", "Kam?"],
+            "rows": [
+              ["Jis", "Jam"],
+              [
+                "Jie",
+                {
+                  "answers": ["Jiems"]
+                }
+              ],
+              [
+                "Mes",
+                {
+                  "answers": ["Mums"]
+                }
+              ],
+              [
+                "Ji",
+                {
+                  "answers": ["Jai"]
+                }
+              ],
+              [
+                "Jos",
+                {
+                  "answers": ["Joms"]
+                }
+              ],
+              [
+                "Tu",
+                {
+                  "answers": ["Tau"]
+                }
+              ],
+              [
+                "Aš",
+                {
+                  "answers": ["Man"]
+                }
+              ],
+              ["Jonas", "Jonui"],
+              [
+                "Paulius",
+                {
+                  "answers": ["Pauliui"]
+                }
+              ],
+              [
+                "Dalia",
+                {
+                  "answers": ["Daliai"]
+                }
+              ],
+              [
+                "Eglė",
+                {
+                  "answers": ["Eglei"]
+                }
+              ],
+              [
+                "Draugės",
+                {
+                  "answers": ["draugėms"]
+                }
+              ],
+              [
+                "Dukterys",
+                {
+                  "answers": ["dukterims"]
+                }
+              ],
+              [
+                "Mokiniai",
+                {
+                  "answers": ["mokiniams"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "19. Įrašykite tinkamą formą",
+          "ru": {
+            "title": "19. Вставьте нужную форму.",
+            "hint": "В ключе VU: Sauliui, Man, jiems, draugei, mamai, seseriai, Kam, Angelei, jiems, sūnums, svečiams, broliui, vaikams, Mums, jums."
+          },
+          "params": {
+            "questions": [
+              "<ol><li>Violetai (Violeta) ir *Sauliui* (Saulius) labai nepatinka riebus maistas.</li><li>*Man* (Aš) nepatinka saldumynai.</li><li>Aš nežinau, ar *jiems* (jie) patinka medus.</li><li>Perku obuolių *draugei* (draugė).</li><li>Šokoladinis tortas labai patinka mano *mamai* (mama) ir *seseriai* (sesuo).</li><li>*Kam* (Kas) patinka juoda kava?</li><li>Ar *Angelei* (Angelė) patinka vaisiai ir daržovės?</li><li>Prašom paduoti *jiems* (jie) duonos.</li><li>Perku vaisių *sūnums* (sūnūs).</li><li>Einu pirkti *svečiams* (svečiai) pyrago.</li><li>Ar *broliui* (brolis) patinka žuvis?</li><li>Tėvai eina pirkti *vaikams* (vaikai) vaisių.</li><li>*Mums* (Mes) patinka sūris, o *jums* (jūs)?</li></ol>"
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "20. Įrašykite tinkamą formą",
+          "ru": {
+            "title": "20. Вставьте нужную форму местоимения.",
+            "hint": "В ключе VU: jam, mums, jumis, tau, jais, ja, juo, tavimi, manimi, jums."
+          },
+          "params": {
+            "questions": [
+              "<ol><li>Tomas su mumis (mes) eina į kavinę. Ir *jam* (jis), ir *mums* (mes) labai patinka pietauti kavinėje.</li><li>Mes norime su *jumis* (jūs) susitikti.</li><li>Ar *tau* (tu) patinka makaronai?</li><li>Čia mūsų draugai. Su *jais* (jie) mes šiandien vakarieniaujame.</li><li>Čia mano draugė Rima. Su *ja* (ji) kartu dirbame.</li><li>Čia mano draugas Andrius. Su *juo* (jis) dažnai einu pietauti.</li><li>Šiandien noriu su *tavimi* (tu) papietauti. Tavo sesuo taip pat eina su *manimi* (aš)?</li><li>Aš rašau *jums* (jūs) obuolių pyrago receptą.</li></ol>"
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "21. Parašykite pagal pavyzdį",
+          "ru": {
+            "title": "21. Напишите повелительное наклонение по образцу.",
+            "hint": "В ключе VU: Mindaugai, ragauk torto! Ponia Ugne, valgykite vyšnių! Pauliau ir Ramune, gerkite arbatos! Mindaugai, paduok cukraus! Pone Antanai, pietaukime / pietaukite kartu! Mamytė, įpilk vandens!"
+          },
+          "params": {
+            "questions": [
+              "<ol><li>Kamilė, imti, obuoliai! → Kamile, <em>imk obuolių</em>.</li><li>Mindaugas, ragauti, tortas! → *Mindaugai, ragauk torto!*</li><li>Ponia Ugnė, valgyti, vyšnios! → *Ponia Ugne, valgykite vyšnių!*</li><li>Paulius, ir, Ramunė, gerti, arbata! → *Pauliau ir Ramune, gerkite arbatos!*</li><li>Mindaugas, paduoti, cukrus! → *Mindaugai, paduok cukraus!*</li><li>Ponas Antanas, pietauti, kartu! → *Pone Antanai, pietaukime kartu!/Pone Antanai, pietaukite kartu!*</li><li>Mamytė, įpilti, vanduo! → *Mamytė, įpilk vandens!*</li></ol>"
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "22. Įrašykite pagal pavyzdį",
+          "ru": {
+            "title": "22. Вставьте прошедшее и будущее время по образцу.",
+            "hint": "В ключе VU: pietavome, pietausime; buvai, būsi; ėjo, eis; gėrė, gers; vakarieniavome, vakarieniausime; viriau, virsiu; skaitė, skaitys; rašiau, rašysiu."
+          },
+          "params": {
+            "questions": [
+              "<ol><li>Vakar aš valgiau (valgyti, valgo, valgė) mėsą, o rytoj valgysiu žuvį.</li><li>Vakar mes *pietavome* (pietauti, pietauja, pietavo) kavinėje, o rytoj *pietausime* namie.</li><li>Vakar tu *buvai* (būti, yra, buvo) pas draugą, o rytoj *būsi* namie.</li><li>Vakar vakare jie *ėjo* (eiti, eina, ėjo) į svečius, o rytoj vakare *eis* į koncertą.</li><li>Vakar rytą Jonas *gėrė* (gerti, geria, gėrė) arbatos, o rytoj rytą jis *gers* kavos.</li><li>Vakar mes *vakarieniavome* (vakarieniauti, vakarieniauja, vakarieniavo) namie, o rytoj *vakarieniausime* restorane.</li><li>Vakar aš *viriau* (virti, verda, virė) ryžius, o rytoj *virsiu* makaronus.</li><li>Vakar Viktorija *skaitė* (skaityti, skaito, skaitė) pyrago receptą internete, o rytoj *skaitys* torto receptą.</li><li>Vakar aš *rašiau* (rašyti, rašo, rašė) ledų receptą draugei, o rytoj *rašysiu* pyrago receptą.</li></ol>"
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "23. Įrašykite esamojo, būtojo kartinio ir būsimojo laiko veiksmažodžius",
+          "ru": {
+            "title": "23. Вставьте глагол в настоящем, прошедшем или будущем времени.",
+            "hint": "В ключе VU: laukė, lauksime; valgo, nevalgei / nevalgai, valgysime; kviečiame / kvietėme / kviesime, kviečiau, kvies; negeriu, gėriau, gers."
+          },
+          "params": {
+            "questions": [
+              "<p><strong>laukti, laukia, laukė</strong></p><ol><li>Šiandien aš laukiu draugo.</li><li>Vakar jis *laukė* tėvų.</li><li>Rytoj mes *lauksime* draugų iš Kauno.</li></ol><p><strong>valgyti, valgo, valgė</strong></p><ol><li>Dabar jie *valgo* daug mėsos.</li><li>Rytą tu nieko *nevalgei/nevalgai*.</li><li>Kitą sekmadienį mes *valgysime* makaronų.</li></ol><p><strong>kviesti, kviečia, kvietė</strong></p><ol><li>Šiandien mes *kviečiame/kvietėme/kviesime* Elvyrą ir Algimantą į kavinę.</li><li>Aną vakarą aš *kviečiau* Joną į kavinę, bet jis negalėjo eiti.</li><li>Kitą savaitgalį jie *kvies* draugus į svečius.</li></ol><p><strong>gerti, geria, gėrė</strong></p><ol><li>Rytą aš niekada *negeriu* juodos kavos.</li><li>Vakar vakare aš *gėriau* arbatos.</li><li>Rytoj Sauliaus gimtadienis, jo svečiai *gers* arbatą, kavą ir sultis.</li></ol>"
+            ]
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "24. Įrašykite tinkamus veiksmažodžius",
+          "ru": {
+            "title": "24. Вставьте подходящие глаголы.",
+            "hint": "Официального ключа нет: возможны разные варианты."
+          },
+          "params": {
+            "task": "<p>Įrašykite tinkamus veiksmažodžius. Atsakymai gali būti įvairūs.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": [
+              "1. Ką jūs valgote rytą?",
+              "2. Kur jūs … aną savaitę?",
+              "3. Kas vakar … pietus, tu ar mama?",
+              "4. Vakar vakare aš … kavą, o tu … pieną.",
+              "5. Ar jūs dabar … valgyti?",
+              "6. Ar jūs vakar … kavinėje?",
+              "7. Dabar aš … laiko, … eiti pietauti.",
+              "8. Vakar mano šeima … į svečius, o šiandien … namie.",
+              "9. Dabar aš … tau padėti.",
+              "10. Jonai, … prie kavinės!",
+              "11. Vakar aš … daržovių ir vaisių, o mano draugė nieko … .",
+              "12. Aš labai … tortą, o mano sesuo … torto.",
+              "13. Aš … sriubos receptą draugei.",
+              "14. Vakar Lina … pyrago receptą internete."
+            ],
+            "sample": [
+              "1. Ką jūs valgote rytą?",
+              "2. Kur jūs buvote aną savaitę?",
+              "3. Kas vakar valgė pietus, tu ar mama?",
+              "4. Vakar vakare aš gėriau kavą, o tu gėrei pieną.",
+              "5. Ar jūs dabar norite valgyti?",
+              "6. Ar jūs vakar vakarieniavote kavinėje?",
+              "7. Dabar aš neturiu laiko, noriu eiti pietauti.",
+              "8. Vakar mano šeima ėjo į svečius, o šiandien vakarieniauja namie.",
+              "9. Dabar aš galiu tau padėti.",
+              "10. Jonai, ateik prie kavinės!",
+              "11. Vakar aš valgiau daržovių ir vaisių, o mano draugė nieko nevalgė.",
+              "12. Aš labai mėgstu tortą, o mano sesuo nori torto.",
+              "13. Aš rašau sriubos receptą draugei.",
+              "14. Vakar Lina skaitė pyrago receptą internete."
+            ]
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "25. Pabaikite sakinius",
+          "ru": {
+            "title": "25. Закончите предложения.",
+            "hint": "Официального ключа нет: ответы могут быть разными."
+          },
+          "params": {
+            "task": "<p>Pabaikite sakinius.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": [
+              "1. Rytoj mes eisime į kavinę.",
+              "2. Kitąmet mano draugai …",
+              "3. Vakar vakare jie …",
+              "4. Kur jūs rytoj vakare …?",
+              "5. Ką jūs vakar …?",
+              "6. Pernai aš dažnai …",
+              "7. Rytą aš visada …",
+              "8. Vakare mes niekada …"
+            ],
+            "sample": [
+              "1. Rytoj mes eisime į kavinę.",
+              "2. Kitąmet mano draugai važiuos į Italiją.",
+              "3. Vakar vakare jie vakarieniavo kavinėje.",
+              "4. Kur jūs rytoj vakare vakarieniausite?",
+              "5. Ką jūs vakar valgėte?",
+              "6. Pernai aš dažnai pietavau kavinėje.",
+              "7. Rytą aš visada geriu kavą.",
+              "8. Vakare mes niekada nevalgome saldumynų."
+            ]
+          }
+        },
+        {
+          "kind": "image",
+          "title": "26. Vakar, dabar, rytoj (1)",
+          "params": {
+            "file": {
+              "path": "/book/media/04-26-row1.webp",
+              "mime": "image/webp",
+              "width": 1084,
+              "height": 320
+            },
+            "alt": "Иллюстрации к заданию 26, ряд 1"
+          }
+        },
+        {
+          "kind": "image",
+          "title": "26. Vakar, dabar, rytoj (2)",
+          "params": {
+            "file": {
+              "path": "/book/media/04-26-row2.webp",
+              "mime": "image/webp",
+              "width": 1098,
+              "height": 321
+            },
+            "alt": "Иллюстрации к заданию 26, ряд 2"
+          }
+        },
+        {
+          "kind": "image",
+          "title": "26. Vakar, dabar, rytoj (3)",
+          "params": {
+            "file": {
+              "path": "/book/media/04-26-row3.webp",
+              "mime": "image/webp",
+              "width": 1098,
+              "height": 362
+            },
+            "alt": "Иллюстрации к заданию 26, ряд 3"
+          }
+        },
+        {
+          "kind": "image",
+          "title": "26. Vakar, dabar, rytoj (4)",
+          "params": {
+            "file": {
+              "path": "/book/media/04-26-row4.webp",
+              "mime": "image/webp",
+              "width": 1098,
+              "height": 390
+            },
+            "alt": "Иллюстрации к заданию 26, ряд 4"
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "26. Pažiūrėkite į paveikslėlius ir parašykite sakinius",
+          "ru": {
+            "title": "26. Рассмотрите картинки и напишите предложения.",
+            "hint": "Официального ключа нет: опирайтесь на картинки."
+          },
+          "params": {
+            "task": "<p>Pažiūrėkite į paveikslėlius ir parašykite, ką veikė vakar, ką veikia dabar ir ką veiks rytoj.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": [
+              "1. Vakar … Dabar … Rytoj …",
+              "2. Vakar … Dabar … Rytoj …",
+              "3. Vakar … Dabar … Rytoj …",
+              "4. Vakar … Dabar … Rytoj …"
+            ],
+            "sample": [
+              "1. Vakar berniukas gėrė pieną. Dabar kūdikis verkia. Rytoj mergaitė gers sultis.",
+              "2. Vakar vyras žiūrėjo televizorių. Dabar jis kalba telefonu. Rytoj jis eis į darbą.",
+              "3. Vakar moteris ilsėjosi. Dabar ji rašo. Rytoj ji sėdės kėdėje.",
+              "4. Vakar vyras rašė laišką. Dabar jis skaito knygą. Rytoj jie šoks."
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "27. Įrašykite tinkamą formą",
+          "ru": {
+            "title": "27. Вставьте нужную форму после su и be.",
+            "hint": "В ключе VU: medumi, citrina; daržovėmis; ryžiais, morkomis, pomidorais, agurkais; daržovėmis, bulvių; cukraus, cukrumi; uogiene, sviestu; braškėmis, grietinėle; padažu, padažo; nieko, riešutais, šokoladu; kuo; ko; druska, pipirais, majonezu; grietine, druska; razinomis, aguonomis, kremu."
+          },
+          "params": {
+            "questions": [
+              "<ol><li>Aš valgau duoną su sūriu (sūris).</li><li>Vakare geriu arbatą su *medumi* (medus) ir *citrina* (citrina).</li><li>Mano šeima valgo mėsą su *daržovėmis* (daržovės).</li><li>Man patinka vištiena su *ryžiais* (ryžiai) ir *morkomis* (morkos), o mano draugui – su *pomidorais* (pomidorai) ir *agurkais* (agurkai).</li><li>Šiandien verdu makaronus su *daržovėmis* (daržovės), rytoj virsiu mėsą be *bulvių* (bulvės).</li><li>Aš geriu arbatą be *cukraus* (cukrus), o kavą su *cukrumi* (cukrus).</li><li>Tomas valgo bandelę su *uogiene* (uogienė), o aš – su *sviestu* (sviestas).</li><li>Labai mėgstu tortą su *braškėmis* (braškės) ir *grietinėle* (grietinėlė).</li><li>Lina valgo žuvį su *padažu* (padažas), o aš be *padažo* (padažas).</li><li>Aš mėgstu ledus be *nieko* (niekas), mano sesuo – su *riešutais* (riešutai), o mano brolis – su *šokoladu* (šokoladas).</li><li>Su *kuo* (kas) tu valgai ledus?</li><li>Be *ko* (kas) tu negali gyventi?</li><li>Ar tu mėgsti kiaušinius su *druska* (druska) ir *pipirais* (pipirai), ar su *majonezu* (majonezas)?</li><li>Prašom valgyti varškės su *grietine* (grietinė) ir su *druska* (druska).</li><li>Vakar pirkau bandelių su *razinomis* (razinos), šiandien perku su *aguonomis* (aguonos), o rytoj pirksiu su *kremu* (kremas).</li></ol>"
+            ]
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "28. Parašykite pagal pavyzdį",
+          "ru": {
+            "title": "28. Напишите по образцу: с чем и без чего.",
+            "hint": "Официального ключа нет: подойдут любые подходящие варианты."
+          },
+          "params": {
+            "task": "<p>Parašykite, su kuo ir be ko valgote ar geriate šiuos produktus.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": [
+              "1. arbata: su cukrumi / be pieno",
+              "2. žuvis: … / …",
+              "3. mėsa: … / …",
+              "4. duona: … / …",
+              "5. ledai: … / …",
+              "6. makaronai: … / …",
+              "7. sūris: … / …",
+              "8. grybai: … / …"
+            ],
+            "sample": [
+              "1. arbata: su cukrumi / be pieno",
+              "2. žuvis: su citrina / be padažo",
+              "3. mėsa: su daržovėmis / be padažo",
+              "4. duona: su sviestu / be sviesto",
+              "5. ledai: su riešutais / be šokolado",
+              "6. makaronai: su sūriu / be mėsos",
+              "7. sūris: su medumi / be duonos",
+              "8. grybai: su grietine / be prieskonių"
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "29. Pabraukite tinkamą žodį",
+          "ru": {
+            "title": "29. Подчеркните правильное слово.",
+            "hint": "В ключе VU: 1. Jo, savo; 2. savo, savo; 3. Jo, savo; 4. savo, savo, mano, jos, savo, savo, mano."
+          },
+          "params": {
+            "questions": [
+              "<p>Pasirinkite tinkamą žodį: <em>savo</em>, <em>jo</em>, <em>jos</em>, <em>mano</em>.</p><ol><li>Čia yra mano draugas. *Jo* vardas yra Paulius. Aš einu pietauti su *savo* draugu.</li><li>Linos mama kepa pyragą. Lina visada kepa pyragą su *savo* mama. Mano mama taip pat dažnai kepa pyragą. Aš kepu pyragą su *savo* mama.</li><li>Eglė yra Jono kaimynė. *Jo* kaimynė yra labai miela ir draugiška mergina. Jonas dažnai eina į kavinę su *savo* kaimyne.</li><li>Aš turiu bandelę su aguonomis. Aš valgau *savo* bandelę. Marija turi bandelę su obuoliais. Ji valgo *savo* bandelę. Man patinka *mano* bandelė. Marijai patinka *jos* bandelė. Aš noriu *savo* bandelės, o Marija nori *savo* bandelės. Ar tu nori paragauti *mano* bandelės?</li></ol>"
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "30. Pabraukite tinkamą žodį",
+          "ru": {
+            "title": "30. Подчеркните правильное слово.",
+            "hint": "В ключе VU: 2. tavo; 3. savo; 4. tavo; 5. savo; 6. savo, savo; 7. mūsų."
+          },
+          "params": {
+            "questions": [
+              "<ol><li>Aš einu į kavinę su *savo* teta.</li><li>Ar *tavo* brolis dirba kavinėje?</li><li>Mes buvome kavinėje su *savo* draugais.</li><li>Ar ten yra *tavo* draugas?</li><li>Susitikau su *savo* draugu prie restorano.</li><li>Aš einu pas *savo* draugą. Ar tu eini pas *savo* draugą?</li><li>Čia yra *mūsų* draugai.</li></ol>"
+            ]
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "31. Įrašykite trūkstamus žodžius",
+          "ru": {
+            "title": "31. Вставьте пропущенные слова.",
+            "hint": "Официального ключа нет: возможны разные варианты."
+          },
+          "params": {
+            "task": "<p>Įrašykite trūkstamus žodžius. Atsakymai gali būti įvairūs.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": [
+              "1. Jurga mėgsta vaisius ir … .",
+              "2. … patinka … ir kava.",
+              "3. Mes … žuvies arba … .",
+              "4. … geriame … su grietinėle.",
+              "5. Aš … burokėlių ir … .",
+              "6. … valgo ledus su … .",
+              "7. Jis geria … be … ."
+            ],
+            "sample": [
+              "1. Jurga mėgsta vaisius ir saldumynus.",
+              "2. Jai patinka arbata ir kava.",
+              "3. Mes norime žuvies arba mėsos.",
+              "4. Mes geriame kavą su grietinėle.",
+              "5. Aš mėgstu burokėlių ir daržovių.",
+              "6. Vaikai valgo ledus su šokoladu.",
+              "7. Jis geria arbatą be cukraus."
+            ]
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "32. Įrašykite tinkamą klausiamąjį žodį",
+          "ru": {
+            "title": "32. Вставьте вопросительное слово.",
+            "hint": "В ключе VU: Ką, Ką, Ar, Kas, Ar, Ko, Su kuo, Kas, Ar, Ką."
+          },
+          "params": {
+            "questions": [
+              "<ol><li>Kur šiandien eisite? – Į svečius.</li><li>*Ką* darysite šį vakarą? – Kepsiu sausainius.</li><li>*Ką* valgai? – Duoną su sūriu.</li><li>*Ar* nori sulčių? – Ačiū, dabar ne.</li><li>*Kas* labai mėgsta saldumynus? – Mano sūnūs.</li><li>*Ar* mėgstate varškės sūrį? – Ne.</li><li>*Ko* nori – kavos ar arbatos? – Arbatos.</li><li>*Su kuo* yra šios bandelės? – Su razinomis.</li><li>*Kas* išvirė vištieną? – Mano mama.</li><li>*Ar* tau patinka šokoladas? – Taip, labai.</li><li>*Ką* tu rašai? – Torto receptą.</li></ol>"
+            ]
+          }
+        },
+        {
+          "kind": "fillTable",
+          "title": "33. Pavartokite tinkamą formą",
+          "ru": {
+            "title": "33. Поставьте прилагательное в нужную форму.",
+            "hint": "В ключе VU: saldi, saldžiai, saldu; skani, skanu, skaniai; brangi, brangu, brangiai; šilta, šilta, šiltai; riebi, riebu, riebiai; sūri, sūru, sūriai."
+          },
+          "params": {
+            "columns": [
+              "Būdvardis",
+              "Moteris",
+              "Negimininė forma",
+              "Prieveiksmis"
+            ],
+            "rows": [
+              ["saldus", "saldi", "saldu", "saldžiai"],
+              [
+                "skanus",
+                {
+                  "answers": ["skani"]
+                },
+                {
+                  "answers": ["skanu"]
+                },
+                {
+                  "answers": ["skaniai"]
+                }
+              ],
+              [
+                "brangus",
+                {
+                  "answers": ["brangi"]
+                },
+                {
+                  "answers": ["brangu"]
+                },
+                {
+                  "answers": ["brangiai"]
+                }
+              ],
+              [
+                "šiltas",
+                {
+                  "answers": ["šilta"]
+                },
+                {
+                  "answers": ["šilta"]
+                },
+                {
+                  "answers": ["šiltai"]
+                }
+              ],
+              [
+                "riebus",
+                {
+                  "answers": ["riebi"]
+                },
+                {
+                  "answers": ["riebu"]
+                },
+                {
+                  "answers": ["riebiai"]
+                }
+              ],
+              [
+                "sūrus",
+                {
+                  "answers": ["sūri"]
+                },
+                {
+                  "answers": ["sūru"]
+                },
+                {
+                  "answers": ["sūriai"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "34. Sudarykite sakinius",
+          "ru": {
+            "title": "34. Составьте предложения из данных слов.",
+            "hint": "Образцы — по официальному ключу VU."
+          },
+          "params": {
+            "task": "<p>Sudarykite sakinius iš duotų žodžių.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": [
+              "1. Šiandien, jis, valgyti, pietūs, restoranas.",
+              "2. Vakar, aš, valgyti, saldumynai.",
+              "3. Aš, nemėgti, kava, su, pyragaičiai.",
+              "4. Rytoj, jis, eiti, į, kavinė, ir, valgyti, grybai, su, bulvės.",
+              "5. Jie, visada, gerti, kava, su, pienas, bet, be, cukrus.",
+              "6. Rytoj, aš, virti, kiauliena, su, daržovės.",
+              "7. Tu, visada, virti, labai, skaniai."
+            ],
+            "sample": [
+              "1. Šiandien jis valgo pietus restorane.",
+              "2. Vakar aš valgiau saldumynus.",
+              "3. Aš nemėgstu kavos su pyragaičiais.",
+              "4. Rytoj jis eis į kavinę ir valgys grybus su bulvėmis.",
+              "5. Jie visada geria kavą su pienu, bet be cukraus.",
+              "6. Rytoj aš virsiu kiaulieną su daržovėmis.",
+              "7. Tu visada verdi labai skaniai."
+            ]
+          }
+        },
+        {
+          "kind": "match",
+          "title": "35. Sujunkite sakinių dalis",
+          "ru": {
+            "title": "35. Соедините части предложений.",
+            "hint": "В ключе VU: 2–J, 3–A, 4–F, 5–C, 6–B, 7–H, 8–K, 9–L, 10–D. Первая пара — пример."
+          },
+          "params": {
+            "pairs": [
+              {
+                "left": "Prašom imti dar",
+                "right": "du bananus."
+              },
+              {
+                "left": "Man nepatinka",
+                "right": "riebi kiauliena."
+              },
+              {
+                "left": "Mes mėgstame",
+                "right": "obuolių sultis."
+              },
+              {
+                "left": "Gal norite",
+                "right": "žuvies?"
+              },
+              {
+                "left": "Aš noriu torto",
+                "right": "su vaisiais ir kremu."
+              },
+              {
+                "left": "Dešrą valgysite su duona",
+                "right": "ar su batonu?"
+              },
+              {
+                "left": "Aš niekada negeriu kavos",
+                "right": "be pieno ir cukraus."
+              },
+              {
+                "left": "Aš visai nieko",
+                "right": "nenoriu."
+              },
+              {
+                "left": "Sekmadienį visada vakarieniauju",
+                "right": "namie."
+              },
+              {
+                "left": "Jis nemėgsta",
+                "right": "vištienos."
+              }
+            ],
+            "options": [
+              "obuolių sultis.",
+              "ar su batonu?",
+              "su vaisiais ir kremu.",
+              "vištienos.",
+              "patinka.",
+              "žuvies?",
+              "du bananus.",
+              "be pieno ir cukraus.",
+              "riebi kiauliena.",
+              "nenoriu.",
+              "namie.",
+              "riebu."
+            ],
+            "leftTitle": "Sakinio pradžia",
+            "rightTitle": "Sakinio pabaiga"
+          }
+        },
+        {
+          "kind": "match",
+          "title": "36. Sujunkite klausimus ir atsakymus",
+          "ru": {
+            "title": "36. Соедините вопросы и ответы.",
+            "hint": "В ключе VU: 2–F, 3–G, 4–A, 5–H, 6–B, 7–K, 8–D. Первая пара — пример."
+          },
+          "params": {
+            "pairs": [
+              {
+                "left": "Ar tu alkanas?",
+                "right": "Kaip vilkas!"
+              },
+              {
+                "left": "Ar tu mėgsti arbatą su citrina?",
+                "right": "Taip, ir su cukrumi."
+              },
+              {
+                "left": "Su kuo tu mėgsti ledus?",
+                "right": "Su riešutais arba šokoladu."
+              },
+              {
+                "left": "Ar tau patinka kefyras ir rūgpienis?",
+                "right": "Man visai nepatinka pieno produktai."
+              },
+              {
+                "left": "Ko nevalgo tavo draugas?",
+                "right": "Duonos."
+              },
+              {
+                "left": "Kam patinka saldainiai?",
+                "right": "Vaikams."
+              },
+              {
+                "left": "Dar mėsos su bulvėmis?",
+                "right": "Ačiū, aš jau sotus."
+              },
+              {
+                "left": "Ar tu nori dešros?",
+                "right": "Taip, labai mėgstu dešrą."
+              }
+            ],
+            "options": [
+              "Man visai nepatinka pieno produktai.",
+              "Vaikams.",
+              "Citrina.",
+              "Taip, labai mėgstu dešrą.",
+              "Kaip vilkas!",
+              "Taip, ir su cukrumi.",
+              "Su riešutais arba šokoladu.",
+              "Duonos.",
+              "Aštru.",
+              "Ačiū, aš jau sotus."
+            ],
+            "leftTitle": "Klausimas",
+            "rightTitle": "Atsakymas"
+          }
+        },
+        {
+          "kind": "image",
+          "title": "37. Pasiūlykite draugui valgyti ir gerti",
+          "params": {
+            "file": {
+              "path": "/book/media/04-37.webp",
+              "mime": "image/webp",
+              "width": 675,
+              "height": 566
+            },
+            "alt": "Иллюстрация: стол с едой и напитками"
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "37. Pažiūrėkite į paveikslėlį. Pasiūlykite draugui valgyti ir gerti",
+          "ru": {
+            "title": "37. Рассмотрите картинку. Предложите другу еду и напитки.",
+            "hint": "Официального ключа нет: ответы могут быть разными."
+          },
+          "params": {
+            "task": "<p>Pažiūrėkite į paveikslėlį ir pasiūlykite draugui valgyti ir gerti.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": ["1. …", "2. …", "3. …", "4. …"],
+            "sample": [
+              "1. Prašom paragauti žuvies. Ji labai skani.",
+              "2. Gal nori sūrio su vynuogėmis?",
+              "3. Ar nori arbatos su pyragu?",
+              "4. Prašom išgerti kavos."
+            ]
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "38. Parašykite pyrago receptą",
+          "ru": {
+            "title": "38. Напишите рецепт пирога.",
+            "hint": "Официального ключа нет: это образец, напишите свой рецепт."
+          },
+          "params": {
+            "task": "<p>Parašykite savo pyrago receptą: produktus ir kaip kepti.</p>",
+            "placeholder": "Parašykite receptą…",
+            "items": ["Produktai: …", "Kaip kepti: …"],
+            "sample": [
+              "Produktai: 3 obuoliai, 2 stiklinės miltų, 1 stiklinė cukraus, 3 kiaušiniai, 100 g sviesto, cinamonas.",
+              "Kaip kepti: Obuolius nuplaukite, nulupkite ir supjaustykite. Kiaušinius išmaišykite su cukrumi, įpilkite miltus ir sviestą. Sudėkite obuolius į skardą, užpilkite tešlą ir kepkite 40 minučių 180 laipsnių temperatūroje."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Klausymas",
+      "titleRu": "Аудирование",
+      "blocks": [
+        {
+          "kind": "banner",
+          "title": "Klausymas",
+          "params": {
+            "variant": "chapter",
+            "text": "Klausymas",
+            "color": "#006a44",
+            "icon": "headphones"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "Klausymas",
+          "params": {
+            "text": "<p class=\"book-note\">Paklausykite oficialių VU įrašų ir atlikite užduotis. Galima sulėtinti įrašą iki 0,75×.</p>",
+            "ru": "<p>Прослушайте официальные записи VU и выполните задания. Запись можно замедлить до 0,75×.</p>"
+          }
+        },
+        {
+          "kind": "audio",
+          "title": "1. Klausymas",
+          "params": {
+            "files": [
+              {
+                "path": "/book/audio/04-klausymas-1.mp3",
+                "mime": "audio/mpeg"
+              }
+            ],
+            "playerMode": "minimal"
+          },
+          "ru": {
+            "title": "1. Прослушайте разговор и заполните информацию.",
+            "hint": "Официальная запись VU."
+          }
+        },
+        {
+          "kind": "fillTable",
+          "title": "1. Paklausykite pokalbio ir įrašykite informaciją",
+          "ru": {
+            "title": "1. Прослушайте разговор и впишите информацию.",
+            "hint": "В ключе VU: Nida; Upės g. 19; 86 33 19450."
+          },
+          "params": {
+            "columns": ["Klausimas", "Atsakymas"],
+            "rows": [
+              ["Kada?", "šeštadienį"],
+              [
+                "Kavinės pavadinimas",
+                {
+                  "answers": ["Nida"]
+                }
+              ],
+              [
+                "Kavinės adresas",
+                {
+                  "answers": ["Upės g. 19", "Upės gatvė 19"]
+                }
+              ],
+              [
+                "Tomo telefono numeris",
+                {
+                  "answers": ["86 33 19450", "8 633 19450"]
+                }
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "audio",
+          "title": "2. Klausymas",
+          "params": {
+            "files": [
+              {
+                "path": "/book/audio/04-klausymas-2.mp3",
+                "mime": "audio/mpeg"
+              }
+            ],
+            "playerMode": "minimal"
+          },
+          "ru": {
+            "title": "2. Прослушайте песню и выучите её.",
+            "hint": "Официальная запись VU."
+          }
+        },
+        {
+          "kind": "text",
+          "title": "2. Jurgeli, meistreli",
+          "params": {
+            "text": "<p class=\"book-note\">Paklausykite ir išmokite padainuoti.</p><div class=\"book-reading\"><p>Jurgeli, meistreli, mokyk savo vaikus, / 2 k.</p><p>O jūs vaikai taip darykit, kaip Jurgelis daro. / 2 k.</p><p>Tetule Uršule, mokyk savo vaikus, / 2 k.</p><p>O jūs vaikai taip darykit, kaip Uršulė daro. / 2 k.</p></div>",
+            "ru": "<p>Йоргис, мастер, учи своих детей… А вы, дети, делайте так, как делает Йоргис. Тётушка Уршуле, учи своих детей… А вы, дети, делайте так, как делает Уршуле.</p>"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Skaitymas",
+      "titleRu": "Чтение",
+      "blocks": [
+        {
+          "kind": "banner",
+          "title": "Skaitymas",
+          "params": {
+            "variant": "chapter",
+            "text": "Skaitymas",
+            "color": "#006a44",
+            "icon": "book-open"
+          }
+        },
+        {
+          "kind": "image",
+          "title": "Obuolių pyrago receptas",
+          "params": {
+            "file": {
+              "path": "/book/media/04-reading.webp",
+              "mime": "image/webp",
+              "width": 840,
+              "height": 588
+            },
+            "alt": "Иллюстрация к рецепту яблочного пирога"
+          }
+        },
+        {
+          "kind": "text",
+          "title": "Obuolių pyrago receptas",
+          "params": {
+            "text": "<p class=\"book-note\">Perskaitykite obuolių pyrago receptą ir įrašykite žodžius. Žodžiai: <strong>cukrumi, draugams, galite, nemėgsta, nulupkite, obuolių, paprasta, riebalų, sako, skanu, spirgučiais, valgo, vokiečiai</strong>.</p>",
+            "ru": "<p>Прочитайте рецепт яблочного пирога и вставьте слова. Слова: <strong>cukrumi, draugams, galite, nemėgsta, nulupkite, obuolių, paprasta, riebalų, sako, skanu, spirgučiais, valgo, vokiečiai</strong>.</p>"
+          }
+        },
+        {
+          "kind": "blanks",
+          "title": "1. Perskaitykite obuolių pyrago receptą ir įrašykite žodžius",
+          "ru": {
+            "title": "1. Прочитайте рецепт и вставьте слова.",
+            "hint": "В ключе VU: vokiečiai; sako; skanu; riebalų; nulupkite; obuolių; paprasta; cukrumi; galite; nemėgsta; spirgučiais; valgo. Слово «draugams» уже вставлено в текст как пример."
+          },
+          "params": {
+            "questions": [
+              "<h3>Obuolių pyrago receptas</h3><p>Šis obuolių pyragas patinka visiems: mamai, sūnums ir draugams. Mano studentai: amerikiečiai, anglai, *vokiečiai*, rusai, ragauja ir *sako*: „Kaip skanu!“ Tikrai *skanu*. Ir sveika. Žinote, kodėl? Neriebu. Pyragas visai be *riebalų*. Produktų reikia nedaug. Ir iškepti labai paprasta.</p><p><strong>Produktai:</strong><br>8–9 obuoliai,<br>2 stiklinės cukraus,<br>2 stiklinės miltų,<br>6–7 kiaušiniai.<br>Ir viskas.</p><p>Obuolius nuplaukite, *nulupkite*, supjaustykite ir sudėkite į skardą. Labai tinka cinamonas. Galite truputį užbarstyti ant *obuolių*. Tešla labai *paprasta*. Kiaušinius gerai išmaišykite su *cukrumi*. Po to pilkite miltus ir vėl maišykite. Tada ant obuolių supilkite tešlą. O dabar jau *galite* kepti. Reikia laukti visai neilgai.</p><p>Mano vyras *nemėgsta* saldumynų. Jam labai patinka silkė ir žirniai su *spirgučiais*. Bet obuolių pyragą visada *valgo* ir jis.</p>"
+            ]
+          }
+        },
+        {
+          "kind": "trueFalse",
+          "title": "2. Pažymėkite, kurie teiginiai teisingi, kurie – neteisingi",
+          "ru": {
+            "title": "2. Отметьте, какие утверждения верны, а какие нет.",
+            "hint": "В ключе VU верны 1 (пример), 3 и 6; неверны 2, 4 и 5."
+          },
+          "params": {
+            "trueLabel": "Teisingas",
+            "falseLabel": "Neteisingas",
+            "statements": [
+              {
+                "text": "1. Pyragą mėgsta visi.",
+                "correct": true
+              },
+              {
+                "text": "2. Iškepti pyragą sunku.",
+                "correct": false
+              },
+              {
+                "text": "3. Pyragas su vaisiais.",
+                "correct": true
+              },
+              {
+                "text": "4. Pyragas sūrus.",
+                "correct": false
+              },
+              {
+                "text": "5. Užbarstykite truputį miltų ant obuolių.",
+                "correct": false
+              },
+              {
+                "text": "6. Vyras mėgsta obuolių pyragą.",
+                "correct": true
+              }
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "title": "3. Pasijuokime",
+          "params": {
+            "text": "<div class=\"book-reading\"><p><strong>Teta:</strong> Dabar prašom prie stalo. Prie ko tu, Algiuk, nori sėdėti?</p><p><strong>Algiukas:</strong> Prie torto.</p></div>",
+            "ru": "<p><strong>Тётя:</strong> А теперь прошу к столу. Рядом с кем ты, Альгюк, хочешь сидеть?</p><p><strong>Альгюк:</strong> Рядом с тортом.</p>"
+          }
+        },
+        {
+          "kind": "openTask",
+          "title": "4. Įminkite mįsles",
+          "ru": {
+            "title": "4. Разгадайте загадки.",
+            "hint": "Ответы по официальному ключу VU: Diena; Riešutas; Pipiras."
+          },
+          "params": {
+            "task": "<p>Įminkite mįsles.</p>",
+            "placeholder": "Parašykite savo atsakymą…",
+            "items": [
+              "1. Kas buvo vakar ir kas bus rytoj?",
+              "2. Mažas puodelis, skani košelė.",
+              "3. Mažas kaip žirnis, piktas kaip šuo."
+            ],
+            "sample": ["1. Diena.", "2. Riešutas.", "3. Pipiras."]
+          }
+        }
+      ]
+    }
+  ]
+}

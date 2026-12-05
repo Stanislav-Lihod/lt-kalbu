@@ -40,7 +40,8 @@
       "title": "Kaip skanu!",
       "subtitle": "Как вкусно!",
       "support": "instructions",
-      "status": "soon"
+      "status": "ready",
+      "cover": "/book/media/04-cover.webp"
     },
     {
       "id": "nd-05",

@@ -10,6 +10,7 @@ const index = readData<BookIndex>('book/index.json');
 const lesson = readData<BookLesson>('book/nd-01.json');
 const lesson2 = readData<BookLesson>('book/nd-02.json');
 const lesson3 = readData<BookLesson>('book/nd-03.json');
+const lesson4 = readData<BookLesson>('book/nd-04.json');
 
 function gapBodies(raw: string): string[] {
   return [...raw.matchAll(/\*([^*]+)\*/g)].map((match) => match[1] ?? '');
@@ -350,7 +351,7 @@ describe('data/book nd-02', () => {
   });
 });
 
-describe('data/book nd-03', () => {
+describe('data/book nd-03 and nd-04', () => {
   it('глава 3 собрана по структуре книги', () => {
     expect(lesson3.id).toBe('nd-03');
     expect(lesson3.support).toBe('instructions');
@@ -471,6 +472,107 @@ describe('data/book nd-03', () => {
       '03-33a.webp',
       '03-33b.webp',
       '03-35.webp',
+    ]) {
+      const file = new URL(`../../../data/book/media/${name}`, import.meta.url);
+      expect(existsSync(file)).toBe(true);
+      expect(statSync(file).size).toBeGreaterThan(0);
+    }
+  });
+
+  it('в главе 4 все диалоги, задания и словарь на месте', () => {
+    expect(lesson4.support).toBe('instructions');
+    expect(lesson4.chapters.map((chapter) => chapter.title)).toEqual([
+      'Kaip skanu!',
+      'Pokalbiai',
+      'Žodynas',
+      'Gramatika',
+      'Užduotys',
+      'Klausymas',
+      'Skaitymas',
+    ]);
+
+    const blocks = lesson4.chapters.flatMap((chapter) => chapter.blocks);
+    const dialogues = blocks.filter((block) => block.kind === 'dialogue');
+    expect(dialogues).toHaveLength(8);
+    for (const block of dialogues) {
+      if (block.kind !== 'dialogue') continue;
+      expect(block.params.lines.length).toBeGreaterThan(0);
+      for (const line of block.params.lines) {
+        expect(line.ru?.length ?? 0).toBeGreaterThan(0);
+      }
+      expect(block.params.audio?.path).toBe(`/book/audio/04-pokalbis-${block.params.number}.mp3`);
+      const file = new URL(`../../../data${block.params.audio?.path}`, import.meta.url);
+      expect(existsSync(file)).toBe(true);
+    }
+
+    const exercises = lesson4.chapters.find((chapter) => chapter.title === 'Užduotys');
+    const taskNumbers = (exercises?.blocks ?? [])
+      .map((block) => Number(block.title.split('.')[0]))
+      .filter((number) => Number.isFinite(number) && number > 0);
+    expect(new Set(taskNumbers).size).toBe(38);
+    expect((exercises?.blocks ?? []).filter((block) => block.kind === 'openTask')).toHaveLength(15);
+    expect((exercises?.blocks ?? []).filter((block) => block.kind === 'fillTable')).toHaveLength(5);
+    expect((exercises?.blocks ?? []).filter((block) => block.kind === 'match')).toHaveLength(3);
+
+    const vocab = lesson4.chapters.find((chapter) => chapter.title === 'Žodynas');
+    const vocabRows = (vocab?.blocks ?? [])
+      .filter((block) => block.kind === 'vocab')
+      .flatMap((block) => (block.kind === 'vocab' ? block.params.rows : []));
+    expect(vocabRows).toHaveLength(195);
+    expect(vocabRows.every((row) => row.lt.length > 0 && row.tr.length > 0)).toBe(true);
+
+    for (const block of blocks) {
+      if (block.kind !== 'blanks') continue;
+      const raw = (block.params.questions ?? []).map(String).join('\n');
+      expect((raw.match(/\*/g) ?? []).length % 2).toBe(0);
+    }
+
+    const listening = lesson4.chapters.find((chapter) => chapter.title === 'Klausymas');
+    const audio = (listening?.blocks ?? []).filter((block) => block.kind === 'audio');
+    expect(audio).toHaveLength(2);
+    for (const block of audio) {
+      if (block.kind !== 'audio') continue;
+      const file = block.params.files?.[0];
+      expect(file?.path).toMatch(/^\/book\/audio\/04-klausymas-\d+\.mp3$/);
+      const target = new URL(`../../../data${file?.path}`, import.meta.url);
+      expect(existsSync(target)).toBe(true);
+    }
+
+    const reading = lesson4.chapters.find((chapter) => chapter.title === 'Skaitymas');
+    const recipe = (reading?.blocks ?? []).find((block) => block.kind === 'blanks');
+    expect(recipe?.kind).toBe('blanks');
+    if (recipe?.kind === 'blanks') {
+      const raw = (recipe.params.questions ?? []).map(String).join(' ');
+      expect((raw.match(/\*/g) ?? []).length / 2).toBe(12);
+    }
+    const statements = (reading?.blocks ?? [])
+      .filter((block) => block.kind === 'trueFalse')
+      .flatMap((block) => (block.kind === 'trueFalse' ? block.params.statements : []));
+    expect(statements).toHaveLength(6);
+    expect(statements.filter((statement) => statement.correct)).toHaveLength(3);
+
+    for (const name of [
+      '04-cover.webp',
+      '04-dairy.webp',
+      '04-meat.webp',
+      '04-fish.webp',
+      '04-bread.webp',
+      '04-fruit.webp',
+      '04-veg.webp',
+      '04-sweets.webp',
+      '04-drinks.webp',
+      '04-pantry.webp',
+      '04-dishes.webp',
+      '04-6.webp',
+      '04-11-woman.webp',
+      '04-12-food.webp',
+      '04-13-animals.webp',
+      '04-26-row1.webp',
+      '04-26-row2.webp',
+      '04-26-row3.webp',
+      '04-26-row4.webp',
+      '04-37.webp',
+      '04-reading.webp',
     ]) {
       const file = new URL(`../../../data/book/media/${name}`, import.meta.url);
       expect(existsSync(file)).toBe(true);

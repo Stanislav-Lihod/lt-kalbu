@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:52:50.164Z",
+  "generatedAt": "2026-12-05T20:23:10.555Z",
   "source": {
     "title": "Nė dienos be lietuvių kalbos",
     "authors": "Virginija Stumbrienė, Aurelija Kaškelevičienė",
@@ -152,15 +152,52 @@
     },
     {
       "id": "nd-04",
-      "slug": "nd-04",
+      "slug": "nd-04-kaip-skanu",
       "number": 4,
       "title": "Kaip skanu!",
       "subtitle": "Как вкусно!",
       "support": "instructions",
-      "status": "soon",
-      "chapterCount": 0,
-      "blockCount": 0,
-      "chapters": []
+      "cover": "/book/media/04-cover.webp",
+      "status": "ready",
+      "chapterCount": 7,
+      "blockCount": 110,
+      "chapters": [
+        {
+          "title": "Kaip skanu!",
+          "titleRu": "Как вкусно!",
+          "blockCount": 3
+        },
+        {
+          "title": "Pokalbiai",
+          "titleRu": "Диалоги",
+          "blockCount": 10
+        },
+        {
+          "title": "Žodynas",
+          "titleRu": "Словарь",
+          "blockCount": 23
+        },
+        {
+          "title": "Gramatika",
+          "titleRu": "Грамматика",
+          "blockCount": 12
+        },
+        {
+          "title": "Užduotys",
+          "titleRu": "Упражнения",
+          "blockCount": 49
+        },
+        {
+          "title": "Klausymas",
+          "titleRu": "Аудирование",
+          "blockCount": 6
+        },
+        {
+          "title": "Skaitymas",
+          "titleRu": "Чтение",
+          "blockCount": 7
+        }
+      ]
     },
     {
       "id": "nd-05",
