@@ -1,0 +1,225 @@
+{
+  "generatedAt": "2026-12-05T18:31:03.044Z",
+  "source": {
+    "title": "Nė dienos be lietuvių kalbos",
+    "authors": "Virginija Stumbrienė, Aurelija Kaškelevičienė",
+    "publisher": "Vilniaus universiteto leidykla",
+    "year": 2020,
+    "license": "U (personal use only)"
+  },
+  "lessons": [
+    {
+      "id": "nd-01",
+      "slug": "nd-01-susipazinkime",
+      "number": 1,
+      "title": "Susipažinkime!",
+      "subtitle": "Давайте познакомимся!",
+      "support": "full",
+      "cover": "/book/media/01-cover.webp",
+      "status": "ready",
+      "chapterCount": 6,
+      "blockCount": 56,
+      "chapters": [
+        {
+          "title": "Susipažinkime!",
+          "titleRu": "Давайте познакомимся!",
+          "blockCount": 3
+        },
+        {
+          "title": "Pokalbiai",
+          "titleRu": "Диалоги",
+          "blockCount": 11
+        },
+        {
+          "title": "Žodynas",
+          "titleRu": "Словарь",
+          "blockCount": 6
+        },
+        {
+          "title": "Gramatika",
+          "titleRu": "Грамматика",
+          "blockCount": 9
+        },
+        {
+          "title": "Užduotys",
+          "titleRu": "Упражнения",
+          "blockCount": 21
+        },
+        {
+          "title": "Skaitymas",
+          "titleRu": "Чтение",
+          "blockCount": 6
+        }
+      ]
+    },
+    {
+      "id": "nd-02",
+      "slug": "nd-02-kaip-sekasi",
+      "number": 2,
+      "title": "Kaip sekasi?",
+      "subtitle": "Как дела?",
+      "support": "full",
+      "cover": "/book/media/02-cover.webp",
+      "status": "ready",
+      "chapterCount": 7,
+      "blockCount": 68,
+      "chapters": [
+        {
+          "title": "Kaip sekasi?",
+          "titleRu": "Как дела?",
+          "blockCount": 3
+        },
+        {
+          "title": "Pokalbiai",
+          "titleRu": "Диалоги",
+          "blockCount": 13
+        },
+        {
+          "title": "Žodynas",
+          "titleRu": "Словарь",
+          "blockCount": 7
+        },
+        {
+          "title": "Gramatika",
+          "titleRu": "Грамматика",
+          "blockCount": 7
+        },
+        {
+          "title": "Užduotys",
+          "titleRu": "Упражнения",
+          "blockCount": 30
+        },
+        {
+          "title": "Klausymas",
+          "titleRu": "Аудирование",
+          "blockCount": 4
+        },
+        {
+          "title": "Skaitymas",
+          "titleRu": "Чтение",
+          "blockCount": 4
+        }
+      ]
+    },
+    {
+      "id": "nd-03",
+      "slug": "nd-03",
+      "number": 3,
+      "title": "Čia mano šeima",
+      "subtitle": "Это моя семья",
+      "support": "instructions",
+      "status": "soon",
+      "chapterCount": 0,
+      "blockCount": 0,
+      "chapters": []
+    },
+    {
+      "id": "nd-04",
+      "slug": "nd-04",
+      "number": 4,
+      "title": "Kaip skanu!",
+      "subtitle": "Как вкусно!",
+      "support": "instructions",
+      "status": "soon",
+      "chapterCount": 0,
+      "blockCount": 0,
+      "chapters": []
+    },
+    {
+      "id": "nd-05",
+      "slug": "nd-05",
+      "number": 5,
+      "title": "Prašom paragauti!",
+      "subtitle": "Попробуйте!",
+      "support": "onDemand",
+      "status": "soon",
+      "chapterCount": 0,
+      "blockCount": 0,
+      "chapters": []
+    },
+    {
+      "id": "nd-06",
+      "slug": "nd-06",
+      "number": 6,
+      "title": "Eikite tiesiai!",
+      "subtitle": "Идите прямо!",
+      "support": "onDemand",
+      "status": "soon",
+      "chapterCount": 0,
+      "blockCount": 0,
+      "chapters": []
+    },
+    {
+      "id": "nd-07",
+      "slug": "nd-07",
+      "number": 7,
+      "title": "Čia labai jauku!",
+      "subtitle": "Здесь очень уютно!",
+      "support": "none",
+      "status": "soon",
+      "chapterCount": 0,
+      "blockCount": 0,
+      "chapters": []
+    },
+    {
+      "id": "nd-08",
+      "slug": "nd-08",
+      "number": 8,
+      "title": "Šiandien saulėta",
+      "subtitle": "Сегодня солнечно",
+      "support": "none",
+      "status": "soon",
+      "chapterCount": 0,
+      "blockCount": 0,
+      "chapters": []
+    },
+    {
+      "id": "nd-09",
+      "slug": "nd-09",
+      "number": 9,
+      "title": "Jaučiuosi puikiai!",
+      "subtitle": "Чувствую себя отлично!",
+      "support": "none",
+      "status": "soon",
+      "chapterCount": 0,
+      "blockCount": 0,
+      "chapters": []
+    },
+    {
+      "id": "nd-10",
+      "slug": "nd-10",
+      "number": 10,
+      "title": "Ką veiki šiandien?",
+      "subtitle": "Что ты делаешь сегодня?",
+      "support": "none",
+      "status": "soon",
+      "chapterCount": 0,
+      "blockCount": 0,
+      "chapters": []
+    },
+    {
+      "id": "nd-11",
+      "slug": "nd-11",
+      "number": 11,
+      "title": "Kaip smagu!",
+      "subtitle": "Как весело!",
+      "support": "none",
+      "status": "soon",
+      "chapterCount": 0,
+      "blockCount": 0,
+      "chapters": []
+    },
+    {
+      "id": "nd-12",
+      "slug": "nd-12",
+      "number": 12,
+      "title": "Sveikinu!",
+      "subtitle": "Поздравляю!",
+      "support": "none",
+      "status": "soon",
+      "chapterCount": 0,
+      "blockCount": 0,
+      "chapters": []
+    }
+  ]
+}

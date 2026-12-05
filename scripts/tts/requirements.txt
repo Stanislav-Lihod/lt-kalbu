@@ -1,0 +1,2 @@
+piper-tts
+huggingface_hub

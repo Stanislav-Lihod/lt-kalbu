@@ -1,0 +1,26 @@
+{
+  "starters": {
+    "renginys": "Labas! Noriu pakviesti tave į …",
+    "ekskursija": "Labas! Važiuojame į …",
+    "skelbimas": "Ieškau darbo …",
+    "maistas": "Sveiki! Lietuvoje man labiausiai patinka …"
+  },
+  "models": {
+    "renginys": {
+      "modelLt": "Labas! Noriu pakviesti tave į koncertą. Bilietas kainuoja 20 eurų. Koncertas vyks birželio 14 dieną 19 valandą Vilniuje. Susitikime 18.30 prie įėjimo. Tikiuosi, kad patiks!",
+      "modelRu": "Привет! Хочу пригласить тебя на концерт. Билет стоит 20 евро. Концерт состоится 14 июня в 19:00 в Вильнюсе. Встречаемся в 18:30 у входа. Надеюсь, тебе понравится!"
+    },
+    "ekskursija": {
+      "modelLt": "Labas! Važiuojame į Trakų pilies muziejų. Ten labai graži viduramžių architektūra, o mugėse būna keramikos. Važiuojame gegužės 18 dieną. Susitikime 9 valandą prie Vilniaus geležinkelio stoties.",
+      "modelRu": "Привет! Мы едем в музей Тракайского замка. Там очень красивая средневековая архитектура, а на ярмарках бывает керамика. Едем 18 мая. Встречаемся в 9:00 у Вильнюсского вокзала."
+    },
+    "skelbimas": {
+      "modelLt": "Ieškau darbo vasarą. Galiu dirbti padavėju arba padėjėju. Noriu 700 eurų per mėnesį. Turiu patirties dirbant komandoje. Skambinkite į 8 123 4567.",
+      "modelRu": "Ищу работу на лето. Могу работать официантом или помощником. Хочу 700 евро в месяц. У меня есть опыт работы в команде. Звоните по номеру 8 123 4567."
+    },
+    "maistas": {
+      "modelLt": "Sveiki! Lietuvoje man labiausiai patinka cepelinai ir šaltibarščiai. Paprastai valgau kavinėse arba namuose. Svečiui patarčiau paragauti cepelinų su grietine.",
+      "modelRu": "Здравствуйте! В Литве мне больше всего нравятся цепелинай и холодный борщ. Обычно я ем в кафе или дома. Гостю я бы посоветовал попробовать цепелинай со сметаной."
+    }
+  }
+}
